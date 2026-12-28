@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // The ranges are wide, because this is an estimate; they only catch blunders.

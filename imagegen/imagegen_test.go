@@ -5,7 +5,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/vinzenz/dachs/imagegen"
+	"github.com/ventrion/dachs/imagegen"
 )
 
 var broken = errors.New("no key")

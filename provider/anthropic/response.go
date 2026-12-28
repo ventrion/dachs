@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
 )
 
 // reply is a complete message, or what is known of it when a stream starts.

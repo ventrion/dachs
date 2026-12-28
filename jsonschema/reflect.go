@@ -12,7 +12,7 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // Schemer is implemented by types that describe themselves. The method is

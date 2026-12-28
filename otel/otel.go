@@ -60,15 +60,15 @@ import (
 	semconv "go.opentelemetry.io/otel/semconv/v1.45.0"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/graph"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/pricing"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/graph"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/pricing"
+	"github.com/ventrion/dachs/tool"
 )
 
-const scope = "github.com/vinzenz/dachs/otel"
+const scope = "github.com/ventrion/dachs/otel"
 
 // Config says what is recorded and where it goes. The zero value uses the
 // global providers and records everything but the bytes of files.

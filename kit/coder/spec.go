@@ -3,12 +3,12 @@ package coder
 import (
 	"context"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/kit/files"
-	"github.com/vinzenz/dachs/kit/repocontext"
-	"github.com/vinzenz/dachs/kit/shell"
-	"github.com/vinzenz/dachs/spec"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/kit/files"
+	"github.com/ventrion/dachs/kit/repocontext"
+	"github.com/ventrion/dachs/kit/shell"
+	"github.com/ventrion/dachs/spec"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // Register adds the ability coder to a registry, for agents that are described

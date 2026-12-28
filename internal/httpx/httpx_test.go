@@ -16,7 +16,7 @@ import (
 	"testing/iotest"
 	"time"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 func TestSSE(t *testing.T) {

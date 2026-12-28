@@ -37,14 +37,14 @@ import (
 	"text/template/parse"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/deps"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/internal/registry"
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/deps"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/registry"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Spec describes an agent. Texts can be templates in the syntax of package
@@ -210,7 +210,7 @@ func (a Ability) MarshalJSON() ([]byte, error) {
 }
 
 // Parse reads a spec from JSON. Unknown fields are errors, except "$schema".
-// Package github.com/vinzenz/dachs/yaml reads YAML.
+// Package github.com/ventrion/dachs/yaml reads YAML.
 func Parse(data []byte) (*Spec, error) {
 	var s struct {
 		Schema string `json:"$schema,omitzero"`

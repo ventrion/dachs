@@ -14,10 +14,10 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/chat"
-	"github.com/vinzenz/dachs/internal/safehttp"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/chat"
+	"github.com/ventrion/dachs/internal/safehttp"
+	"github.com/ventrion/dachs/store"
 )
 
 // Several servers share the store.

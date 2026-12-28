@@ -11,8 +11,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/kit/web"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/kit/web"
+	"github.com/ventrion/dachs/llm"
 )
 
 type service interface {

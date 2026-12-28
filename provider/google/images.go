@@ -6,9 +6,9 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/imagegen"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
+	"github.com/ventrion/dachs/imagegen"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
 )
 
 // Images returns a model that makes and edits images, such as

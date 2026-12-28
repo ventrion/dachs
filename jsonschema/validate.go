@@ -15,7 +15,7 @@ import (
 	"sync"
 	"unicode/utf8"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // Problem is one way in which a value does not match a schema.

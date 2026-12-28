@@ -10,7 +10,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // Codes of errors that all protocols share.

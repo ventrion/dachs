@@ -12,9 +12,9 @@ import (
 	"os"
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/llm"
-	_ "github.com/vinzenz/dachs/provider/all"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/llm"
+	_ "github.com/ventrion/dachs/provider/all"
 )
 
 func newAgent(model llm.Model) (*agent.Agent[string], error) {

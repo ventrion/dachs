@@ -7,8 +7,8 @@ import (
 	"slices"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/llm"
 )
 
 // CacheLost is the event for a request whose beginning should have been in the

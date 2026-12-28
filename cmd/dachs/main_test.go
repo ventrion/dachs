@@ -18,13 +18,13 @@ import (
 
 	xterm "golang.org/x/term"
 
-	"github.com/vinzenz/dachs/a2a"
-	"github.com/vinzenz/dachs/acp"
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/kit/permit"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/mcp"
+	"github.com/ventrion/dachs/a2a"
+	"github.com/ventrion/dachs/acp"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/kit/permit"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/mcp"
 )
 
 // fake is the model that "-m fake:x" stands for.

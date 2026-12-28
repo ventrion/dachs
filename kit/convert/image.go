@@ -14,7 +14,7 @@ import (
 	"image/png"
 	"math"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 const (

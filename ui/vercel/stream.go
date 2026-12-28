@@ -9,10 +9,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
-	"github.com/vinzenz/dachs/ui"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
+	"github.com/ventrion/dachs/ui"
 )
 
 // Data is application data for the front end. It becomes a part of the answer

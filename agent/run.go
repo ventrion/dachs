@@ -13,9 +13,9 @@ import (
 	"sync"
 	"uuid"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Run is a run in progress, as seen by tools, hooks and instructions. Get it

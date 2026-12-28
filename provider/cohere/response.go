@@ -3,8 +3,8 @@ package cohere
 import (
 	"fmt"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
 )
 
 type response struct {

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // openDocument writes the text of the formats of LibreOffice (ODT, ODS, ODP).

@@ -3,9 +3,9 @@ package research
 import (
 	"context"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/kit/web"
-	"github.com/vinzenz/dachs/spec"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/kit/web"
+	"github.com/ventrion/dachs/spec"
 )
 
 // Register adds the ability research to a registry, for agents that are

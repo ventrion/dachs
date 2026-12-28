@@ -15,8 +15,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Servers are several servers used together. Their tools get the name of the

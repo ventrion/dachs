@@ -15,9 +15,9 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
 )
 
 // batcher adds llm.Batcher to a model of one of the two APIs. The files with

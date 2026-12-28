@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // maxMessage is the largest message a browser may send. Screenshots are the

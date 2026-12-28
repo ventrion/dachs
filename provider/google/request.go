@@ -8,9 +8,9 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
 )
 
 // request builds the HTTP request for a method that generates content.

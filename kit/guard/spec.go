@@ -8,9 +8,9 @@ import (
 	"regexp"
 	"slices"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/spec"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/spec"
 )
 
 // Register adds the options of this package to a registry, for agents that are

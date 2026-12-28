@@ -7,8 +7,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/llm"
 )
 
 var strictFormats = []string{"date-time", "time", "date", "duration", "email", "hostname", "ipv4", "ipv6", "uuid"}

@@ -6,8 +6,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
 )
 
 // State keeps the model informed about something that changes: the time, the

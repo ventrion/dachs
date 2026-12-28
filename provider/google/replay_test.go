@@ -10,13 +10,13 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/internal/replay"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/replay"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/tool"
 )
 
 // load prepares a recording for a comparison with what this package sends.

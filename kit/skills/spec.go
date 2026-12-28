@@ -3,8 +3,8 @@ package skills
 import (
 	"context"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/spec"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/spec"
 )
 
 // Register adds the ability "skills" to a registry, with the skills of the given

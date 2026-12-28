@@ -5,9 +5,9 @@ import (
 	"errors"
 	"slices"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/llm"
 )
 
 // corrections is how often the model may write another text for one request.

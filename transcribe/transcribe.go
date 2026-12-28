@@ -5,8 +5,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/registry"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/registry"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Model writes down what is said in a recording. Implementations are safe for

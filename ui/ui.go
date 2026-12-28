@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/chat"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/chat"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Options are the settings of all protocols. The zero value trusts the client

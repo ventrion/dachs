@@ -9,9 +9,9 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // changing returns the tools that change files. They run alone, so that a model

@@ -7,8 +7,8 @@ import (
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
 )
 
 // message is one in the format of the conventions.

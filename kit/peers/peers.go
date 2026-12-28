@@ -28,13 +28,13 @@ import (
 	"unicode/utf8"
 	"uuid"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/spec"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/spec"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Limits that keep agents from burying each other in messages.

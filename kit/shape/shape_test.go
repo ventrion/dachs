@@ -7,12 +7,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/agent"
-	at "github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/kit/shape"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agent"
+	at "github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/kit/shape"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/store"
 )
 
 const offers = `{"name":"offers","schema":{"type":"object","description":"Offers by price.","properties":{"best":{"type":"string","description":"The best"},"prices":{"type":"array","items":{"$ref":"#/$defs/price"}}},"required":["best"],"$defs":{"price":{"type":"number","minimum":0}}}}`

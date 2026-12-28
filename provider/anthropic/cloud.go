@@ -7,8 +7,8 @@ import (
 	"net/url"
 	"os"
 
-	"github.com/vinzenz/dachs/internal/gcpauth"
-	"github.com/vinzenz/dachs/native"
+	"github.com/ventrion/dachs/internal/gcpauth"
+	"github.com/ventrion/dachs/native"
 )
 
 const (

@@ -29,10 +29,10 @@ import (
 	"regexp"
 	"time"
 
-	"github.com/vinzenz/dachs/deps"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/deps"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Handler runs a tool. args is a JSON object that matches the tool's

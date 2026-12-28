@@ -21,12 +21,12 @@ import (
 	"go.temporal.io/sdk/workflow"
 	"google.golang.org/protobuf/encoding/protojson"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/durable/temporal"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/durable/temporal"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
 )
 
 var update = flag.Bool("update", false, "write the recorded histories")

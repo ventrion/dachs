@@ -10,13 +10,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/imagegen"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/transcribe"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/imagegen"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/transcribe"
 )
 
 // web stands in for the network. It keeps the last request, with its body.

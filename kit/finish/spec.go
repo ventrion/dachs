@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"regexp"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/spec"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/spec"
 )
 
 type goalSpec struct {

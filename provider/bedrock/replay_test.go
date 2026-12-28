@@ -10,14 +10,14 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/internal/replay"
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/replay"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/tool"
 )
 
 func play(t *testing.T, tape, name string) (*replay.Tape, llm.Model) {

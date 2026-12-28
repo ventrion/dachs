@@ -22,12 +22,12 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/internal/transcript"
-	"github.com/vinzenz/dachs/kit/limits"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/transcript"
+	"github.com/ventrion/dachs/kit/limits"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Goal configures [WhenReached].

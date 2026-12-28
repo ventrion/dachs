@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/realtime/realtimetest"
+	"github.com/ventrion/dachs/realtime/realtimetest"
 )
 
 // watch presses the button and tells the test what the page shows.

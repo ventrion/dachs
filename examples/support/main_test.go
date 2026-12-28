@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/llm"
 )
 
 type testBank struct{ asked int }

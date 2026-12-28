@@ -15,11 +15,11 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/llm"
-	_ "github.com/vinzenz/dachs/provider/all"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/llm"
+	_ "github.com/ventrion/dachs/provider/all"
+	"github.com/ventrion/dachs/tool"
 )
 
 type section struct {

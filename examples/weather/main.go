@@ -12,10 +12,10 @@ import (
 	"os"
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/llm"
-	_ "github.com/vinzenz/dachs/provider/all"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/llm"
+	_ "github.com/ventrion/dachs/provider/all"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Comparison is the answer. The model gets a schema made from it.

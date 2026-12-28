@@ -13,11 +13,11 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/internal/safehttp"
-	"github.com/vinzenz/dachs/internal/speech"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/transcribe"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/internal/safehttp"
+	"github.com/ventrion/dachs/internal/speech"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/transcribe"
 )
 
 const (

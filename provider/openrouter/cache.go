@@ -1,7 +1,7 @@
 package openrouter
 
 import (
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // maxMarkers is how many places a request to Anthropic or OpenAI may mark as

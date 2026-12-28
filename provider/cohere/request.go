@@ -6,9 +6,9 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/provider/openai"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/provider/openai"
 )
 
 // budgets are the numbers of thinking tokens for the efforts of llm. The

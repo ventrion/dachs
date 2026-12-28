@@ -6,8 +6,8 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/kit/ask"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/kit/ask"
 )
 
 type elicitationRequest struct {

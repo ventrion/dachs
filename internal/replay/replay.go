@@ -27,7 +27,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // Exchange is a recorded request with its response.

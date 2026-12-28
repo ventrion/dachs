@@ -30,10 +30,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // Options configure [New].

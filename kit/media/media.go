@@ -29,14 +29,14 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/imagegen"
-	"github.com/vinzenz/dachs/internal/safehttp"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/tool"
-	"github.com/vinzenz/dachs/transcribe"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/imagegen"
+	"github.com/ventrion/dachs/internal/safehttp"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/tool"
+	"github.com/ventrion/dachs/transcribe"
+	"github.com/ventrion/dachs/workspace"
 )
 
 const (

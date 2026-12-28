@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/jsonschema"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/jsonschema"
 )
 
 // uninterpreted lists suite files about keywords this package keeps but does not

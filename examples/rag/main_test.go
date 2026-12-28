@@ -6,9 +6,9 @@ import (
 	"testing"
 	"testing/fstest"
 
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/llm"
 )
 
 // letters is an embedding model by which texts are alike that have the same letters.

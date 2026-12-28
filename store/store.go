@@ -19,7 +19,7 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 var (

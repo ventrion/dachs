@@ -10,7 +10,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // page writes a web page.

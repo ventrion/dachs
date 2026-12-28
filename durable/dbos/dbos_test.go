@@ -18,12 +18,12 @@ import (
 	sdk "github.com/dbos-inc/dbos-transact-golang/dbos"
 	_ "github.com/dbos-inc/dbos-transact-golang/dbos/driver/sqlite"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/durable/dbos"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/durable/dbos"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
 )
 
 // TestMain turns the test program into the one that crashes; see TestCrash.

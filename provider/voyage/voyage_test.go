@@ -5,9 +5,9 @@ import (
 	"math"
 	"testing"
 
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/internal/replay"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/internal/replay"
+	"github.com/ventrion/dachs/llm"
 )
 
 func TestReplay(t *testing.T) {

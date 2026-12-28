@@ -10,8 +10,8 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/vinzenz/dachs/workspace"
-	"github.com/vinzenz/dachs/workspace/workspacetest"
+	"github.com/ventrion/dachs/workspace"
+	"github.com/ventrion/dachs/workspace/workspacetest"
 )
 
 func TestLocal(t *testing.T) {

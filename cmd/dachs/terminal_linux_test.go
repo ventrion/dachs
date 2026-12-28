@@ -11,10 +11,10 @@ import (
 	"testing"
 	"unsafe"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/ui/term"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/ui/term"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // pseudoTerminal returns the two ends of a terminal.

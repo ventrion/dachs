@@ -14,8 +14,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/kit/browser"
-	"github.com/vinzenz/dachs/kit/web"
+	"github.com/ventrion/dachs/kit/browser"
+	"github.com/ventrion/dachs/kit/web"
 )
 
 func must(t *testing.T, err error) {

@@ -21,8 +21,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/llm"
 )
 
 const (

@@ -16,15 +16,15 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/chat"
-	"github.com/vinzenz/dachs/kit/files"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/tool"
-	"github.com/vinzenz/dachs/workspace"
-	"github.com/vinzenz/dachs/workspace/workspacetest"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/chat"
+	"github.com/ventrion/dachs/kit/files"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/tool"
+	"github.com/ventrion/dachs/workspace"
+	"github.com/ventrion/dachs/workspace/workspacetest"
 )
 
 // join returns a client for an agent that is served by this package.

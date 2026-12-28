@@ -17,12 +17,12 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/chat"
-	"github.com/vinzenz/dachs/internal/jsonrpc"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
-	"github.com/vinzenz/dachs/ui"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/chat"
+	"github.com/ventrion/dachs/internal/jsonrpc"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
+	"github.com/ventrion/dachs/ui"
 )
 
 // ErrLoginRequired is what [Options.Open] returns if the user has to log in

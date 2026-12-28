@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/replay"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/transcribe"
+	"github.com/ventrion/dachs/internal/replay"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/transcribe"
 )
 
 func run(t *testing.T, tape, model string, r *transcribe.Request) *transcribe.Result {

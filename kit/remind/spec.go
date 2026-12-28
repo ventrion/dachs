@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/spec"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/spec"
 )
 
 // Register adds the abilities "reminders", "timers", "current_time",

@@ -8,13 +8,13 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/kit/plan"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/kit/plan"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/tool"
 )
 
 const three = `{"tasks":[{"text":"Read the code","status":"doing"},{"text":"Write a parser"},{"text":"Test","after":[2]}]}`

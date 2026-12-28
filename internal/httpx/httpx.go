@@ -19,8 +19,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
 )
 
 // UserAgent identifies this module to providers.

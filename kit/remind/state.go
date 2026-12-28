@@ -7,9 +7,9 @@ import (
 	"regexp"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Clock configures [Time].

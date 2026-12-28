@@ -5,8 +5,8 @@ import (
 	"encoding/json/jsontext"
 	"slices"
 
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Hooks intercept an agent's work. All fields are optional. A function with a

@@ -11,7 +11,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/store"
 )
 
 // Run tests a store. Each call of open returns an empty one.

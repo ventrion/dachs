@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"net/http/httptest"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/mcp"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/mcp"
+	"github.com/ventrion/dachs/tool"
 )
 
 // A program that offers a tool, and an agent that uses it.

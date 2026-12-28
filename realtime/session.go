@@ -48,8 +48,8 @@ import (
 	"iter"
 	"reflect"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Session is a conversation in progress. Its methods can be used from several

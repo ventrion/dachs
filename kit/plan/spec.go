@@ -3,8 +3,8 @@ package plan
 import (
 	"context"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/spec"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/spec"
 )
 
 type guideSpec struct {

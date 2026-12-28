@@ -191,7 +191,7 @@ that adds its abilities, with a separate config type with `json` and
 `description` tags if the one for Go contains functions or models.
 
 A dependency makes a package a nested module with `replace
-github.com/vinzenz/dachs => ../..` in its `go.mod`. Tests use `agenttest` models
+github.com/ventrion/dachs => ../..` in its `go.mod`. Tests use `agenttest` models
 and never the network.
 
 ## Providers

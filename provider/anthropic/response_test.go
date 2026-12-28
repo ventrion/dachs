@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
 )
 
 func TestErrors(t *testing.T) {

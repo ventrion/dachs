@@ -7,11 +7,11 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/provider/openai"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/provider/openai"
 )
 
 // model is one of OpenAI's Responses API, which xAI's resembles, with other

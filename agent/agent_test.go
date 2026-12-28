@@ -13,11 +13,11 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	at "github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/deps"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	at "github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/deps"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
 )
 
 type City struct {

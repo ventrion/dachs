@@ -7,14 +7,14 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/imagegen"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/otel"
-	"github.com/vinzenz/dachs/pricing"
-	"github.com/vinzenz/dachs/transcribe"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/imagegen"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/otel"
+	"github.com/ventrion/dachs/pricing"
+	"github.com/ventrion/dachs/transcribe"
 )
 
 func TestMessages(t *testing.T) {

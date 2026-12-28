@@ -4,7 +4,7 @@
 // Importing it makes them available to llm.Open, with the key in the usual
 // environment variable:
 //
-//	import _ "github.com/vinzenz/dachs/provider/compat"
+//	import _ "github.com/ventrion/dachs/provider/compat"
 //
 //	model, err := llm.Open("deepseek:deepseek-flash")
 //
@@ -57,12 +57,12 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/imagegen"
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/provider/openai"
-	"github.com/vinzenz/dachs/transcribe"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/imagegen"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/provider/openai"
+	"github.com/ventrion/dachs/transcribe"
 )
 
 func init() {

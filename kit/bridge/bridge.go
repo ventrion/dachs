@@ -24,8 +24,8 @@ import (
 	"errors"
 	"slices"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Config configures [Tools].

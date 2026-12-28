@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/workspace"
 )
 
 const (

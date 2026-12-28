@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/workspace"
 )
 
 func TestSandbox(t *testing.T) {

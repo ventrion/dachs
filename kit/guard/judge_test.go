@@ -11,16 +11,16 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/kit/guard"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/spec"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/tool"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/kit/guard"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/spec"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/tool"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // judge is a model that answers what fn says about the material.

@@ -31,9 +31,9 @@ import (
 	"text/template"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/store"
 )
 
 // Production is the label of the version that is used unless a [Query] or a

@@ -16,12 +16,12 @@ import (
 	"log"
 	"os"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/llm"
-	_ "github.com/vinzenz/dachs/provider/all"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/llm"
+	_ "github.com/ventrion/dachs/provider/all"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/tool"
 )
 
 type refund struct {

@@ -11,9 +11,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/ui"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/ui"
 )
 
 // State is what a front end shares with the tools of a run. It can be used by

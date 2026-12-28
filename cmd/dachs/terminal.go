@@ -11,9 +11,9 @@ import (
 
 	xterm "golang.org/x/term"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/ui/term"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/ui/term"
 )
 
 // editor returns a function that reads lines with the usual keys for editing

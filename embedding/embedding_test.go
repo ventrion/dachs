@@ -7,7 +7,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 type lengths struct{ fail string }

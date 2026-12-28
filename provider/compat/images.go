@@ -12,11 +12,11 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/vinzenz/dachs/imagegen"
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/internal/safehttp"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/imagegen"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/safehttp"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Images returns a model of the service that makes images. Those of Cloudflare

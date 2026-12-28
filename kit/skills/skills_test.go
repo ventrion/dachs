@@ -15,14 +15,14 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/kit/skills"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/spec"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/kit/skills"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/spec"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/tool"
 )
 
 func folder(files map[string]string) fstest.MapFS {

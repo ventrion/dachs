@@ -11,9 +11,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/safehttp"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/transcribe"
+	"github.com/ventrion/dachs/internal/safehttp"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/transcribe"
 )
 
 // Support tells which parts of a request a model understands.

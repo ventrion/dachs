@@ -13,10 +13,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/internal/safehttp"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/safehttp"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
 )
 
 // block is an element of a list in a request: an object whose only field says

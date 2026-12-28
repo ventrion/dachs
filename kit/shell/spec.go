@@ -4,9 +4,9 @@ import (
 	"context"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/spec"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/spec"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // Register adds the ability shell to a registry, for agents that are described

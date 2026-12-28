@@ -7,8 +7,8 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/store"
 )
 
 // Status is the state of a workflow.

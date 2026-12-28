@@ -6,13 +6,13 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/internal/question"
-	"github.com/vinzenz/dachs/kit/ask"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
-	"github.com/vinzenz/dachs/ui"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/question"
+	"github.com/ventrion/dachs/kit/ask"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
+	"github.com/ventrion/dachs/ui"
 )
 
 // Question is what an agent of this module needs before it can go on. The

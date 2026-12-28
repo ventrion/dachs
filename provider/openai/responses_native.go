@@ -6,9 +6,9 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
 )
 
 // tools adds the function tools, the native tools and the tool choice to a request.

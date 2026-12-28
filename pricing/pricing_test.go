@@ -13,10 +13,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/pricing"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/pricing"
 )
 
 // TestReference compares costs with those the Python library calculates.

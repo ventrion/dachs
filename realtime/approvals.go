@@ -7,7 +7,7 @@ import (
 	"slices"
 	"sync"
 
-	"github.com/vinzenz/dachs/agent"
+	"github.com/ventrion/dachs/agent"
 )
 
 // approvals holds the decisions about tool calls that the application makes

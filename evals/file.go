@@ -10,10 +10,10 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Registry knows the evaluators that datasets in files can use. The zero value
@@ -189,7 +189,7 @@ type fileCase[In, Out any] struct {
 //	  "evaluators": [{"contains": {"want": true, "fold": true}}, {"max_duration": {"limit": "5s"}}]
 //	}
 //
-// A nil registry means [Builtin]. Package github.com/vinzenz/dachs/yaml reads YAML.
+// A nil registry means [Builtin]. Package github.com/ventrion/dachs/yaml reads YAML.
 func Parse[In, Out any](data []byte, reg *Registry) (*Dataset[In, Out], error) {
 	if reg == nil {
 		reg = Builtin()

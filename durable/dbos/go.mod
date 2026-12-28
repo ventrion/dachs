@@ -1,10 +1,10 @@
-module github.com/vinzenz/dachs/durable/dbos
+module github.com/ventrion/dachs/durable/dbos
 
 go 1.27
 
 require (
 	github.com/dbos-inc/dbos-transact-golang v1.11.0
-	github.com/vinzenz/dachs v0.0.0
+	github.com/ventrion/dachs v0.0.0
 )
 
 require (
@@ -28,4 +28,4 @@ require (
 	modernc.org/sqlite v1.62.0 // indirect
 )
 
-replace github.com/vinzenz/dachs => ../..
+replace github.com/ventrion/dachs => ../..

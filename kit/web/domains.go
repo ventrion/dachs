@@ -9,7 +9,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/internal/safehttp"
+	"github.com/ventrion/dachs/internal/safehttp"
 )
 
 // Domains says which sites may be used. An entry is the name of a host, such as

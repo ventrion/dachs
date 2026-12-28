@@ -1,11 +1,11 @@
-module github.com/vinzenz/dachs/internal/integration
+module github.com/ventrion/dachs/internal/integration
 
 go 1.27
 
 require (
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/jackc/pgx/v5 v5.14.1
-	github.com/vinzenz/dachs v0.0.0
+	github.com/ventrion/dachs v0.0.0
 	modernc.org/sqlite v1.64.0
 )
 
@@ -27,4 +27,4 @@ require (
 	modernc.org/memory v1.12.1 // indirect
 )
 
-replace github.com/vinzenz/dachs => ../..
+replace github.com/ventrion/dachs => ../..

@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // echo answers with its instructions.

@@ -26,10 +26,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/store"
 )
 
 // Store keeps chats. Each belongs to an owner, usually a user or tenant, who

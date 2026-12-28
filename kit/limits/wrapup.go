@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/tokens"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/tokens"
+	"github.com/ventrion/dachs/llm"
 )
 
 // WrappedUp is the key under which [agent.Result.Meta] says which limit made

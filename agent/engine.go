@@ -13,9 +13,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/deps"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/deps"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
 )
 
 // engine executes one run. Its methods are called by the goroutine that

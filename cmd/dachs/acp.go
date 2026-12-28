@@ -8,12 +8,12 @@ import (
 	"os/exec"
 	"slices"
 
-	"github.com/vinzenz/dachs/acp"
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/kit/ask"
-	"github.com/vinzenz/dachs/kit/permit"
-	"github.com/vinzenz/dachs/mcp"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/acp"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/kit/ask"
+	"github.com/ventrion/dachs/kit/permit"
+	"github.com/ventrion/dachs/mcp"
+	"github.com/ventrion/dachs/tool"
 )
 
 // editorAgent makes the program the agent of an editor, which speaks to it over

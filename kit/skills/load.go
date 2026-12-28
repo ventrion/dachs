@@ -13,7 +13,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/vinzenz/dachs/durable"
+	"github.com/ventrion/dachs/durable"
 )
 
 // Library is a folder whose folders are skills.

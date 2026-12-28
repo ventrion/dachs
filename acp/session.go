@@ -11,10 +11,10 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/chat"
-	"github.com/vinzenz/dachs/internal/jsonrpc"
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/chat"
+	"github.com/ventrion/dachs/internal/jsonrpc"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // Session is a conversation in an editor.

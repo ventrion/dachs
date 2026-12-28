@@ -3,8 +3,8 @@ package permit
 import (
 	"context"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/spec"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/spec"
 )
 
 // Register adds the ability "permissions" to a registry, for agents that are

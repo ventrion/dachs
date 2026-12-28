@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/kit/guard"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/kit/guard"
+	"github.com/ventrion/dachs/llm"
 )
 
 // marked returns the text with what a detector has found in brackets.

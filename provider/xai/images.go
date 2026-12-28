@@ -3,9 +3,9 @@ package xai
 import (
 	"context"
 
-	"github.com/vinzenz/dachs/imagegen"
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/imagegen"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Images returns a model that makes and edits images, such as

@@ -30,12 +30,12 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/internal/textsearch"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/textsearch"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/store"
 )
 
 const (

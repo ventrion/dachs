@@ -3,11 +3,11 @@ package search
 import (
 	"context"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/spec"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/spec"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // Register adds the ability search_workspace to a registry, for agents that are

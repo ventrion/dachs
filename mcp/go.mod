@@ -1,10 +1,10 @@
-module github.com/vinzenz/dachs/mcp
+module github.com/ventrion/dachs/mcp
 
 go 1.27
 
 require (
 	github.com/modelcontextprotocol/go-sdk v1.9.1
-	github.com/vinzenz/dachs v0.0.0
+	github.com/ventrion/dachs v0.0.0
 	golang.org/x/oauth2 v0.35.0
 )
 
@@ -18,4 +18,4 @@ require (
 	golang.org/x/time v0.15.0 // indirect
 )
 
-replace github.com/vinzenz/dachs => ..
+replace github.com/ventrion/dachs => ..

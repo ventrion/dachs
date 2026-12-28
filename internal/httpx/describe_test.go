@@ -3,7 +3,7 @@ package httpx
 import (
 	"testing"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 func TestDescribe(t *testing.T) {

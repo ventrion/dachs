@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/kit/web"
+	"github.com/ventrion/dachs/kit/web"
 )
 
 // convert returns what the model gets to read of an HTML page.

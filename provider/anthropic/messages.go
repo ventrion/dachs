@@ -12,8 +12,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/safehttp"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/safehttp"
+	"github.com/ventrion/dachs/llm"
 )
 
 // block is a content block, a tool or another object of the API.

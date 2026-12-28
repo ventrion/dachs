@@ -8,7 +8,7 @@ import (
 	"net/textproto"
 	"slices"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // Form builds a multipart/form-data body.

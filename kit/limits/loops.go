@@ -28,8 +28,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/llm"
 )
 
 // LoopKind is a way of going round in circles.

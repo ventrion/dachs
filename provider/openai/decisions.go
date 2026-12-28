@@ -7,9 +7,9 @@ import (
 	"slices"
 	"strconv"
 
-	"github.com/vinzenz/dachs/decision"
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/decision"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/llm"
 )
 
 func init() {

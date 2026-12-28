@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/vinzenz/dachs/kit/web"
+	"github.com/ventrion/dachs/kit/web"
 )
 
 // SetCommandTime changes how long a page may not respond, until the test ends.

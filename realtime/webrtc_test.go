@@ -10,14 +10,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/provider/compat"
-	"github.com/vinzenz/dachs/provider/google"
-	"github.com/vinzenz/dachs/provider/openai"
-	"github.com/vinzenz/dachs/provider/xai"
-	"github.com/vinzenz/dachs/realtime"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/provider/compat"
+	"github.com/ventrion/dachs/provider/google"
+	"github.com/ventrion/dachs/provider/openai"
+	"github.com/ventrion/dachs/provider/xai"
+	"github.com/ventrion/dachs/realtime"
 )
 
 func body(t *testing.T, r *http.Request) (m object) {

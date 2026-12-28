@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Model is a model that listens and speaks: [OpenAI], [Azure], [VoiceLive],

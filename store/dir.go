@@ -17,7 +17,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // Dir keeps items as files below a directory, which is created if needed.

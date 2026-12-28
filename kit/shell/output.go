@@ -14,9 +14,9 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/tool"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/tool"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // Output is the event for something that a command has written, while it runs.

@@ -7,9 +7,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/llm"
 )
 
 const withheldMessage = "[This message was withheld, because it was not accepted.]"

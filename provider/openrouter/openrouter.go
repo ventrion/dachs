@@ -19,11 +19,11 @@ import (
 	"cmp"
 	"net/http"
 
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/imagegen"
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/provider/openai"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/imagegen"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/provider/openai"
 )
 
 const (

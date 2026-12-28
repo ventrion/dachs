@@ -1,12 +1,12 @@
-module github.com/vinzenz/dachs/cmd/dachs
+module github.com/ventrion/dachs/cmd/dachs
 
 go 1.27
 
 require (
-	github.com/vinzenz/dachs v0.0.0
-	github.com/vinzenz/dachs/kit/codemode v0.0.0
-	github.com/vinzenz/dachs/mcp v0.0.0
-	github.com/vinzenz/dachs/yaml v0.0.0
+	github.com/ventrion/dachs v0.0.0
+	github.com/ventrion/dachs/kit/codemode v0.0.0
+	github.com/ventrion/dachs/mcp v0.0.0
+	github.com/ventrion/dachs/yaml v0.0.0
 	golang.org/x/term v0.49.0
 )
 
@@ -25,8 +25,8 @@ require (
 )
 
 replace (
-	github.com/vinzenz/dachs => ../..
-	github.com/vinzenz/dachs/kit/codemode => ../../kit/codemode
-	github.com/vinzenz/dachs/mcp => ../../mcp
-	github.com/vinzenz/dachs/yaml => ../../yaml
+	github.com/ventrion/dachs => ../..
+	github.com/ventrion/dachs/kit/codemode => ../../kit/codemode
+	github.com/ventrion/dachs/mcp => ../../mcp
+	github.com/ventrion/dachs/yaml => ../../yaml
 )

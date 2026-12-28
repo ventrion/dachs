@@ -12,7 +12,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // ErrClosed means that the connection has ended.

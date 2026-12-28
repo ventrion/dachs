@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Long arguments that arrive in tiny pieces must not be copied for each of them.

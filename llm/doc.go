@@ -9,7 +9,7 @@
 // A [Model] turns a [Prompt] into a [Response]. The provider packages implement
 // it; importing one also registers its name with [Open]:
 //
-//	import _ "github.com/vinzenz/dachs/provider/anthropic"
+//	import _ "github.com/ventrion/dachs/provider/anthropic"
 //
 //	model, err := llm.Open("anthropic:claude-sonnet-5-6")
 //

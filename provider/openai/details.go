@@ -7,7 +7,7 @@ import (
 	"maps"
 	"strings"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // detailKey is the key in Origin.Details of a thinking part under which the

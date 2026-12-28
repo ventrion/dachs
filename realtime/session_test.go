@@ -13,12 +13,12 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/realtime"
-	"github.com/vinzenz/dachs/realtime/realtimetest"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/realtime"
+	"github.com/ventrion/dachs/realtime/realtimetest"
+	"github.com/ventrion/dachs/tool"
 )
 
 func must(t *testing.T, err error) {

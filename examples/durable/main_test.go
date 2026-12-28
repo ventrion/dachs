@@ -7,10 +7,10 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/store"
 )
 
 // The first process dies while it waits. The second one goes on.

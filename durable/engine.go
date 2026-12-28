@@ -13,9 +13,9 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/store"
 )
 
 // Engine runs workflows and keeps their progress in a store. Several processes

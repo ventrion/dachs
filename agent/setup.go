@@ -9,10 +9,10 @@ import (
 	"slices"
 	"time"
 
-	"github.com/vinzenz/dachs/deps"
-	"github.com/vinzenz/dachs/internal/jsonrepair"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/deps"
+	"github.com/ventrion/dachs/internal/jsonrepair"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Option configures an agent or a run. See the package documentation.

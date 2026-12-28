@@ -31,14 +31,14 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/internal/gitignore"
-	"github.com/vinzenz/dachs/internal/textsearch"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/tool"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/internal/gitignore"
+	"github.com/ventrion/dachs/internal/textsearch"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/tool"
+	"github.com/ventrion/dachs/workspace"
 )
 
 const (

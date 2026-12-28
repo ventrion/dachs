@@ -23,11 +23,11 @@ import (
 	"os"
 	"strings"
 
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/internal/safehttp"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/transcribe"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/internal/safehttp"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/transcribe"
 )
 
 const (

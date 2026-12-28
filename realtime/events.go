@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
+	"github.com/ventrion/dachs/agent"
 )
 
 // SpeechStarted says that the person has begun to speak.

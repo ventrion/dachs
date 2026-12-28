@@ -15,11 +15,11 @@ import (
 	semconv "go.opentelemetry.io/otel/semconv/v1.45.0"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/imagegen"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/pricing"
-	"github.com/vinzenz/dachs/transcribe"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/imagegen"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/pricing"
+	"github.com/ventrion/dachs/transcribe"
 )
 
 // Model returns a model that records its requests, for programs that use it

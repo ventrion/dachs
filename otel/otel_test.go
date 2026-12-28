@@ -21,15 +21,15 @@ import (
 	"go.opentelemetry.io/otel/sdk/trace/tracetest"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/evals"
-	"github.com/vinzenz/dachs/graph"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/otel"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/evals"
+	"github.com/ventrion/dachs/graph"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/otel"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/tool"
 )
 
 // backend keeps everything that is recorded.

@@ -12,10 +12,10 @@ import (
 	"sync"
 	"unicode/utf8"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/store"
 )
 
 // Converter turns a file into another one, for example a PDF into text or a TIFF

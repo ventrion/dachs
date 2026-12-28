@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Call describes the call a tool is serving.

@@ -3,7 +3,7 @@ package jsonschema_test
 import (
 	"testing"
 
-	"github.com/vinzenz/dachs/jsonschema"
+	"github.com/ventrion/dachs/jsonschema"
 )
 
 type level int

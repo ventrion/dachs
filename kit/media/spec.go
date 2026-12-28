@@ -4,13 +4,13 @@ import (
 	"context"
 	"errors"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/imagegen"
-	"github.com/vinzenz/dachs/kit/convert"
-	"github.com/vinzenz/dachs/spec"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/transcribe"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/imagegen"
+	"github.com/ventrion/dachs/kit/convert"
+	"github.com/ventrion/dachs/spec"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/transcribe"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // Register adds the abilities media_tools and describe_files to a registry, for

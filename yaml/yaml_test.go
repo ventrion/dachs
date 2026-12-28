@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/evals"
-	"github.com/vinzenz/dachs/spec"
-	"github.com/vinzenz/dachs/yaml"
+	"github.com/ventrion/dachs/evals"
+	"github.com/ventrion/dachs/spec"
+	"github.com/ventrion/dachs/yaml"
 )
 
 func TestJSON(t *testing.T) {

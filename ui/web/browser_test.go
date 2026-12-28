@@ -22,16 +22,16 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/chat"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	asking "github.com/vinzenz/dachs/kit/ask"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/tool"
-	"github.com/vinzenz/dachs/ui"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/chat"
+	"github.com/ventrion/dachs/internal/jsonx"
+	asking "github.com/ventrion/dachs/kit/ask"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/tool"
+	"github.com/ventrion/dachs/ui"
 )
 
 // browser is a Chromium that is controlled through a pipe. The tests that need

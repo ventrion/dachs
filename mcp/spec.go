@@ -10,11 +10,11 @@ import (
 	"os/exec"
 	"regexp"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/spec"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/spec"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Register adds the ability "mcp" to a registry, with which the spec of an

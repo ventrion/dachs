@@ -6,12 +6,12 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/internal/textsearch"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/internal/textsearch"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Session is an option for a run that continues a chat, or begins it if the

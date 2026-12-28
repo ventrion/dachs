@@ -29,11 +29,11 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/internal/gitignore"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/internal/gitignore"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // Options changes what the model is told.

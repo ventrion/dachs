@@ -8,8 +8,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/store/storetest"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/store/storetest"
 )
 
 func TestMemory(t *testing.T) {

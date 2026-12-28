@@ -10,14 +10,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/chat"
-	"github.com/vinzenz/dachs/kit/ask"
-	"github.com/vinzenz/dachs/kit/plan"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/ui"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/chat"
+	"github.com/ventrion/dachs/kit/ask"
+	"github.com/ventrion/dachs/kit/plan"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/ui"
 )
 
 const titled = `update {"sessionUpdate":"session_info_update","title":"$title","updatedAt":"*"}

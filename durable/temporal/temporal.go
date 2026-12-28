@@ -90,8 +90,8 @@ import (
 	"go.temporal.io/sdk/worker"
 	"go.temporal.io/sdk/workflow"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
 )
 
 // Workflow is a durable function that runs on Temporal. Its input and output

@@ -5,7 +5,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/vinzenz/dachs/transcribe"
+	"github.com/ventrion/dachs/transcribe"
 )
 
 var broken = errors.New("no key")

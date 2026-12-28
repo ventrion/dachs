@@ -6,12 +6,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/agent"
-	at "github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/kit/models"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	at "github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/kit/models"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/tool"
 )
 
 type city struct {

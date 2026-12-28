@@ -43,7 +43,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Dataset is a collection of cases for functions that turn an In into an Out.

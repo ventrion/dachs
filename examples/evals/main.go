@@ -11,10 +11,10 @@ import (
 	"os"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/evals"
-	"github.com/vinzenz/dachs/llm"
-	_ "github.com/vinzenz/dachs/provider/all"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/evals"
+	"github.com/ventrion/dachs/llm"
+	_ "github.com/ventrion/dachs/provider/all"
 )
 
 // Event is what the agent finds in a text.

@@ -3,10 +3,10 @@ package memory
 import (
 	"context"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/chat"
-	"github.com/vinzenz/dachs/spec"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/chat"
+	"github.com/ventrion/dachs/spec"
+	"github.com/ventrion/dachs/store"
 )
 
 // Register adds the abilities "notes", "learn", "work_log" and, unless chats is

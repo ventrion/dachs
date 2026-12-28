@@ -9,10 +9,10 @@ import (
 
 	"go.starlark.net/starlark"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/internal/textsearch"
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/textsearch"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/tool"
 )
 
 // function is a tool as programs see it.

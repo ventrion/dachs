@@ -19,9 +19,9 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/awsauth"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/store/storetest"
+	"github.com/ventrion/dachs/internal/awsauth"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/store/storetest"
 )
 
 // fake is a bucket named "b", which behaves as the documentation of S3 says.

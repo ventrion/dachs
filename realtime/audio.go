@@ -7,7 +7,7 @@ import (
 	"math"
 	"time"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Encoding is the way samples of audio are written.

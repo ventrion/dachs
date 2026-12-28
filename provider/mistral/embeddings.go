@@ -5,7 +5,7 @@ import (
 	"maps"
 	"strings"
 
-	"github.com/vinzenz/dachs/embedding"
+	"github.com/ventrion/dachs/embedding"
 )
 
 // Embeddings returns a model that turns text into vectors, such as

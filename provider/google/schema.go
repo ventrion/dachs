@@ -6,7 +6,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/jsonschema"
+	"github.com/ventrion/dachs/jsonschema"
 )
 
 // extraKeywords are the keywords Gemini knows that package jsonschema does not.

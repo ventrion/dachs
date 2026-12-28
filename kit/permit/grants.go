@@ -6,10 +6,10 @@ import (
 	"errors"
 	"slices"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/store"
 )
 
 // Grants keeps rules that people have made by allowing calls for good. They

@@ -12,9 +12,9 @@ import (
 	"strings"
 	"uuid"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/internal/safehttp"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/safehttp"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Model makes a decision model usable by agents. It implements [llm.Model],

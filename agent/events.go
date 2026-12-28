@@ -3,7 +3,7 @@ package agent
 import (
 	"time"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Event is something that happens during a run. Besides the types in this

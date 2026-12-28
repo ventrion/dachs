@@ -4,9 +4,9 @@ import (
 	"context"
 	"errors"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/spec"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/spec"
+	"github.com/ventrion/dachs/store"
 )
 
 // Register adds the options of this package to a registry, for agents that are

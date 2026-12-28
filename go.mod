@@ -1,3 +1,3 @@
-module github.com/vinzenz/dachs
+module github.com/ventrion/dachs
 
 go 1.27

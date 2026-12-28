@@ -8,11 +8,11 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/internal/tokens"
-	"github.com/vinzenz/dachs/internal/transcript"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/tokens"
+	"github.com/ventrion/dachs/internal/transcript"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Results configures [ClearResults].

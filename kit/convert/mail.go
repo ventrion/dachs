@@ -15,7 +15,7 @@ import (
 	"net/textproto"
 	"strings"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // mail writes an e-mail and those of its attachments that can be read.

@@ -9,11 +9,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/kit/codemode"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/kit/codemode"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Programs that try to use up the memory or to take forever, each in a way of

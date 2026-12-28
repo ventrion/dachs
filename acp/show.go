@@ -10,15 +10,15 @@ import (
 	"strings"
 	"uuid"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/kit/compact"
-	"github.com/vinzenz/dachs/kit/files"
-	"github.com/vinzenz/dachs/kit/plan"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/tool"
-	"github.com/vinzenz/dachs/ui"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/kit/compact"
+	"github.com/ventrion/dachs/kit/files"
+	"github.com/ventrion/dachs/kit/plan"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/tool"
+	"github.com/ventrion/dachs/ui"
 )
 
 // shownCall is a tool call and what the editor knows of it.

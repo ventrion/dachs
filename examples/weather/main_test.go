@@ -3,7 +3,7 @@ package main
 import (
 	"testing"
 
-	"github.com/vinzenz/dachs/agenttest"
+	"github.com/ventrion/dachs/agenttest"
 )
 
 func Test(t *testing.T) {

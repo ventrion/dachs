@@ -7,9 +7,9 @@ import (
 	"slices"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/pricing"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/pricing"
 )
 
 // Options are the settings of a session that do not depend on the provider. Give

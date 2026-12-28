@@ -28,12 +28,12 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/kit/files"
-	"github.com/vinzenz/dachs/kit/repocontext"
-	"github.com/vinzenz/dachs/kit/shell"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/kit/files"
+	"github.com/ventrion/dachs/kit/repocontext"
+	"github.com/ventrion/dachs/kit/shell"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // Options are those of the parts, and some for the whole.

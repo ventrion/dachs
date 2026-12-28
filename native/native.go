@@ -7,7 +7,7 @@
 // enforced or refused.
 package native
 
-import "github.com/vinzenz/dachs/llm"
+import "github.com/ventrion/dachs/llm"
 
 // The kinds of native tools.
 const (

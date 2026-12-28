@@ -10,16 +10,16 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/chat"
-	"github.com/vinzenz/dachs/kit/compact"
-	"github.com/vinzenz/dachs/kit/memory"
-	"github.com/vinzenz/dachs/kit/remind"
-	"github.com/vinzenz/dachs/llm"
-	_ "github.com/vinzenz/dachs/provider/all"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/ui"
-	"github.com/vinzenz/dachs/ui/web"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/chat"
+	"github.com/ventrion/dachs/kit/compact"
+	"github.com/ventrion/dachs/kit/memory"
+	"github.com/ventrion/dachs/kit/remind"
+	"github.com/ventrion/dachs/llm"
+	_ "github.com/ventrion/dachs/provider/all"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/ui"
+	"github.com/ventrion/dachs/ui/web"
 )
 
 func handler(model llm.Model, data store.Store) (http.Handler, error) {

@@ -7,10 +7,10 @@ import (
 	"os"
 	"strings"
 
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/provider/compat"
-	"github.com/vinzenz/dachs/provider/openai"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/provider/compat"
+	"github.com/ventrion/dachs/provider/openai"
 )
 
 // Azure is a realtime model by OpenAI on Azure. The other models that can speak

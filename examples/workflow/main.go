@@ -15,10 +15,10 @@ import (
 	"log"
 	"os"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/graph"
-	"github.com/vinzenz/dachs/llm"
-	_ "github.com/vinzenz/dachs/provider/all"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/graph"
+	"github.com/ventrion/dachs/llm"
+	_ "github.com/ventrion/dachs/provider/all"
 )
 
 // State is what the steps share.

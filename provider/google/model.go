@@ -5,8 +5,8 @@ import (
 	"errors"
 	"iter"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Model returns a model that writes text, calls tools or makes images.

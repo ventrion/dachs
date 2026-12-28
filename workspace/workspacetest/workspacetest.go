@@ -22,7 +22,7 @@ import (
 	"testing/fstest"
 	"time"
 
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // secret is an environment variable of the test that commands must not see.

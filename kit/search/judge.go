@@ -8,8 +8,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
 )
 
 const (

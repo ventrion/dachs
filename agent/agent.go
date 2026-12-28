@@ -8,7 +8,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Agent runs a model with tools until it has an answer of type O. It has no

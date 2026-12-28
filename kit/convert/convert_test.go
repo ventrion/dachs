@@ -11,8 +11,8 @@ import (
 	"testing"
 	"unicode/utf16"
 
-	"github.com/vinzenz/dachs/kit/convert"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/kit/convert"
+	"github.com/ventrion/dachs/llm"
 )
 
 // archive packs the parts of a document. They come as pairs of names and

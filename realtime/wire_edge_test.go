@@ -16,13 +16,13 @@ import (
 
 	"github.com/coder/websocket"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/pricing"
-	"github.com/vinzenz/dachs/provider/openai"
-	"github.com/vinzenz/dachs/realtime"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/pricing"
+	"github.com/ventrion/dachs/provider/openai"
+	"github.com/ventrion/dachs/realtime"
+	"github.com/ventrion/dachs/tool"
 )
 
 // aloud are the events of a response with audio.

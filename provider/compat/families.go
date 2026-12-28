@@ -4,8 +4,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/provider/openai"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/provider/openai"
 )
 
 // thinking says when the models of a family reason.

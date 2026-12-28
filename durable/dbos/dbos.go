@@ -50,9 +50,9 @@ import (
 
 	sdk "github.com/dbos-inc/dbos-transact-golang/dbos"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // Names of steps that are not steps of the function. Between them and those,

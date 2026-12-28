@@ -16,7 +16,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/store"
 )
 
 // Dialect is a flavor of SQL.

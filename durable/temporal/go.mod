@@ -1,9 +1,9 @@
-module github.com/vinzenz/dachs/durable/temporal
+module github.com/ventrion/dachs/durable/temporal
 
 go 1.27
 
 require (
-	github.com/vinzenz/dachs v0.0.0
+	github.com/ventrion/dachs v0.0.0
 	go.temporal.io/api v1.64.6
 	go.temporal.io/sdk v1.53.0
 	google.golang.org/grpc v1.86.0
@@ -34,4 +34,4 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
-replace github.com/vinzenz/dachs => ../..
+replace github.com/ventrion/dachs => ../..

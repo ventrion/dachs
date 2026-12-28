@@ -39,9 +39,9 @@ import (
 	"encoding/json/jsontext"
 	"net/http"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/ui"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/ui"
 )
 
 // Options are the settings of a [Handler].

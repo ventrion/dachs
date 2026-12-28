@@ -13,8 +13,8 @@ import (
 	"slices"
 	"strconv"
 
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
 )
 
 const (

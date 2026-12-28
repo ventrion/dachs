@@ -3,8 +3,8 @@ package ask
 import (
 	"context"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/spec"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/spec"
 )
 
 // Register adds the ability ask_user to a registry, for agents that are described

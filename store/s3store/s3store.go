@@ -30,9 +30,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/awsauth"
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/internal/awsauth"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/store"
 )
 
 // Store implements [store.Store]. Only Bucket is needed. It must not be copied

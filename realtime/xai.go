@@ -7,10 +7,10 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/provider/xai"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/provider/xai"
 )
 
 // XAI is a voice model by xAI. It can search the web and posts on X, search

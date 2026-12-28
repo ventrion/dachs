@@ -9,7 +9,7 @@ import (
 	"go.opentelemetry.io/otel/log"
 	semconv "go.opentelemetry.io/otel/semconv/v1.45.0"
 
-	"github.com/vinzenz/dachs/evals"
+	"github.com/ventrion/dachs/evals"
 )
 
 // Scores returns a function that records the findings of evaluators as events

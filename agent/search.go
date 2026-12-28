@@ -6,11 +6,11 @@ import (
 	"encoding/json/jsontext"
 	"slices"
 
-	"github.com/vinzenz/dachs/internal/textsearch"
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/internal/textsearch"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/tool"
 )
 
 // SearchConfig configures how the model finds deferred tools.

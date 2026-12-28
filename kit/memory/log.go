@@ -8,11 +8,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/textsearch"
-	"github.com/vinzenz/dachs/internal/transcript"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/textsearch"
+	"github.com/ventrion/dachs/internal/transcript"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Log configures [WorkLog].

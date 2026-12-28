@@ -11,8 +11,8 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/tool"
 )
 
 // Action is what happens to a call.

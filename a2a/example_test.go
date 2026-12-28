@@ -6,9 +6,9 @@ import (
 	"log"
 	"net/http/httptest"
 
-	"github.com/vinzenz/dachs/a2a"
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
+	"github.com/ventrion/dachs/a2a"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
 )
 
 // One agent is served to others, and another one uses it as a tool.

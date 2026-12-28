@@ -4,7 +4,7 @@
 // Importing it makes them available to llm.Open, with the key in the usual
 // environment variable:
 //
-//	import _ "github.com/vinzenz/dachs/provider/systemone"
+//	import _ "github.com/ventrion/dachs/provider/systemone"
 //
 //	model, err := llm.Open("typesafe:jev-latest")
 //
@@ -41,10 +41,10 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/decision"
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/decision"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
 )
 
 // service is what differs between the services.

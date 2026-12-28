@@ -11,7 +11,7 @@ import (
 
 	"go.starlark.net/starlark"
 
-	"github.com/vinzenz/dachs/jsonschema"
+	"github.com/ventrion/dachs/jsonschema"
 )
 
 // maxNesting is how deep values can be nested that go in or out of a program.

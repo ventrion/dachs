@@ -4,10 +4,10 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/imagegen"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/transcribe"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/imagegen"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/transcribe"
 )
 
 func TestProviders(t *testing.T) {

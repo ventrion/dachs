@@ -63,7 +63,7 @@ model, err := llm.Open("openai:gpt-5.2") // key from OPENAI_API_KEY
 `llm.Open` knows the providers that are imported; `provider/all` imports them all:
 
 ```go
-import _ "github.com/vinzenz/dachs/provider/all"
+import _ "github.com/ventrion/dachs/provider/all"
 ```
 
 Or use a provider directly, which is type-safe and allows any setting:
@@ -156,4 +156,4 @@ use: `mcp`, `otel`, `yaml`, `realtime`, `kit/codemode`, `durable/temporal`,
 - [docs/SECURITY.md](docs/SECURITY.md): what protects against what, to read before strangers can
   reach your agent
 - [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md): rules and a map for working on it
-- `go doc github.com/vinzenz/dachs/agent`: every package has an overview with an example
+- `go doc github.com/ventrion/dachs/agent`: every package has an overview with an example

@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/llm"
 )
 
 func Test(t *testing.T) {

@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // Message is one entry of a conversation: a [*Request] or a [*Response].

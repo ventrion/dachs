@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/workspace"
 )
 
 func must(t *testing.T, err error) {

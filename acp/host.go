@@ -11,8 +11,8 @@ import (
 	"sync"
 	"unicode/utf8"
 
-	"github.com/vinzenz/dachs/internal/jsonrpc"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/internal/jsonrpc"
+	"github.com/ventrion/dachs/workspace"
 )
 
 const (

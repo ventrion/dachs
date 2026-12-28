@@ -10,15 +10,15 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/chat"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/ui"
-	"github.com/vinzenz/dachs/ui/vercel"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/chat"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/ui"
+	"github.com/ventrion/dachs/ui/vercel"
 )
 
 func model(steps ...agenttest.Step) *agenttest.Model {

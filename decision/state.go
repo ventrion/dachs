@@ -7,8 +7,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
 )
 
 // conversation is what a decision model gets to see of a history.

@@ -25,10 +25,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/tokens"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/pricing"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/tokens"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/pricing"
 )
 
 // Config configures [Auto].

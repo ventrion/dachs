@@ -5,8 +5,8 @@ package question
 import (
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/kit/ask"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/kit/ask"
 )
 
 // From returns the questions of a call. known is false if it is not a call of

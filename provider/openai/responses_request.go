@@ -8,8 +8,8 @@ import (
 	"slices"
 	"time"
 
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
 )
 
 // body builds the request for a response, or for the compaction of a conversation.

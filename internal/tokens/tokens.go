@@ -5,7 +5,7 @@ package tokens
 import (
 	"unicode"
 
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/llm"
 )
 
 // file is what an image or a page of a document costs, roughly.

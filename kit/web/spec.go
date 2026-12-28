@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/spec"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/spec"
 )
 
 // Register adds the ability web to a registry, for agents that are described by

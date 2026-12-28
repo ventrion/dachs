@@ -12,8 +12,8 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // dial connects a to an agent whose messages are written by hand.

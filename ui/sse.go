@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // Read decodes the JSON body of a POST request into v. Its errors are meant for

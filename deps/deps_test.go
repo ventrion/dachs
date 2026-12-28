@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/deps"
+	"github.com/ventrion/dachs/deps"
 )
 
 func TestLookup(t *testing.T) {

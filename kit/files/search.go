@@ -14,9 +14,9 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/vinzenz/dachs/internal/gitignore"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/internal/gitignore"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/workspace"
 )
 
 const (

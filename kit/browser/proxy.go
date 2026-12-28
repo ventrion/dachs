@@ -14,8 +14,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/safehttp"
-	"github.com/vinzenz/dachs/kit/web"
+	"github.com/ventrion/dachs/internal/safehttp"
+	"github.com/ventrion/dachs/kit/web"
 )
 
 // proxy is the only way out for a browser: a SOCKS5 server on this machine

@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // commandTime limits anything that should not take long.

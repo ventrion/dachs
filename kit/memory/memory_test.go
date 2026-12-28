@@ -11,14 +11,14 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/embedding"
-	"github.com/vinzenz/dachs/kit/compact"
-	"github.com/vinzenz/dachs/kit/memory"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/embedding"
+	"github.com/ventrion/dachs/kit/compact"
+	"github.com/ventrion/dachs/kit/memory"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/store"
 )
 
 func run(t *testing.T, m llm.Model, opts ...agent.Option) *agent.Result[string] {

@@ -5,10 +5,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/provider/compat"
-	"github.com/vinzenz/dachs/provider/openai"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/provider/compat"
+	"github.com/ventrion/dachs/provider/openai"
 )
 
 // mustThink lists the models OpenRouter does not let answer without reasoning,

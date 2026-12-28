@@ -13,8 +13,8 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/jsonschema"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/jsonschema"
 )
 
 // Evaluator judges a trial. It can return any number of scores, also none if

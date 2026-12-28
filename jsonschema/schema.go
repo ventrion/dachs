@@ -25,7 +25,7 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // Schema is a JSON Schema (draft 2020-12). The zero value accepts anything.

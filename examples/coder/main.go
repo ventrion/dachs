@@ -14,15 +14,15 @@ import (
 	"os"
 	"strings"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/kit/coder"
-	"github.com/vinzenz/dachs/kit/compact"
-	"github.com/vinzenz/dachs/kit/files"
-	"github.com/vinzenz/dachs/kit/limits"
-	"github.com/vinzenz/dachs/kit/plan"
-	"github.com/vinzenz/dachs/llm"
-	_ "github.com/vinzenz/dachs/provider/all"
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/kit/coder"
+	"github.com/ventrion/dachs/kit/compact"
+	"github.com/ventrion/dachs/kit/files"
+	"github.com/ventrion/dachs/kit/limits"
+	"github.com/ventrion/dachs/kit/plan"
+	"github.com/ventrion/dachs/llm"
+	_ "github.com/ventrion/dachs/provider/all"
+	"github.com/ventrion/dachs/workspace"
 )
 
 func newAgent(model llm.Model, ws workspace.Workspace) (*agent.Agent[string], error) {

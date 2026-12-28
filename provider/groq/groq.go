@@ -18,13 +18,13 @@ import (
 	"strings"
 	"uuid"
 
-	"github.com/vinzenz/dachs/internal/httpx"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/provider/compat"
-	"github.com/vinzenz/dachs/provider/openai"
-	"github.com/vinzenz/dachs/transcribe"
+	"github.com/ventrion/dachs/internal/httpx"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/provider/compat"
+	"github.com/ventrion/dachs/provider/openai"
+	"github.com/ventrion/dachs/transcribe"
 )
 
 const (

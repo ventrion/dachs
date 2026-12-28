@@ -11,8 +11,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // direct is a transport that calls a handler in this process, so that

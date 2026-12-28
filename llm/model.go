@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vinzenz/dachs/internal/registry"
-	"github.com/vinzenz/dachs/jsonschema"
+	"github.com/ventrion/dachs/internal/registry"
+	"github.com/ventrion/dachs/jsonschema"
 )
 
 // Model is a language model. Implementations must be safe for concurrent use.

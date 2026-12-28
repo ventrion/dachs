@@ -10,10 +10,10 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	at "github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/kit/ask"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	at "github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/kit/ask"
+	"github.com/ventrion/dachs/llm"
 )
 
 const two = `{"questions":[

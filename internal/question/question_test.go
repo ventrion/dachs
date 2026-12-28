@@ -4,9 +4,9 @@ import (
 	"encoding/json/jsontext"
 	"testing"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/kit/ask"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/kit/ask"
+	"github.com/ventrion/dachs/tool"
 )
 
 func Test(t *testing.T) {

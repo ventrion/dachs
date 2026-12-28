@@ -14,8 +14,8 @@ import (
 	"slices"
 	"sync"
 
-	"github.com/vinzenz/dachs/internal/registry"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/registry"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Model computes embeddings. Implementations are safe for concurrent use.

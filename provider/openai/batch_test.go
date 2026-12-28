@@ -10,9 +10,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/internal/replay"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/replay"
+	"github.com/ventrion/dachs/llm"
 )
 
 // requestsIn returns the bodies of the requests in an uploaded batch.

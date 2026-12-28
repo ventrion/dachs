@@ -34,7 +34,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/vinzenz/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/internal/jsonx"
 )
 
 // Graph is a workflow with a state of type S that turns an In into an Out.

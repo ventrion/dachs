@@ -5,8 +5,8 @@ import (
 	"testing"
 	"unicode/utf8"
 
-	"github.com/vinzenz/dachs/kit/convert"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/kit/convert"
+	"github.com/ventrion/dachs/llm"
 )
 
 // fuzz converts whatever it is given. wrap makes a file of the input.

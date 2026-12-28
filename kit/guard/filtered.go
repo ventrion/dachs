@@ -3,8 +3,8 @@ package guard
 import (
 	"context"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Unfiltered ends the run with [llm.ErrContentFiltered] if a content filter of

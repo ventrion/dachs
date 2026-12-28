@@ -9,11 +9,11 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/vinzenz/dachs/agent"
-	at "github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/kit/prompts"
-	"github.com/vinzenz/dachs/store"
+	"github.com/ventrion/dachs/agent"
+	at "github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/kit/prompts"
+	"github.com/ventrion/dachs/store"
 )
 
 func must[T any](v T, err error) func(*testing.T) T {

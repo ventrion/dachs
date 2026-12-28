@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/workspace"
+	"github.com/ventrion/dachs/workspace"
 )
 
 // here starts programs on this machine, the way the documentation of Remote

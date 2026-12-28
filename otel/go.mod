@@ -1,9 +1,9 @@
-module github.com/vinzenz/dachs/otel
+module github.com/ventrion/dachs/otel
 
 go 1.27
 
 require (
-	github.com/vinzenz/dachs v0.0.0
+	github.com/ventrion/dachs v0.0.0
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/log v1.48.0
 	go.opentelemetry.io/otel/metric v1.48.0
@@ -22,4 +22,4 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 )
 
-replace github.com/vinzenz/dachs => ..
+replace github.com/ventrion/dachs => ..

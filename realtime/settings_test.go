@@ -11,17 +11,17 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/internal/jsonx"
-	"github.com/vinzenz/dachs/jsonschema"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
-	"github.com/vinzenz/dachs/provider/compat"
-	"github.com/vinzenz/dachs/provider/google"
-	"github.com/vinzenz/dachs/provider/openai"
-	"github.com/vinzenz/dachs/provider/xai"
-	"github.com/vinzenz/dachs/realtime"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/internal/jsonx"
+	"github.com/ventrion/dachs/jsonschema"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
+	"github.com/ventrion/dachs/provider/compat"
+	"github.com/ventrion/dachs/provider/google"
+	"github.com/ventrion/dachs/provider/openai"
+	"github.com/ventrion/dachs/provider/xai"
+	"github.com/ventrion/dachs/realtime"
+	"github.com/ventrion/dachs/tool"
 )
 
 // connected returns the model with a way to reach a provider.

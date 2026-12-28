@@ -20,13 +20,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/vinzenz/dachs/agent"
-	"github.com/vinzenz/dachs/agenttest"
-	"github.com/vinzenz/dachs/kit/browser"
-	"github.com/vinzenz/dachs/kit/web"
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/spec"
-	"github.com/vinzenz/dachs/tool"
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/kit/browser"
+	"github.com/ventrion/dachs/kit/web"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/spec"
+	"github.com/ventrion/dachs/tool"
 )
 
 // chromium returns the installed browser. Without one the test is skipped.

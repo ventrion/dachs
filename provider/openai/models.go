@@ -3,8 +3,8 @@ package openai
 import (
 	"strings"
 
-	"github.com/vinzenz/dachs/llm"
-	"github.com/vinzenz/dachs/native"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/native"
 )
 
 // reasoning describes what a family of models accepts. The facts are those

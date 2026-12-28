@@ -17,10 +17,10 @@ import (
 	_ "github.com/jackc/pgx/v5/stdlib"
 	_ "modernc.org/sqlite"
 
-	"github.com/vinzenz/dachs/durable"
-	"github.com/vinzenz/dachs/store"
-	"github.com/vinzenz/dachs/store/sqlstore"
-	"github.com/vinzenz/dachs/store/storetest"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/store"
+	"github.com/ventrion/dachs/store/sqlstore"
+	"github.com/ventrion/dachs/store/storetest"
 )
 
 func open(t *testing.T, driver, dsn string) *sql.DB {

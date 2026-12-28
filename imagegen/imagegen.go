@@ -7,8 +7,8 @@ package imagegen
 import (
 	"context"
 
-	"github.com/vinzenz/dachs/internal/registry"
-	"github.com/vinzenz/dachs/llm"
+	"github.com/ventrion/dachs/internal/registry"
+	"github.com/ventrion/dachs/llm"
 )
 
 // Model makes images from a description. Implementations are safe for
