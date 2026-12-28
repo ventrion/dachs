@@ -826,6 +826,7 @@ func testLostAnswer(t *testing.T, b *browser) {
 			p.click(".tool .ask .main")
 			<-started
 			if way == "stop" {
+				p.wait(`last(current).parts.some(p => p.state === 'input-available')`) // the page knows that it has begun
 				p.button("Stop")
 				p.done()
 			} else {
