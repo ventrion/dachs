@@ -1,0 +1,57 @@
+{
+ "source": "models/cassettes/test_typesafe/test_an_output_function_is_a_hand_off_jev_picks",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.typesafe.ai/v1/systemone",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "jev-latest",
+    "questions": {
+     "Ticket.urgent": {
+      "instructions": {
+       "field": "urgent",
+       "premise": "If the user's request calls for Ticket: Triage a support ticket.",
+       "question": "Does this need a reply within the hour?"
+      },
+      "type": "noul"
+     },
+     "route": {
+      "criteria": {
+       "Ticket": "Triage a support ticket.",
+       "escalate": "Hand the ticket to a person on the support team."
+      },
+      "instructions": "Which of these does this call for?",
+      "type": "choice"
+     }
+    },
+    "state": "I have explained this to your bot four times. I want a person to call me back today."
+   },
+   "response": {
+    "answers": {
+     "Ticket.urgent": {
+      "noul": 0.71,
+      "type": "noul"
+     },
+     "route": {
+      "choice": "escalate",
+      "confidence": 1.0,
+      "probabilities": {
+       "Ticket": 0.0,
+       "escalate": 1.0
+      },
+      "type": "choice"
+     }
+    },
+    "model": "jev-1.13.0",
+    "usage": {
+     "input_tokens": 398,
+     "output_tokens": 54
+    }
+   }
+  }
+ ]
+}

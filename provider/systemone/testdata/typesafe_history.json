@@ -1,0 +1,94 @@
+{
+ "source": "models/cassettes/test_typesafe/test_message_history",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.typesafe.ai/v1/systemone",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "jev-latest",
+    "questions": {
+     "response": {
+      "instructions": {
+       "instructions": "Does the latest message mention a fruit?"
+      },
+      "type": "noul"
+     }
+    },
+    "state": {
+     "prompt": "I like apples."
+    }
+   },
+   "response": {
+    "answers": {
+     "response": {
+      "noul": 0.99,
+      "type": "noul"
+     }
+    },
+    "model": "jev-1.13.0",
+    "usage": {
+     "input_tokens": 290,
+     "output_tokens": 20
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://api.typesafe.ai/v1/systemone",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "jev-latest",
+    "questions": {
+     "response": {
+      "instructions": {
+       "instructions": "Does the latest message mention a fruit?"
+      },
+      "type": "noul"
+     }
+    },
+    "state": {
+     "history": [
+      {
+       "user": "I like apples."
+      },
+      {
+       "tool_call": {
+        "args": {
+         "response": true
+        },
+        "name": "final_result"
+       }
+      },
+      {
+       "tool_return": {
+        "content": "Final result processed.",
+        "name": "final_result"
+       }
+      }
+     ],
+     "prompt": "And bicycles."
+    }
+   },
+   "response": {
+    "answers": {
+     "response": {
+      "noul": 0.05,
+      "type": "noul"
+     }
+    },
+    "model": "jev-1.13.0",
+    "usage": {
+     "input_tokens": 367,
+     "output_tokens": 20
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "source": "models/cassettes/test_snowflake/test_snowflake_thinking_streaming",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://myorg-myaccount.snowflakecomputing.com/api/v2/cortex/v1/chat/completions",
+   "status": 200,
+   "header": {
+    "content-type": "text/event-stream"
+   },
+   "request": {
+    "messages": [
+     {
+      "content": "What is 15 * 27?",
+      "role": "user"
+     }
+    ],
+    "model": "claude-sonnet-4-6",
+    "reasoning": {
+     "effort": "low"
+    },
+    "stream": true,
+    "stream_options": {
+     "include_usage": true
+    },
+    "temperature": 1
+   },
+   "response": "data: {\"choices\":[{\"delta\":{\"content\":\"\",\"reasoning_details\":[{\"format\":\"anthropic-claude-v1\",\"id\":\"reasoning-text-1\",\"index\":0,\"text\":\"15\",\"type\":\"reasoning.text\"}],\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\"\",\"reasoning_details\":[{\"format\":\"anthropic-claude-v1\",\"id\":\"reasoning-text-1\",\"index\":0,\"text\":\" * 27 = 405\",\"type\":\"reasoning.text\"}],\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\"\",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\"\",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\"15 × 27 = **\",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\"405**\\n\\nHere\",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\"'s the breakdown\",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\":\\n- 15 × \",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\"20\",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\" = 300\\n- 15\",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\" × 7 = 105\",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\"\\n- 300 + 105\",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\" = **\",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\"405**\",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[{\"delta\":{\"content\":\"\",\"refusal\":\"\",\"role\":\"assistant\",\"tool_calls\":null},\"index\":0,\"logprobs\":{\"content\":null,\"refusal\":null}}],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\"}\n\ndata: {\"choices\":[],\"created\":0,\"id\":\"\",\"model\":\"claude-sonnet-4-6\",\"object\":\"chat.completion.chunk\",\"service_tier\":\"\",\"system_fingerprint\":\"\",\"usage\":{\"completion_tokens\":73,\"completion_tokens_details\":{\"accepted_prediction_tokens\":0,\"audio_tokens\":0,\"reasoning_tokens\":0,\"rejected_prediction_tokens\":0},\"prompt_tokens\":45,\"prompt_tokens_details\":{\"audio_tokens\":0,\"cached_tokens\":0},\"total_tokens\":118}}\n\ndata: [DONE]\n\n"
+  }
+ ]
+}

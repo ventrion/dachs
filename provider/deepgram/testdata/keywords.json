@@ -1,0 +1,142 @@
+{
+ "source": "cassettes/test_transcription_providers/test_deepgram_nova3_multilingual_keyterms_and_segment_vcr",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.deepgram.com/v1/listen?model=nova-3&language=multi&language_hint=en&language_hint=es&utterances=true&keyterm=Marcelo&keyterm=Pydantic",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "type": "audio/mpeg"
+   },
+   "response": {
+    "metadata": {
+     "transaction_key": "deprecated",
+     "request_id": "01a27cbf-b186-72de-a1f2-2449c25715d5",
+     "sha256": "320a252417d27f0154347d3e8bc217a3c1299bad09afb877df43a1d670d69340",
+     "created": "2026-12-16T02:47:47.559Z",
+     "duration": 4.488,
+     "channels": 1,
+     "models": [
+      "ba64e3ac-0d4f-444a-912f-08c030b3445e"
+     ],
+     "model_info": {
+      "ba64e3ac-0d4f-444a-912f-08c030b3445e": {
+       "name": "general-nova-3",
+       "version": "2026-10-16.1",
+       "arch": "nova-3"
+      }
+     }
+    },
+    "results": {
+     "channels": [
+      {
+       "alternatives": [
+        {
+         "transcript": "hello my name is marcelo",
+         "confidence": 1.0,
+         "languages": [
+          "en"
+         ],
+         "languages_hinted": [
+          "en",
+          "es"
+         ],
+         "words": [
+          {
+           "word": "hello",
+           "start": 1.5999999,
+           "end": 2.32,
+           "confidence": 0.78515625,
+           "language": "en"
+          },
+          {
+           "word": "my",
+           "start": 2.32,
+           "end": 2.6399999,
+           "confidence": 1.0,
+           "language": "en"
+          },
+          {
+           "word": "name",
+           "start": 2.6399999,
+           "end": 3.12,
+           "confidence": 1.0,
+           "language": "en"
+          },
+          {
+           "word": "is",
+           "start": 3.12,
+           "end": 3.4399998,
+           "confidence": 1.0,
+           "language": "en"
+          },
+          {
+           "word": "marcelo",
+           "start": 3.4399998,
+           "end": 5.44,
+           "confidence": 1.0,
+           "language": "en"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "utterances": [
+      {
+       "start": 1.5999999,
+       "end": 5.44,
+       "confidence": 0.95703125,
+       "channel": 0,
+       "transcript": "hello my name is marcelo",
+       "languages": [
+        "en"
+       ],
+       "words": [
+        {
+         "word": "hello",
+         "start": 1.5999999,
+         "end": 2.32,
+         "confidence": 0.78515625,
+         "language": "en"
+        },
+        {
+         "word": "my",
+         "start": 2.32,
+         "end": 2.6399999,
+         "confidence": 1.0,
+         "language": "en"
+        },
+        {
+         "word": "name",
+         "start": 2.6399999,
+         "end": 3.12,
+         "confidence": 1.0,
+         "language": "en"
+        },
+        {
+         "word": "is",
+         "start": 3.12,
+         "end": 3.4399998,
+         "confidence": 1.0,
+         "language": "en"
+        },
+        {
+         "word": "marcelo",
+         "start": 3.4399998,
+         "end": 5.44,
+         "confidence": 1.0,
+         "language": "en"
+        }
+       ],
+       "id": "add9c7cb-f91e-4912-bdfd-348c5896c1d3"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

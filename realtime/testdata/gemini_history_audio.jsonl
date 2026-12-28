@@ -1,0 +1,25 @@
+{"sent":{"setup":{"model":"models/gemini-3.8-live","generationConfig":{"responseModalities":["AUDIO"]},"systemInstruction":{"parts":[{"text":"Answer in one short sentence."}],"role":"user"},"inputAudioTranscription":{},"outputAudioTranscription":{}}}}
+{"received":{"setupComplete":{}}}
+{"sent":{"client_content":{"turns":[{"parts":[{"inlineData":{"data":"AgACAAEAAQACAAEAAQACAAIAAgACAAIAAgACAAIAAgAC","mime_type":"audio/pcm;rate=16000"}}],"role":"user"},{"parts":[{"text":"Nice to meet you!"}],"role":"model"}],"turnComplete":false}}}
+{"sent":{"client_content":{"turns":[{"parts":[{"text":"What is my name?"}],"role":"user"}],"turnComplete":true}}}
+{"received":{"sessionResumptionUpdate":{"newHandle":"5e765a01-4d2b-4497-be7c-5a8fb9f540d6","resumable":true}}}
+{"received":{}}
+{"received":{"serverContent":{}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AwAVAAwAAAAMABQABAAAAAoAFQACAAoAFgD9/wkAFAAJ"}}],"role":"model"},"outputTranscription":{"text":"Your name "}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"+hECE80T9hDVEb0TSRTqFOoUDhQqFMYU0BNuE7QTxBLV"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Yel56QbsPu6175jw3fA58ov13ffy93f6lP4lAS4E/wQW"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"1/zF+qD6TvpZ+lD5avfw8/3teeqG6EflueZk69DqPO6J"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"yuaf4/nj3eby6ZDsu+6a8UT3Of7XA1QHLgkvC5gP/RU5"}}],"role":"model"},"outputTranscription":{"text":"is Alice."}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"J/ffB53/ffphBbj/2vjcBowA/vgxB40Ah/dpCIcAwPfE"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Y/8V/+wAYwFp/7z+OwDFAMD/gf+QALX/Uf+NAPX/Uf8o"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"EwAOAAcABgAGAAYACAAKAAAA/v8CAAAAAQD9//n/+f/4"}}],"role":"model"}}}}
+{"received":{"serverContent":{"generationComplete":true}}}
+{"received":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":618,"responseTokenCount":46,"totalTokenCount":664,"promptTokensDetails":[{"modality":"TEXT","tokenCount":317},{"modality":"AUDIO","tokenCount":264}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":46}],"thoughtsTokenCount":50}}}

@@ -1,0 +1,199 @@
+{
+ "source": "models/cassettes/test_google_batch_vcr/test_gemini_batch_mixes_successes_and_errors",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://generativelanguage.googleapis.com/upload/v1beta/files",
+   "status": 200,
+   "header": {
+    "content-type": "text/plain; charset=utf-8",
+    "x-goog-upload-url": "https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=AP6rU80njSi5Y-YydZMMwbeMc6QTFLqwtDOPi65qO2rq3D0iNnYVkgasgDz8nsM9AssKF5C_OXdV2agGqt6kQeDOCk85zyT_fUsa1NB7w4kQd7U&upload_protocol=resumable"
+   },
+   "request": {
+    "file": {
+     "display_name": "pydantic-ai-batch",
+     "mime_type": "application/jsonl",
+     "size_bytes": 374
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=AP6rU80njSi5Y-YydZMMwbeMc6QTFLqwtDOPi65qO2rq3D0iNnYVkgasgDz8nsM9AssKF5C_OXdV2agGqt6kQeDOCk85zyT_fUsa1NB7w4kQd7U&upload_protocol=resumable",
+   "status": 200,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "request": "{\"key\":\"batch-ok\",\"request\":{\"contents\":[{\"parts\":[{\"text\":\"Reply with just OK.\"}],\"role\":\"user\"}],\"generationConfig\":{\"maxOutputTokens\":8,\"responseModalities\":[\"TEXT\"]}}}\n{\"key\":\"batch-error\",\"request\":{\"contents\":[{\"parts\":[{\"text\":\"Reply with just OK.\"}],\"role\":\"user\"}],\"cachedContent\":\"cachedContents/does-not-exist\",\"generationConfig\":{\"responseModalities\":[\"TEXT\"]}}}",
+   "response": {
+    "file": {
+     "name": "files/4zpevhqg0vzp",
+     "displayName": "pydantic-ai-batch",
+     "mimeType": "application/jsonl",
+     "sizeBytes": "374",
+     "createTime": "2026-10-22T00:28:46.355146Z",
+     "updateTime": "2026-10-22T00:28:46.355146Z",
+     "expirationTime": "2026-10-24T00:28:46.099515252Z",
+     "sha256Hash": "Y2QyYTVkN2IxMWU3YjRhNjU3Y2VhZmNlYWMzN2Q5YTFlZGNiZDZlOGExMjVjNzQ2OTI5Y2I3ZDMyZDYwY2YyMQ==",
+     "uri": "https://generativelanguage.googleapis.com/v1beta/files/4zpevhqg0vzp",
+     "state": "ACTIVE",
+     "source": "UPLOADED"
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:batchGenerateContent",
+   "status": 200,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "request": {
+    "batch": {
+     "inputConfig": {
+      "fileName": "files/4zpevhqg0vzp"
+     },
+     "displayName": "pydantic-ai-batch"
+    }
+   },
+   "response": {
+    "name": "batches/kinm0qmhyi22nuhyfzacwol1b88xizebrbci",
+    "metadata": {
+     "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatch",
+     "model": "models/gemini-2.5-flash-lite",
+     "displayName": "pydantic-ai-batch",
+     "inputConfig": {
+      "fileName": "files/4zpevhqg0vzp"
+     },
+     "createTime": "2026-10-22T00:28:46.589251295Z",
+     "updateTime": "2026-10-22T00:28:46.589251295Z",
+     "batchStats": {
+      "requestCount": "2",
+      "pendingRequestCount": "2"
+     },
+     "state": "BATCH_STATE_PENDING",
+     "name": "batches/kinm0qmhyi22nuhyfzacwol1b88xizebrbci"
+    }
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://generativelanguage.googleapis.com/v1beta/batches/kinm0qmhyi22nuhyfzacwol1b88xizebrbci",
+   "status": 200,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "response": {
+    "name": "batches/kinm0qmhyi22nuhyfzacwol1b88xizebrbci",
+    "metadata": {
+     "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatch",
+     "model": "models/gemini-2.5-flash-lite",
+     "displayName": "pydantic-ai-batch",
+     "inputConfig": {
+      "fileName": "files/4zpevhqg0vzp"
+     },
+     "createTime": "2026-10-22T00:28:46.589251295Z",
+     "updateTime": "2026-10-22T00:28:46.589251295Z",
+     "batchStats": {
+      "requestCount": "2",
+      "pendingRequestCount": "2"
+     },
+     "state": "BATCH_STATE_RUNNING",
+     "name": "batches/kinm0qmhyi22nuhyfzacwol1b88xizebrbci"
+    }
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://generativelanguage.googleapis.com/v1beta/batches/kinm0qmhyi22nuhyfzacwol1b88xizebrbci",
+   "status": 200,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "response": {
+    "name": "batches/kinm0qmhyi22nuhyfzacwol1b88xizebrbci",
+    "metadata": {
+     "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatch",
+     "model": "models/gemini-2.5-flash-lite",
+     "displayName": "pydantic-ai-batch",
+     "inputConfig": {
+      "fileName": "files/4zpevhqg0vzp"
+     },
+     "output": {
+      "responsesFile": "files/batch-kinm0qmhyi22nuhyfzacwol1b88xizebrbci"
+     },
+     "createTime": "2026-10-22T00:28:46.589251295Z",
+     "endTime": "2026-10-22T00:30:13.378689355Z",
+     "updateTime": "2026-10-22T00:30:13.378689375Z",
+     "batchStats": {
+      "requestCount": "2",
+      "successfulRequestCount": "1",
+      "failedRequestCount": "1"
+     },
+     "state": "BATCH_STATE_SUCCEEDED",
+     "name": "batches/kinm0qmhyi22nuhyfzacwol1b88xizebrbci"
+    },
+    "done": true,
+    "response": {
+     "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatchOutput",
+     "responsesFile": "files/batch-kinm0qmhyi22nuhyfzacwol1b88xizebrbci"
+    }
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://generativelanguage.googleapis.com/v1beta/batches/kinm0qmhyi22nuhyfzacwol1b88xizebrbci",
+   "status": 200,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "response": {
+    "name": "batches/kinm0qmhyi22nuhyfzacwol1b88xizebrbci",
+    "metadata": {
+     "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatch",
+     "model": "models/gemini-2.5-flash-lite",
+     "displayName": "pydantic-ai-batch",
+     "inputConfig": {
+      "fileName": "files/4zpevhqg0vzp"
+     },
+     "output": {
+      "responsesFile": "files/batch-kinm0qmhyi22nuhyfzacwol1b88xizebrbci"
+     },
+     "createTime": "2026-10-22T00:28:46.589251295Z",
+     "endTime": "2026-10-22T00:30:13.378689355Z",
+     "updateTime": "2026-10-22T00:30:13.378689375Z",
+     "batchStats": {
+      "requestCount": "2",
+      "successfulRequestCount": "1",
+      "failedRequestCount": "1"
+     },
+     "state": "BATCH_STATE_SUCCEEDED",
+     "name": "batches/kinm0qmhyi22nuhyfzacwol1b88xizebrbci"
+    },
+    "done": true,
+    "response": {
+     "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatchOutput",
+     "responsesFile": "files/batch-kinm0qmhyi22nuhyfzacwol1b88xizebrbci"
+    }
+   }
+  },
+  {
+   "method": "DELETE",
+   "url": "https://generativelanguage.googleapis.com/v1beta/files/4zpevhqg0vzp",
+   "status": 200,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "response": {}
+  },
+  {
+   "method": "GET",
+   "url": "https://generativelanguage.googleapis.com/v1beta/files/batch-kinm0qmhyi22nuhyfzacwol1b88xizebrbci:download?alt=media",
+   "status": 200,
+   "header": {
+    "content-type": "application/jsonl"
+   },
+   "response": "{\"response\":{\"candidates\":[{\"content\":{\"parts\":[{\"text\":\"OK\"}],\"role\":\"model\"},\"finishReason\":\"STOP\",\"index\":0}],\"usageMetadata\":{\"promptTokenCount\":6,\"candidatesTokenCount\":1,\"totalTokenCount\":7,\"promptTokensDetails\":[{\"modality\":\"TEXT\",\"tokenCount\":6}],\"serviceTier\":\"SERVICE_TIER_STANDARD\"},\"modelVersion\":\"gemini-2.5-flash-lite\",\"responseId\":\"ClnZaomALM-y_PUP7_Wp0Qs\"},\"key\":\"batch-ok\"}\n{\"error\":{\"code\":7,\"message\":\"The caller does not have permission\"},\"key\":\"batch-error\"}\n"
+  }
+ ]
+}

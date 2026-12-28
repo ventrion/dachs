@@ -1,0 +1,33 @@
+{
+ "source": "models/cassettes/test_google_decisions/test_option_label_too_long",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://generativelanguage.googleapis.com/v1beta/decisions",
+   "status": 400,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "request": {
+    "model": "gemini-decision-1",
+    "input": "I want my money back.",
+    "questions": {
+     "q0": {
+      "type": "choice",
+      "instructions": "How should we handle this?",
+      "criteria": {
+       "refund": null,
+       "refund the customer xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx": null
+      }
+     }
+    }
+   },
+   "response": {
+    "error": {
+     "message": "* CreateDecisionRequest.questions[q0].choice.criteria[refund the customer xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx]: must have an id of at most 128 characters\n",
+     "code": "invalid_request"
+    }
+   }
+  }
+ ]
+}

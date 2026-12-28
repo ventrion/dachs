@@ -1,0 +1,56 @@
+{
+ "source": "models/cassettes/test_bedrock/test_bedrock_count_tokens_tool_config",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://bedrock-runtime.us-east-1.amazonaws.com/model/anthropic.claude-sonnet-4-6/count-tokens",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "input": {
+     "converse": {
+      "messages": [
+       {
+        "role": "user",
+        "content": [
+         {
+          "text": "What is the weather in Paris?"
+         }
+        ]
+       }
+      ],
+      "system": [],
+      "toolConfig": {
+       "tools": [
+        {
+         "toolSpec": {
+          "name": "get_weather",
+          "inputSchema": {
+           "json": {
+            "type": "object",
+            "properties": {
+             "location": {
+              "type": "string"
+             }
+            }
+           }
+          },
+          "description": "Get the weather for a location"
+         }
+        }
+       ],
+       "toolChoice": {
+        "auto": {}
+       }
+      }
+     }
+    }
+   },
+   "response": {
+    "inputTokens": 576
+   }
+  }
+ ]
+}

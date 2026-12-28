@@ -1,0 +1,54 @@
+{
+ "source": "cassettes/test_transcription_providers/test_cohere_transcribe_2_vcr",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.cohere.com/v2/audio/transcriptions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "cohere-transcribe-2.0",
+    "language": "auto",
+    "response_format": "verbose_json",
+    "transcript_mode": "verbatim",
+    "timestamp_granularities[]": "word",
+    "file": "audio.mp3 (audio/mpeg)"
+   },
+   "response": {
+    "duration": 4.488,
+    "language": "auto",
+    "segments": [],
+    "text": "Hello, my name is Marcelo.",
+    "words": [
+     {
+      "end": 2.16,
+      "start": 1.68,
+      "word": "Hello,"
+     },
+     {
+      "end": 2.56,
+      "start": 2.32,
+      "word": "my"
+     },
+     {
+      "end": 2.96,
+      "start": 2.56,
+      "word": "name"
+     },
+     {
+      "end": 3.44,
+      "start": 3.2,
+      "word": "is"
+     },
+     {
+      "end": 4.0,
+      "start": 3.44,
+      "word": "Marcelo."
+     }
+    ]
+   }
+  }
+ ]
+}

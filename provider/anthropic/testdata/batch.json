@@ -1,0 +1,321 @@
+{
+ "source": "models/cassettes/test_anthropic_batch_vcr/test_anthropic_batch_roundtrip[None]",
+ "exchanges": [
+  {
+   "method": "GET",
+   "url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01HVQo46GcUpDZNzhD8UXsK9/results",
+   "status": 200,
+   "header": {
+    "content-type": "application/x-jsonl"
+   },
+   "response": "{\"custom_id\":\"pydantic-ai-batch-one\",\"result\":{\"type\":\"succeeded\",\"message\":{\"model\":\"claude-haiku-4-5-20251001\",\"id\":\"msg_011Cg4npiaCzoc8BMpQcFSjb\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"OK.\"}],\"container\":null,\"stop_reason\":\"end_turn\",\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":11,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":0},\"output_tokens\":5,\"service_tier\":\"batch\",\"inference_geo\":\"not_available\",\"speed\":\"standard\"},\"diagnostics\":null}}}\n{\"custom_id\":\"pydantic-ai-batch-two\",\"result\":{\"type\":\"succeeded\",\"message\":{\"model\":\"claude-haiku-4-5-20251001\",\"id\":\"msg_011Cg4npk8idpud8Gw4EQnFN\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"OK.\"}],\"container\":null,\"stop_reason\":\"end_turn\",\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":11,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":0},\"output_tokens\":5,\"service_tier\":\"batch\",\"inference_geo\":\"not_available\",\"speed\":\"standard\"},\"diagnostics\":null}}}\n"
+  },
+  {
+   "method": "GET",
+   "url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01HVQo46GcUpDZNzhD8UXsK9?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "application/json",
+    "retry-after": "10"
+   },
+   "response": {
+    "id": "msgbatch_01HVQo46GcUpDZNzhD8UXsK9",
+    "type": "message_batch",
+    "processing_status": "in_progress",
+    "request_counts": {
+     "processing": 2,
+     "succeeded": 0,
+     "errored": 0,
+     "canceled": 0,
+     "expired": 0
+    },
+    "ended_at": null,
+    "created_at": "2026-10-15T22:12:10.300318+00:00",
+    "expires_at": "2026-10-16T22:12:10.300318+00:00",
+    "archived_at": null,
+    "cancel_initiated_at": null,
+    "results_url": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01HVQo46GcUpDZNzhD8UXsK9?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "application/json",
+    "retry-after": "10"
+   },
+   "response": {
+    "id": "msgbatch_01HVQo46GcUpDZNzhD8UXsK9",
+    "type": "message_batch",
+    "processing_status": "in_progress",
+    "request_counts": {
+     "processing": 2,
+     "succeeded": 0,
+     "errored": 0,
+     "canceled": 0,
+     "expired": 0
+    },
+    "ended_at": null,
+    "created_at": "2026-10-15T22:12:10.300318+00:00",
+    "expires_at": "2026-10-16T22:12:10.300318+00:00",
+    "archived_at": null,
+    "cancel_initiated_at": null,
+    "results_url": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01HVQo46GcUpDZNzhD8UXsK9?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "application/json",
+    "retry-after": "10"
+   },
+   "response": {
+    "id": "msgbatch_01HVQo46GcUpDZNzhD8UXsK9",
+    "type": "message_batch",
+    "processing_status": "in_progress",
+    "request_counts": {
+     "processing": 2,
+     "succeeded": 0,
+     "errored": 0,
+     "canceled": 0,
+     "expired": 0
+    },
+    "ended_at": null,
+    "created_at": "2026-10-15T22:12:10.300318+00:00",
+    "expires_at": "2026-10-16T22:12:10.300318+00:00",
+    "archived_at": null,
+    "cancel_initiated_at": null,
+    "results_url": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01HVQo46GcUpDZNzhD8UXsK9?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "application/json",
+    "retry-after": "10"
+   },
+   "response": {
+    "id": "msgbatch_01HVQo46GcUpDZNzhD8UXsK9",
+    "type": "message_batch",
+    "processing_status": "in_progress",
+    "request_counts": {
+     "processing": 2,
+     "succeeded": 0,
+     "errored": 0,
+     "canceled": 0,
+     "expired": 0
+    },
+    "ended_at": null,
+    "created_at": "2026-10-15T22:12:10.300318+00:00",
+    "expires_at": "2026-10-16T22:12:10.300318+00:00",
+    "archived_at": null,
+    "cancel_initiated_at": null,
+    "results_url": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01HVQo46GcUpDZNzhD8UXsK9?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "application/json",
+    "retry-after": "10"
+   },
+   "response": {
+    "id": "msgbatch_01HVQo46GcUpDZNzhD8UXsK9",
+    "type": "message_batch",
+    "processing_status": "in_progress",
+    "request_counts": {
+     "processing": 2,
+     "succeeded": 0,
+     "errored": 0,
+     "canceled": 0,
+     "expired": 0
+    },
+    "ended_at": null,
+    "created_at": "2026-10-15T22:12:10.300318+00:00",
+    "expires_at": "2026-10-16T22:12:10.300318+00:00",
+    "archived_at": null,
+    "cancel_initiated_at": null,
+    "results_url": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01HVQo46GcUpDZNzhD8UXsK9?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "application/json",
+    "retry-after": "10"
+   },
+   "response": {
+    "id": "msgbatch_01HVQo46GcUpDZNzhD8UXsK9",
+    "type": "message_batch",
+    "processing_status": "in_progress",
+    "request_counts": {
+     "processing": 2,
+     "succeeded": 0,
+     "errored": 0,
+     "canceled": 0,
+     "expired": 0
+    },
+    "ended_at": null,
+    "created_at": "2026-10-15T22:12:10.300318+00:00",
+    "expires_at": "2026-10-16T22:12:10.300318+00:00",
+    "archived_at": null,
+    "cancel_initiated_at": null,
+    "results_url": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01HVQo46GcUpDZNzhD8UXsK9?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "application/json",
+    "retry-after": "10"
+   },
+   "response": {
+    "id": "msgbatch_01HVQo46GcUpDZNzhD8UXsK9",
+    "type": "message_batch",
+    "processing_status": "in_progress",
+    "request_counts": {
+     "processing": 2,
+     "succeeded": 0,
+     "errored": 0,
+     "canceled": 0,
+     "expired": 0
+    },
+    "ended_at": null,
+    "created_at": "2026-10-15T22:12:10.300318+00:00",
+    "expires_at": "2026-10-16T22:12:10.300318+00:00",
+    "archived_at": null,
+    "cancel_initiated_at": null,
+    "results_url": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01HVQo46GcUpDZNzhD8UXsK9?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "id": "msgbatch_01HVQo46GcUpDZNzhD8UXsK9",
+    "type": "message_batch",
+    "processing_status": "ended",
+    "request_counts": {
+     "processing": 0,
+     "succeeded": 2,
+     "errored": 0,
+     "canceled": 0,
+     "expired": 0
+    },
+    "ended_at": "2026-10-15T22:13:23.819059+00:00",
+    "created_at": "2026-10-15T22:12:10.300318+00:00",
+    "expires_at": "2026-10-16T22:12:10.300318+00:00",
+    "archived_at": null,
+    "cancel_initiated_at": null,
+    "results_url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01HVQo46GcUpDZNzhD8UXsK9/results"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01HVQo46GcUpDZNzhD8UXsK9?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "id": "msgbatch_01HVQo46GcUpDZNzhD8UXsK9",
+    "type": "message_batch",
+    "processing_status": "ended",
+    "request_counts": {
+     "processing": 0,
+     "succeeded": 2,
+     "errored": 0,
+     "canceled": 0,
+     "expired": 0
+    },
+    "ended_at": "2026-10-15T22:13:23.819059+00:00",
+    "created_at": "2026-10-15T22:12:10.300318+00:00",
+    "expires_at": "2026-10-16T22:12:10.300318+00:00",
+    "archived_at": null,
+    "cancel_initiated_at": null,
+    "results_url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01HVQo46GcUpDZNzhD8UXsK9/results"
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://api.anthropic.com/v1/messages/batches?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "requests": [
+     {
+      "custom_id": "pydantic-ai-batch-one",
+      "params": {
+       "max_tokens": 8,
+       "messages": [
+        {
+         "role": "user",
+         "content": [
+          {
+           "text": "Reply with OK.",
+           "type": "text"
+          }
+         ]
+        }
+       ],
+       "model": "claude-haiku-4-5"
+      }
+     },
+     {
+      "custom_id": "pydantic-ai-batch-two",
+      "params": {
+       "max_tokens": 8,
+       "messages": [
+        {
+         "role": "user",
+         "content": [
+          {
+           "text": "Reply with OK.",
+           "type": "text"
+          }
+         ]
+        }
+       ],
+       "model": "claude-haiku-4-5"
+      }
+     }
+    ]
+   },
+   "response": {
+    "id": "msgbatch_01HVQo46GcUpDZNzhD8UXsK9",
+    "type": "message_batch",
+    "processing_status": "in_progress",
+    "request_counts": {
+     "processing": 2,
+     "succeeded": 0,
+     "errored": 0,
+     "canceled": 0,
+     "expired": 0
+    },
+    "ended_at": null,
+    "created_at": "2026-10-15T22:12:10.300318+00:00",
+    "expires_at": "2026-10-16T22:12:10.300318+00:00",
+    "archived_at": null,
+    "cancel_initiated_at": null,
+    "results_url": null
+   }
+  }
+ ]
+}

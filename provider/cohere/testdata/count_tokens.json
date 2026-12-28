@@ -1,0 +1,36 @@
+{
+ "source": "cassettes/test_embeddings/TestCohere.test_count_tokens",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.cohere.com/v1/tokenize",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "embed-v4.0",
+    "text": "Hello, world!"
+   },
+   "response": {
+    "meta": {
+     "api_version": {
+      "version": "1"
+     }
+    },
+    "token_strings": [
+     "Hello",
+     ",",
+     " world",
+     "!"
+    ],
+    "tokens": [
+     9707,
+     11,
+     1879,
+     0
+    ]
+   }
+  }
+ ]
+}

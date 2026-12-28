@@ -1,0 +1,162 @@
+{
+ "source": "models/cassettes/test_decision_instrumentation/test_past_the_cutoff_a_route_is_picked_then_filled",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.typesafe.ai/v1/systemone",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "jev-latest",
+    "questions": {
+     "route": {
+      "criteria": {
+       "BillingReview": "Review a billing complaint in full.",
+       "OutageReport": "Report a service outage the customer ran into."
+      },
+      "instructions": "Which of these does this call for?",
+      "type": "choice"
+     }
+    },
+    "state": "You charged me twice this month. Refund it or I cancel."
+   },
+   "response": {
+    "answers": {
+     "route": {
+      "choice": "BillingReview",
+      "confidence": 1.0,
+      "probabilities": {
+       "BillingReview": 1.0,
+       "OutageReport": 0.0
+      },
+      "type": "choice"
+     }
+    },
+    "model": "jev-1.13.0",
+    "usage": {
+     "input_tokens": 343,
+     "output_tokens": 42
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://api.typesafe.ai/v1/systemone",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "jev-latest",
+    "questions": {
+     "angry": {
+      "instructions": {
+       "field": "angry",
+       "premise": "If the user's request calls for BillingReview: Review a billing complaint in full.",
+       "question": "Does the customer sound angry, rather than just frustrated?"
+      },
+      "type": "noul"
+     },
+     "channel": {
+      "criteria": {
+       "chat": null,
+       "email": null,
+       "phone": null
+      },
+      "instructions": {
+       "field": "channel",
+       "premise": "If the user's request calls for BillingReview: Review a billing complaint in full.",
+       "question": "How would the customer like to be contacted?"
+      },
+      "type": "choice"
+     },
+     "churn_risk": {
+      "instructions": {
+       "field": "churn_risk",
+       "premise": "If the user's request calls for BillingReview: Review a billing complaint in full.",
+       "question": "Does the customer say or hint that they may cancel their subscription?"
+      },
+      "type": "noul"
+     },
+     "duplicate": {
+      "instructions": {
+       "field": "duplicate",
+       "premise": "If the user's request calls for BillingReview: Review a billing complaint in full.",
+       "question": "Does the customer say they were charged more than once for the same thing?"
+      },
+      "type": "noul"
+     },
+     "plan": {
+      "criteria": {
+       "enterprise": null,
+       "starter": null,
+       "team": null
+      },
+      "instructions": {
+       "field": "plan",
+       "premise": "If the user's request calls for BillingReview: Review a billing complaint in full.",
+       "question": "Which plan is the customer on?"
+      },
+      "type": "choice"
+     },
+     "refund_due": {
+      "instructions": {
+       "field": "refund_due",
+       "premise": "If the user's request calls for BillingReview: Review a billing complaint in full.",
+       "question": "Is the customer owed money back, going by what they describe?"
+      },
+      "type": "noul"
+     }
+    },
+    "state": "You charged me twice this month. Refund it or I cancel."
+   },
+   "response": {
+    "answers": {
+     "angry": {
+      "noul": 0.85,
+      "type": "noul"
+     },
+     "channel": {
+      "choice": "chat",
+      "confidence": 0.73,
+      "probabilities": {
+       "chat": 0.82,
+       "email": 0.16,
+       "phone": 0.02
+      },
+      "type": "choice"
+     },
+     "churn_risk": {
+      "noul": 0.99,
+      "type": "noul"
+     },
+     "duplicate": {
+      "noul": 0.95,
+      "type": "noul"
+     },
+     "plan": {
+      "choice": "starter",
+      "confidence": 0.71,
+      "probabilities": {
+       "enterprise": 0.11,
+       "starter": 0.81,
+       "team": 0.08
+      },
+      "type": "choice"
+     },
+     "refund_due": {
+      "noul": 0.74,
+      "type": "noul"
+     }
+    },
+    "model": "jev-1.13.0",
+    "usage": {
+     "input_tokens": 684,
+     "output_tokens": 143
+    }
+   }
+  }
+ ]
+}

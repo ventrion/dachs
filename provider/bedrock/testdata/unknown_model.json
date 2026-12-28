@@ -1,0 +1,30 @@
+{
+ "source": "models/cassettes/test_bedrock/test_bedrock_error",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://bedrock-runtime.us-east-1.amazonaws.com/model/us.does-not-exist-model-v1%3A0/converse",
+   "status": 400,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "hello"
+       }
+      ]
+     }
+    ],
+    "system": [],
+    "inferenceConfig": {}
+   },
+   "response": {
+    "message": "The provided model identifier is invalid."
+   }
+  }
+ ]
+}

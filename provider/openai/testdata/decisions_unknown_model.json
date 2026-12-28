@@ -1,0 +1,45 @@
+{
+ "source": "models/cassettes/test_openai_decisions/test_http_error",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.openai.com/v1/decisions",
+   "status": 404,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "gpt-5",
+    "input": "Charged twice.",
+    "questions": [
+     {
+      "type": "predicate",
+      "name": "urgent",
+      "instructions": "{\"field\": \"urgent\", \"question\": \"Does this need a reply within the hour?\", \"goal\": \"Triage a support ticket.\"}"
+     },
+     {
+      "type": "choice",
+      "name": "area",
+      "instructions": "{\"field\": \"area\", \"question\": \"Which team owns it?\", \"goal\": \"Triage a support ticket.\"}",
+      "choices": [
+       {
+        "value": "billing"
+       },
+       {
+        "value": "bug"
+       }
+      ]
+     }
+    ]
+   },
+   "response": {
+    "error": {
+     "message": "The model `gpt-5` does not exist or you do not have access to it.",
+     "type": "invalid_request_error",
+     "param": null,
+     "code": "model_not_found"
+    }
+   }
+  }
+ ]
+}

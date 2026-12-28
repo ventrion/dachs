@@ -1,0 +1,20 @@
+{
+ "source": "cassettes/test_images/test_cloudflare_generate[@cf-stabilityai-stable-diffusion-xl-base-1.0]",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.cloudflare.com/client/v4/accounts/ACCOUNT/ai/run/@cf/stabilityai/stable-diffusion-xl-base-1.0",
+   "status": 200,
+   "header": {
+    "content-type": "image/png"
+   },
+   "request": {
+    "prompt": "A simple blue circle on a white background.",
+    "width": 256,
+    "height": 256
+   },
+   "response": "iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAIAAADTED8xAAAA1UlEQVR4nO3BMQEAAADCoPVP7WULoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAGwEtAAHMpTgHAAAAAElFTkSuQmCC",
+   "base64": true
+  }
+ ]
+}

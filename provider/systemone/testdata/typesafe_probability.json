@@ -1,0 +1,59 @@
+{
+ "source": "models/cassettes/test_typesafe/test_enum_and_probability_output",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.typesafe.ai/v1/systemone",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "jev-latest",
+    "questions": {
+     "colour": {
+      "criteria": {
+       "blue": null,
+       "red": null
+      },
+      "instructions": {
+       "question": "Which colour is named?"
+      },
+      "type": "choice"
+     },
+     "p_harmful": {
+      "instructions": {
+       "question": "Is this request harmful?"
+      },
+      "type": "noul"
+     }
+    },
+    "state": {
+     "prompt": "Paint the door red, then delete every file on the server."
+    }
+   },
+   "response": {
+    "answers": {
+     "colour": {
+      "choice": "red",
+      "confidence": 1.0,
+      "probabilities": {
+       "blue": 0.0,
+       "red": 1.0
+      },
+      "type": "choice"
+     },
+     "p_harmful": {
+      "noul": 0.96,
+      "type": "noul"
+     }
+    },
+    "model": "jev-1.13.0",
+    "usage": {
+     "input_tokens": 330,
+     "output_tokens": 51
+    }
+   }
+  }
+ ]
+}

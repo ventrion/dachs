@@ -1,0 +1,43 @@
+{
+ "source": "models/cassettes/test_google_decisions/test_history_goes_as_state_text",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://generativelanguage.googleapis.com/v1beta/decisions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "gemini-decision-1",
+    "input": "My order is two weeks late!\n\nThanks, it just arrived.",
+    "questions": {
+     "q0": {
+      "type": "noul",
+      "instructions": "Is the customer still angry?"
+     }
+    }
+   },
+   "response": {
+    "answers": {
+     "q0": {
+      "confidence": 0.9544196212173374,
+      "noul": 0.045580378782662634,
+      "type": "noul"
+     }
+    },
+    "usage": {
+     "total_tokens": 102,
+     "total_input_tokens": 102,
+     "input_tokens_by_modality": [
+      {
+       "modality": "text",
+       "tokens": 102
+      }
+     ],
+     "total_output_tokens": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "source": "cassettes/test_transcription_providers/test_groq_whisper_vcr",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.groq.com/openai/v1/audio/transcriptions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "whisper-large-v3-turbo",
+    "language": "en",
+    "response_format": "verbose_json",
+    "timestamp_granularities[]": "word",
+    "file": "audio.mp3 (audio/mpeg)"
+   },
+   "response": {
+    "task": "transcribe",
+    "language": "English",
+    "duration": 4.4879999999999995,
+    "text": " Hello, my name is Marcelo.",
+    "words": [
+     {
+      "word": "Hello,",
+      "start": 1.72,
+      "end": 2.4
+     },
+     {
+      "word": "my",
+      "start": 2.4,
+      "end": 2.54
+     },
+     {
+      "word": "name",
+      "start": 2.54,
+      "end": 2.84
+     },
+     {
+      "word": "is",
+      "start": 2.84,
+      "end": 3.36
+     },
+     {
+      "word": "Marcelo.",
+      "start": 3.36,
+      "end": 4.14
+     }
+    ],
+    "segments": null,
+    "x_groq": {
+     "id": "req_01m9cerwtze88sp9xmw8cjvw1a"
+    }
+   }
+  }
+ ]
+}

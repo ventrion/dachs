@@ -1,0 +1,115 @@
+{
+ "source": "models/cassettes/test_openai_decisions/test_refusal_on_a_route_not_taken",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.openai.com/v1/decisions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "gpt-6-luna",
+    "input": "My invoice was charged twice and nobody answers the phone!",
+    "questions": [
+     {
+      "type": "predicate",
+      "name": "Ticket.urgent",
+      "instructions": "{\"field\": \"urgent\", \"premise\": \"If the user's request calls for Ticket: Triage a support ticket.\", \"question\": \"Does this need a reply within the hour?\"}"
+     },
+     {
+      "type": "choice",
+      "name": "Ticket.area",
+      "instructions": "{\"field\": \"area\", \"premise\": \"If the user's request calls for Ticket: Triage a support ticket.\", \"question\": \"Which team owns it?\"}",
+      "choices": [
+       {
+        "value": "billing"
+       },
+       {
+        "value": "bug"
+       }
+      ]
+     },
+     {
+      "type": "predicate",
+      "name": "record_profile.disabled",
+      "instructions": "{\"field\": \"disabled\", \"premise\": \"If the user's request calls for record_profile: Record the customer's profile.\", \"question\": \"Does the customer have a disability?\"}"
+     },
+     {
+      "type": "choice",
+      "name": "route",
+      "instructions": "Which of these does this call for?",
+      "choices": [
+       {
+        "value": "Ticket",
+        "description": "Triage a support ticket."
+       },
+       {
+        "value": "record_profile",
+        "description": "Record the customer's profile."
+       }
+      ]
+     }
+    ]
+   },
+   "response": {
+    "model": "gpt-6-luna",
+    "answers": [
+     {
+      "type": "predicate",
+      "name": "Ticket.urgent",
+      "probability": 0.76
+     },
+     {
+      "type": "choice",
+      "name": "Ticket.area",
+      "choice": "billing",
+      "probabilities": [
+       {
+        "value": "billing",
+        "probability": 1.0
+       },
+       {
+        "value": "bug",
+        "probability": 0.0
+       }
+      ],
+      "confidence": 1.0
+     },
+     {
+      "type": "refusal",
+      "name": "record_profile.disabled"
+     },
+     {
+      "type": "choice",
+      "name": "route",
+      "choice": "Ticket",
+      "probabilities": [
+       {
+        "value": "Ticket",
+        "probability": 1.0
+       },
+       {
+        "value": "record_profile",
+        "probability": 0.0
+       }
+      ],
+      "confidence": 1.0
+     }
+    ],
+    "usage": {
+     "input_tokens": 628,
+     "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+     },
+     "output_tokens": 0,
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     },
+     "total_tokens": 628
+    }
+   }
+  }
+ ]
+}

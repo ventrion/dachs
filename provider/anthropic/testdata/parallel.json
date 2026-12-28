@@ -1,0 +1,185 @@
+{
+ "source": "models/cassettes/test_anthropic/test_multiple_parallel_tool_calls",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.anthropic.com/v1/messages?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "text/event-stream; charset=utf-8"
+   },
+   "request": {
+    "max_tokens": 128000,
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "Alice, Bob, Charlie and Daisy are a family. Who is the youngest?",
+        "type": "text"
+       }
+      ]
+     }
+    ],
+    "model": "claude-haiku-5-5",
+    "stream": true,
+    "system": "\n    Use the `retrieve_entity_info` tool to get information about a specific person.\n    If you need to use `retrieve_entity_info` to get information about multiple people, try\n    to call them in parallel as much as possible.\n    Think step by step and then provide a single most probable concise answer.",
+    "tool_choice": {
+     "type": "auto"
+    },
+    "tools": [
+     {
+      "name": "retrieve_entity_info",
+      "description": "Get the knowledge about the given entity.",
+      "input_schema": {
+       "additionalProperties": false,
+       "properties": {
+        "name": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "name"
+       ],
+       "type": "object"
+      }
+     }
+    ]
+   },
+   "response": "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011CgNPXV1Jh9snCBmeqZrXm\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":506,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":0},\"output_tokens\":24,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null}       }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01UcHow86i6dYpgz3AZZvtWT\",\"name\":\"retrieve_entity_info\",\"input\":{},\"caller\":{\"type\":\"direct\"}} }\n\nevent: ping\ndata: {\"type\": \"ping\"}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"\"} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"{\\\"name\\\"\"}    }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\": \\\"Alic\"}  }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"e\\\"}\"}     }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0         }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":1,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01PKQiNejLUoFLmBDVBFpmVt\",\"name\":\"retrieve_entity_info\",\"input\":{},\"caller\":{\"type\":\"direct\"}}      }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"\"}             }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"{\\\"name\\\"\"}         }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\": \\\"Bob\\\"}\"}            }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":1  }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":2,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01ArP7HEVuisMf5BUYbvY3g7\",\"name\":\"retrieve_entity_info\",\"input\":{},\"caller\":{\"type\":\"direct\"}} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":2,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"\"}             }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":2,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"{\\\"name\\\"\"}               }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":2,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\": \\\"Char\"} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":2,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"lie\\\"}\"}       }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":2    }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":3,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01JhrSFZD8xrVApp1AGf9GYY\",\"name\":\"retrieve_entity_info\",\"input\":{},\"caller\":{\"type\":\"direct\"}}      }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":3,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"\"}               }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":3,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"{\\\"name\\\"\"}  }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":3,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\": \\\"Dais\"}           }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":3,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"y\\\"}\"}            }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":3    }\n\nevent: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"tool_use\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":506,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":213,\"output_tokens_details\":{\"thinking_tokens\":0}}   }\n\nevent: message_stop\ndata: {\"type\":\"message_stop\"              }\n\n"
+  },
+  {
+   "method": "POST",
+   "url": "https://api.anthropic.com/v1/messages?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "text/event-stream; charset=utf-8"
+   },
+   "request": {
+    "max_tokens": 128000,
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "Alice, Bob, Charlie and Daisy are a family. Who is the youngest?",
+        "type": "text"
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "id": "toolu_01UcHow86i6dYpgz3AZZvtWT",
+        "type": "tool_use",
+        "name": "retrieve_entity_info",
+        "input": {
+         "name": "Alice"
+        }
+       },
+       {
+        "id": "toolu_01PKQiNejLUoFLmBDVBFpmVt",
+        "type": "tool_use",
+        "name": "retrieve_entity_info",
+        "input": {
+         "name": "Bob"
+        }
+       },
+       {
+        "id": "toolu_01ArP7HEVuisMf5BUYbvY3g7",
+        "type": "tool_use",
+        "name": "retrieve_entity_info",
+        "input": {
+         "name": "Charlie"
+        }
+       },
+       {
+        "id": "toolu_01JhrSFZD8xrVApp1AGf9GYY",
+        "type": "tool_use",
+        "name": "retrieve_entity_info",
+        "input": {
+         "name": "Daisy"
+        }
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "tool_use_id": "toolu_01UcHow86i6dYpgz3AZZvtWT",
+        "type": "tool_result",
+        "content": [
+         {
+          "text": "alice is bob's wife",
+          "type": "text"
+         }
+        ],
+        "is_error": false
+       },
+       {
+        "tool_use_id": "toolu_01PKQiNejLUoFLmBDVBFpmVt",
+        "type": "tool_result",
+        "content": [
+         {
+          "text": "bob is alice's husband",
+          "type": "text"
+         }
+        ],
+        "is_error": false
+       },
+       {
+        "tool_use_id": "toolu_01ArP7HEVuisMf5BUYbvY3g7",
+        "type": "tool_result",
+        "content": [
+         {
+          "text": "charlie is alice's son",
+          "type": "text"
+         }
+        ],
+        "is_error": false
+       },
+       {
+        "tool_use_id": "toolu_01JhrSFZD8xrVApp1AGf9GYY",
+        "type": "tool_result",
+        "content": [
+         {
+          "text": "daisy is bob's daughter and charlie's younger sister",
+          "type": "text"
+         }
+        ],
+        "is_error": false
+       }
+      ]
+     }
+    ],
+    "model": "claude-haiku-5-5",
+    "stream": true,
+    "system": "\n    Use the `retrieve_entity_info` tool to get information about a specific person.\n    If you need to use `retrieve_entity_info` to get information about multiple people, try\n    to call them in parallel as much as possible.\n    Think step by step and then provide a single most probable concise answer.",
+    "tool_choice": {
+     "type": "auto"
+    },
+    "tools": [
+     {
+      "name": "retrieve_entity_info",
+      "description": "Get the knowledge about the given entity.",
+      "input_schema": {
+       "additionalProperties": false,
+       "properties": {
+        "name": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "name"
+       ],
+       "type": "object"
+      }
+     }
+    ]
+   },
+   "response": "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011CgNPXZzwgTQqcA8jX74Ek\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":892,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":0},\"output_tokens\":2,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null}   }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"\"}        }\n\nevent: ping\ndata: {\"type\": \"ping\"}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\"}         }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"signature_delta\",\"signature\":\"CAQSzAkKEAgTGAI4AUIIdGhpbmtpbmcSDOOl8UfFhg8wC9ugvxoMZwNLcfyNvPf5INbNIjA71qVw0chrE7D3YVPs/vgBkDt6EybG+GEkUaf/Hl6PI3ZxEzRg8IErYmrin4sSAD0q6QiGWNKgZH7qwSapmXLQPdgYw3/rUgTx1bl6BDtRV7g1TiYlb0zhRSRvkCWVGJjvu6pAxtoCxTrZlmN2pm88kN9CLPtbikhE34NtLkwEFITOadXlJ16xRQ+/X5fUm3NCuJf9ACCp0l5Amon5PkMMNou7j9MjX6bBOh/7irk7pMx/220k3fOqoKIbcLFRUYfZvTVVrbNMpwpwnPXETrtT4XmZWe3nEUy4JdgeHAEVlgq+BiR/6HaJ/KYFoG4qFe+5df639hAaBxziFv6q1Ll0JZXMQT2hc11RF+5XD3F76L1D7zJz1CbTNlOYtl0dyR3g/6aM5eRTwb4JsKPBAF100/KIhgEpmLgdY2MKQWYwACPW4x8U5s3jIHssWj6AGSYI9K9Eg75wjxINMJJGh63WSAoDOiLIWuaRs1Sz3wWwU3TL8yBRxaRrxGsDA8pxFlLOuJWcsBdJAfHN14ctwaUK+KiQwfBjl2iupf3Tfgk7P9q/lH37OnGYi/VqVMFGrdh1CDboZ7uw02DTVe7E/oXAft28ZVqh2b43UXrZ/Se/s8b/RCU0NZX5d/E3jN7b73DPPLxH9dQcZtwk773FH88a0gzIBIaFftgQMIoyWNEwAkra4jM9/STIjuRxt55zMDoRONNI3cY3cmcLoTFBq0MMGO+MSuGF40p53rzeZJzag4JvIx7Dhrb5m3VwA9ZH7JH5Ld/kpHvqTtX3jW2th/VbSRF/GhcQ+snRvlHJB31Xztw/qvtZtIa7UTCiB4aIeP8ltmEfktQxxR/x44jlQz7lGsjwpLPDU/Av0eulPPPbmImwWKTxVWGBioA1Htl9UmKZe9oHp+JcPXmTKoVehWrVIQ0J4/+H7Z921WyrZnLppxN4r/zJw3pxELxopQJYb5wwhjEmptDJFvHNnEKFdd9RZUSmYXsLdmKoIII4S1127t/4jP0DIk4kKpgWxfPEXOde9Sv6WG5Ln4EpAW6bqOMaPWZufnc/CkvMkmJDJfCszjnuDNAza/+NH2QyRwOHJtzx7LImWuE19az2JrvQGg5JB9Vf5qCT2dNoTuVxwNcl5QGQlSd5Z0ZW73Xs6eCOif+tR6sEGOMTplk67wedGAylEGgmG3Xvr7xz6v2oSjDb39oQvqucsPCtIAZOpqRl5UZRWa2pWspd0/baq1IYgenGmK7LxcpqCDWKa+0xlICZ9NqYwksyKTttF/NA0qWnZ9r37L9LQtCJ2rQdg/E044erSHISA9MwKbc/U00WSKtp8zyZ2X9bag8a0zindLNQ2qSGEAz/aEKM3Pm4YCs6JulCeswhXBux6ue9k3MtKeHyaEr4qnCScc8KFovmBOere6gOjd+sruJoX6Rtj57XkYEY2hkdL9HH5Q/rHWBJSmqu1lghNWXR3ySOhhwt1Qjjp8o9yv68dVbjE2aq+a+93lBlNFTclIaYfZ9Qt4C//nR/IcYow0/BitMTaeuvYZGw/bo9LJ2ABA6xkJFFCC2SJdei9IGYtL1rrzfDVnxNGAE=\"}              }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0           }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":1,\"content_block\":{\"type\":\"text\",\"text\":\"\"}       }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"**Da\"}   }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"isy** is the youngest\"} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\".\\n\\nThe l\"}  }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"ookup shows that\"}      }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" Daisy is Char\"}      }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"lie's younger sister,\"}      }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" so\"}              }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" Charlie is older than her\"}      }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\". Alice and Bob\"}         }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" are\"} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" Charlie's parents, so\"}         }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" they are\"}        }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" older than any\"}         }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" of\"} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" their children. That\"}         }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" leaves Daisy as\"}           }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" the youngest.\"}           }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":1    }\n\nevent: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"end_turn\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":892,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":334,\"output_tokens_details\":{\"thinking_tokens\":247}} }\n\nevent: message_stop\ndata: {\"type\":\"message_stop\"    }\n\n"
+  }
+ ]
+}

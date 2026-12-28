@@ -1,0 +1,204 @@
+{
+ "source": "cassettes/test_transcription_providers/test_elevenlabs_features_vcr[multichannel]",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.elevenlabs.io/v1/speech-to-text",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "file": "audio (audio/wav)",
+    "model_id": "scribe_v2",
+    "use_multi_channel": "true"
+   },
+   "response": {
+    "transcripts": [
+     {
+      "language_code": "eng",
+      "language_probability": 0.8295592665672302,
+      "text": "Hello, my name is Marcelo.",
+      "words": [
+       {
+        "text": "Hello,",
+        "start": 1.72,
+        "end": 2.08,
+        "type": "word",
+        "speaker_id": "speaker_0",
+        "logprob": 0.0,
+        "channel_index": 0
+       },
+       {
+        "text": " ",
+        "start": 2.08,
+        "end": 2.4,
+        "type": "spacing",
+        "speaker_id": "speaker_0",
+        "logprob": 0.0,
+        "channel_index": 0
+       },
+       {
+        "text": "my",
+        "start": 2.4,
+        "end": 2.58,
+        "type": "word",
+        "speaker_id": "speaker_0",
+        "logprob": 0.0,
+        "channel_index": 0
+       },
+       {
+        "text": " ",
+        "start": 2.58,
+        "end": 2.62,
+        "type": "spacing",
+        "speaker_id": "speaker_0",
+        "logprob": 0.0,
+        "channel_index": 0
+       },
+       {
+        "text": "name",
+        "start": 2.62,
+        "end": 2.94,
+        "type": "word",
+        "speaker_id": "speaker_0",
+        "logprob": 0.0,
+        "channel_index": 0
+       },
+       {
+        "text": " ",
+        "start": 2.94,
+        "end": 3.22,
+        "type": "spacing",
+        "speaker_id": "speaker_0",
+        "logprob": 0.0,
+        "channel_index": 0
+       },
+       {
+        "text": "is",
+        "start": 3.24,
+        "end": 3.44,
+        "type": "word",
+        "speaker_id": "speaker_0",
+        "logprob": 0.0,
+        "channel_index": 0
+       },
+       {
+        "text": " ",
+        "start": 3.44,
+        "end": 3.48,
+        "type": "spacing",
+        "speaker_id": "speaker_0",
+        "logprob": -0.16,
+        "channel_index": 0
+       },
+       {
+        "text": "Marcelo.",
+        "start": 3.48,
+        "end": 3.94,
+        "type": "word",
+        "speaker_id": "speaker_0",
+        "logprob": -0.14,
+        "channel_index": 0
+       }
+      ],
+      "channel_index": 0,
+      "audio_duration_secs": 5.488
+     },
+     {
+      "language_code": "eng",
+      "language_probability": 0.8295592665672302,
+      "text": "Hello, my name is Marcelo.",
+      "words": [
+       {
+        "text": "Hello,",
+        "start": 1.72,
+        "end": 2.08,
+        "type": "word",
+        "speaker_id": "speaker_1",
+        "logprob": 0.0,
+        "channel_index": 1
+       },
+       {
+        "text": " ",
+        "start": 2.08,
+        "end": 2.4,
+        "type": "spacing",
+        "speaker_id": "speaker_1",
+        "logprob": 0.0,
+        "channel_index": 1
+       },
+       {
+        "text": "my",
+        "start": 2.4,
+        "end": 2.58,
+        "type": "word",
+        "speaker_id": "speaker_1",
+        "logprob": 0.0,
+        "channel_index": 1
+       },
+       {
+        "text": " ",
+        "start": 2.58,
+        "end": 2.62,
+        "type": "spacing",
+        "speaker_id": "speaker_1",
+        "logprob": 0.0,
+        "channel_index": 1
+       },
+       {
+        "text": "name",
+        "start": 2.62,
+        "end": 2.94,
+        "type": "word",
+        "speaker_id": "speaker_1",
+        "logprob": 0.0,
+        "channel_index": 1
+       },
+       {
+        "text": " ",
+        "start": 2.94,
+        "end": 3.22,
+        "type": "spacing",
+        "speaker_id": "speaker_1",
+        "logprob": 0.0,
+        "channel_index": 1
+       },
+       {
+        "text": "is",
+        "start": 3.24,
+        "end": 3.44,
+        "type": "word",
+        "speaker_id": "speaker_1",
+        "logprob": 0.0,
+        "channel_index": 1
+       },
+       {
+        "text": " ",
+        "start": 3.44,
+        "end": 3.48,
+        "type": "spacing",
+        "speaker_id": "speaker_1",
+        "logprob": -0.18,
+        "channel_index": 1
+       },
+       {
+        "text": "Marcelo.",
+        "start": 3.48,
+        "end": 3.94,
+        "type": "word",
+        "speaker_id": "speaker_1",
+        "logprob": -0.16,
+        "channel_index": 1
+       }
+      ],
+      "channel_index": 1,
+      "audio_duration_secs": 5.488
+     }
+    ],
+    "transcription_id": "Z6pn85xzoA1lxGVXLuFs",
+    "audio_duration_secs": 10.976
+   }
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{"sent":{"setup":{"model":"models/gemini-4-live","generationConfig":{"responseModalities":["AUDIO"],"thinkingConfig":{"thinking_level":"MINIMAL"}},"systemInstruction":{"parts":[{"text":"Answer in one short sentence."}],"role":"user"},"inputAudioTranscription":{},"outputAudioTranscription":{}}}}
+{"received":{"setupComplete":{}}}
+{"received":{"sessionResumptionUpdate":{"newHandle":"a44e789f-5ab5-4642-b820-5cc953ae2e4b","resumable":true}}}
+{"sent":{"realtime_input":{"video":{"data":"_9j_4AAQSkZJRgABAQAAAQABAAD_2wBDAAMCAgICAgMC","mime_type":"image/jpeg"}}}}
+{"sent":{"client_content":{"turns":[{"parts":[{"inlineData":{"data":"_9j_4AAQSkZJRgABAQAAAQABAAD_2wBDAAMCAgICAgMC","mime_type":"image/jpeg"}},{"text":"What fruit is in the image?"}],"role":"user"}],"turnComplete":true}}}
+{"received":{}}
+{"received":{}}
+{"received":{}}
+{"received":{}}
+{"received":{"serverContent":{}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AAA="}}],"role":"model"},"outputTranscription":{"text":"The image shows "}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"DgACAAkADgAJABAACQAEABQA/P8dAAAADQDv/yUACAAQ"}}],"role":"model"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"FPBy7pPtXOs96K3nROQ/5r/mc+lZ6r3rWOqL6K/nuOa2"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"kf8I/4v+B/6K/Q79oPw0/NH7ePso++b6qvp9+lX6Qfo5"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"RQdCCJ8INwo1B+sFsQAQ/v36yvl++cb2IPe+8cfvUeo8"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"eROiEUcQBA8lDTMLBgnyB3gGxQTHAQ/+lvpi9zL1AfTQ"}}],"role":"model"},"outputTranscription":{"text":"a sliced"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"s/1J/T78N/rh+M32lvUe8pDxne017dvoBemD54/ooehz"}}],"role":"model"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Ggb/+IkJuveCCnv48AYI+ykBnv5A/zIBHf3wAMn/WQAp"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"9gP//pX9Mv8TAQ0BrP0N/pX/IgBYArUDtAGOAGb/e/31"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"6AEpA+z/ufwQ/TkBmAGyAZH/ef+7/7X9mv3aAAIEegHO"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"OgAOAPP/0/+x/77/y//j//j/BAAgACYALQAaAAEA8v/f"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"vwBq/jn9mP1h/1sCHgY2ChgOmRGSEwoUKxM+EbIO1Asq"}}],"role":"model"},"outputTranscription":{"text":" kiwifruit."}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"7//l/+z/7////wEABwARABcADgAHAPn/8f/t/+n/+f/9"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AwAEAAIABAABAPz////9/wQABgD///v/AAD8//T//f8A"}}],"role":"model"}}}}
+{"received":{"serverContent":{"generationComplete":true}}}
+{"received":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1163,"responseTokenCount":64,"totalTokenCount":1227,"promptTokensDetails":[{"modality":"TEXT","tokenCount":48},{"modality":"IMAGE","tokenCount":1088}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":64}],"thoughtsTokenCount":35}}}

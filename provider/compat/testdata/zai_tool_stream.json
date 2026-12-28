@@ -1,0 +1,123 @@
+{
+ "source": "models/cassettes/test_zai/test_zai_tool_stream_streams_tool_call_arguments[function-tool]",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.z.ai/api/paas/v4/chat/completions",
+   "status": 200,
+   "header": {
+    "content-type": "text/event-stream;charset=UTF-8"
+   },
+   "request": {
+    "model": "glm-5.2",
+    "stream": true,
+    "messages": [
+     {
+      "role": "user",
+      "content": "Use the weather tool to look up the weather in Paris."
+     }
+    ],
+    "stream_options": {
+     "include_usage": true
+    },
+    "tool_choice": "auto",
+    "tools": [
+     {
+      "type": "function",
+      "function": {
+       "name": "weather",
+       "description": "",
+       "parameters": {
+        "additionalProperties": false,
+        "properties": {
+         "city": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "city"
+        ],
+        "type": "object"
+       },
+       "strict": true
+      }
+     }
+    ],
+    "thinking": {
+     "clear_thinking": false
+    },
+    "tool_stream": true
+   },
+   "response": "data: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\"The\"}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" user wants\"}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" me\"}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" to look\"}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" up the\"}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" weather in\"}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" Paris using\"}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" the weather\"}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" tool.\"}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"content\":\"\",\"reasoning_content\":\"\",\"tool_calls\":[{\"id\":\"call_ba5762f87a9e4c01bea0e6e0\",\"index\":0,\"type\":\"function\",\"function\":{\"name\":\"weather\",\"arguments\":\"{\"}}]}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"content\":\"\",\"reasoning_content\":\"\",\"tool_calls\":[{\"id\":\"\",\"index\":0,\"type\":\"function\",\"function\":{\"arguments\":\"\\\"city\\\": \"}}]}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"content\":\"\",\"reasoning_content\":\"\",\"tool_calls\":[{\"id\":\"\",\"index\":0,\"type\":\"function\",\"function\":{\"arguments\":\"\\\"Paris\"}}]}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"content\":\"\",\"reasoning_content\":\"\",\"tool_calls\":[{\"id\":\"\",\"index\":0,\"type\":\"function\",\"function\":{\"arguments\":\"\\\"}\"}}]}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"\"}}]}\n\ndata: {\"id\":\"202612092259558d14af090d5f4162\",\"created\":1796828395,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"finish_reason\":\"tool_calls\",\"delta\":{\"role\":\"assistant\",\"content\":\"\"}}],\"usage\":{\"prompt_tokens\":164,\"completion_tokens\":26,\"total_tokens\":190,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens_details\":{\"reasoning_tokens\":16}}}\n\ndata: [DONE]\n\n"
+  },
+  {
+   "method": "POST",
+   "url": "https://api.z.ai/api/paas/v4/chat/completions",
+   "status": 200,
+   "header": {
+    "content-type": "text/event-stream;charset=UTF-8"
+   },
+   "request": {
+    "model": "glm-5.2",
+    "stream": true,
+    "messages": [
+     {
+      "role": "user",
+      "content": "Use the weather tool to look up the weather in Paris."
+     },
+     {
+      "role": "assistant",
+      "reasoning_content": "The user wants me to look up the weather in Paris using the weather tool.",
+      "content": null,
+      "tool_calls": [
+       {
+        "id": "call_ba5762f87a9e4c01bea0e6e0",
+        "type": "function",
+        "function": {
+         "name": "weather",
+         "arguments": "{\"city\":\"Paris\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_ba5762f87a9e4c01bea0e6e0",
+      "content": "sunny"
+     }
+    ],
+    "stream_options": {
+     "include_usage": true
+    },
+    "tool_choice": "auto",
+    "tools": [
+     {
+      "type": "function",
+      "function": {
+       "name": "weather",
+       "description": "",
+       "parameters": {
+        "additionalProperties": false,
+        "properties": {
+         "city": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "city"
+        ],
+        "type": "object"
+       },
+       "strict": true
+      }
+     }
+    ],
+    "thinking": {
+     "clear_thinking": false
+    },
+    "tool_stream": true
+   },
+   "response": "data: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\"The\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" weather tool\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" returned \\\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\"sunny\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\"\\\" for\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" Paris\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\". Let\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" me relay\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" this information\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" to the\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"reasoning_content\":\" user.\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"The\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" weather in\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" Paris is\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" currently **\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"sunny\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"**!\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" ☀\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"️ It\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" looks like\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" a great\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" day to\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" enjoy the\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" city.\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" Is\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" there anything\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" else you\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"'d like\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\" to know\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"?\",\"reasoning_content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"delta\":{\"role\":\"assistant\",\"content\":\"\"}}]}\n\ndata: {\"id\":\"20261209225957fbcb02bd49ce4d5a\",\"created\":1796828397,\"object\":\"chat.completion.chunk\",\"model\":\"glm-5.2\",\"choices\":[{\"index\":0,\"finish_reason\":\"stop\",\"delta\":{\"role\":\"assistant\",\"content\":\"\"}}],\"usage\":{\"prompt_tokens\":197,\"completion_tokens\":56,\"total_tokens\":253,\"prompt_tokens_details\":{\"cached_tokens\":0},\"completion_tokens_details\":{\"reasoning_tokens\":20}}}\n\ndata: [DONE]\n\n"
+  }
+ ]
+}

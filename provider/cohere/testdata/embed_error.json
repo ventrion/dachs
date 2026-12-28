@@ -1,0 +1,30 @@
+{
+ "source": "cassettes/test_embeddings/TestCohere.test_embed_error",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.cohere.com/v2/embed",
+   "status": 404,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "input_type": "search_query",
+    "max_tokens": null,
+    "model": "nonexistent",
+    "output_dimension": null,
+    "texts": [
+     "Hello, world!"
+    ],
+    "truncate": "NONE",
+    "embedding_types": [
+     "float"
+    ]
+   },
+   "response": {
+    "id": "8bd5b608-887c-49f7-a6b3-d3bd5830c3de",
+    "message": "model 'nonexistent' not found, make sure the correct model ID was used and that you have access to the model."
+   }
+  }
+ ]
+}

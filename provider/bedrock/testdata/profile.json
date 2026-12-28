@@ -1,0 +1,49 @@
+{
+ "source": "models/cassettes/test_bedrock/test_bedrock_inference_profile_converse",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://bedrock-runtime.us-east-1.amazonaws.com/model/arn%3Aaws%3Abedrock%3Aus-east-1%3A123456789012%3Aapplication-inference-profile%2Fmi1dadi0g15f/converse",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "Say \"hello\" and nothing else."
+       }
+      ]
+     }
+    ],
+    "system": [],
+    "inferenceConfig": {}
+   },
+   "response": {
+    "metrics": {
+     "latencyMs": 257
+    },
+    "output": {
+     "message": {
+      "content": [
+       {
+        "text": "Hello"
+       }
+      ],
+      "role": "assistant"
+     }
+    },
+    "stopReason": "end_turn",
+    "usage": {
+     "inputTokens": 8,
+     "outputTokens": 2,
+     "serverToolUsage": {},
+     "totalTokens": 10
+    }
+   }
+  }
+ ]
+}

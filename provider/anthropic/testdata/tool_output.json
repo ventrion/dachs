@@ -1,0 +1,148 @@
+{
+ "source": "models/cassettes/test_anthropic/test_anthropic_tool_output",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.anthropic.com/v1/messages?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "text/event-stream; charset=utf-8"
+   },
+   "request": {
+    "max_tokens": 128000,
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "What is the largest city in the user country?",
+        "type": "text"
+       }
+      ]
+     }
+    ],
+    "model": "claude-sonnet-5-5",
+    "stream": true,
+    "tool_choice": {
+     "type": "auto"
+    },
+    "tools": [
+     {
+      "name": "get_user_country",
+      "description": "",
+      "input_schema": {
+       "additionalProperties": false,
+       "properties": {},
+       "type": "object"
+      }
+     },
+     {
+      "name": "final_result",
+      "description": "The final response which ends this conversation",
+      "input_schema": {
+       "properties": {
+        "city": {
+         "type": "string"
+        },
+        "country": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "city",
+        "country"
+       ],
+       "type": "object"
+      }
+     }
+    ]
+   },
+   "response": "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-sonnet-5-5\",\"id\":\"msg_011CgNQXefbNsh41MxrmQbjM\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":440,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":0},\"output_tokens\":24,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null}              }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01A7xshoU5ApGb3Gahp1iwxG\",\"name\":\"get_user_country\",\"input\":{},\"caller\":{\"type\":\"direct\"}}  }\n\nevent: ping\ndata: {\"type\": \"ping\"}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"\"}    }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0      }\n\nevent: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"tool_use\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":440,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":28,\"output_tokens_details\":{\"thinking_tokens\":0}}       }\n\nevent: message_stop\ndata: {\"type\":\"message_stop\"            }\n\n"
+  },
+  {
+   "method": "POST",
+   "url": "https://api.anthropic.com/v1/messages?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "text/event-stream; charset=utf-8"
+   },
+   "request": {
+    "max_tokens": 128000,
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "What is the largest city in the user country?",
+        "type": "text"
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "id": "toolu_01A7xshoU5ApGb3Gahp1iwxG",
+        "type": "tool_use",
+        "name": "get_user_country",
+        "input": {}
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "tool_use_id": "toolu_01A7xshoU5ApGb3Gahp1iwxG",
+        "type": "tool_result",
+        "content": [
+         {
+          "text": "Mexico",
+          "type": "text"
+         }
+        ],
+        "is_error": false
+       }
+      ]
+     }
+    ],
+    "model": "claude-sonnet-5-5",
+    "stream": true,
+    "tool_choice": {
+     "type": "auto"
+    },
+    "tools": [
+     {
+      "name": "get_user_country",
+      "description": "",
+      "input_schema": {
+       "additionalProperties": false,
+       "properties": {},
+       "type": "object"
+      }
+     },
+     {
+      "name": "final_result",
+      "description": "The final response which ends this conversation",
+      "input_schema": {
+       "properties": {
+        "city": {
+         "type": "string"
+        },
+        "country": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "city",
+        "country"
+       ],
+       "type": "object"
+      }
+     }
+    ]
+   },
+   "response": "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-sonnet-5-5\",\"id\":\"msg_011CgNQXhu4QmDKia5gEBKaN\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":477,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":0},\"output_tokens\":16,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null}}\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01XUpRzXubYr7mWL7NhA1Hvr\",\"name\":\"final_result\",\"input\":{},\"caller\":{\"type\":\"direct\"}}             }\n\nevent: ping\ndata: {\"type\": \"ping\"}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"\"} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"{\\\"city\\\"\"}           }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\": \\\"Mexi\"}            }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"co City\"}  }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"\\\"\"}       }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\", \\\"coun\"}               }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"try\\\": \\\"\"}            }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"Mexico\\\"}\"}     }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0      }\n\nevent: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"tool_use\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":477,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":75,\"output_tokens_details\":{\"thinking_tokens\":0}} }\n\nevent: message_stop\ndata: {\"type\":\"message_stop\"          }\n\n"
+  }
+ ]
+}

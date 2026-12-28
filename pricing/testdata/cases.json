@@ -1,0 +1,2154 @@
+[
+{
+"provider": "mistral",
+"model": "mistral-large-4",
+"usage": {
+"input_tokens": 630913,
+"cache_read_tokens": 179529,
+"cache_write_tokens": 181573,
+"cache_write_1h_tokens": 60524,
+"output_tokens": 3143,
+"output_reasoning_tokens": 1571,
+"input_audio_tokens": 67452,
+"output_audio_tokens": 785,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-12T18:56:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.31950815,
+"output": 0.00656887,
+"total": 0.32607702
+},
+{
+"provider": "google",
+"model": "gemini-3.1-pro-preview",
+"usage": {
+"input_tokens": 20403,
+"cache_read_tokens": 317,
+"cache_write_tokens": 2312,
+"cache_write_1h_tokens": 770,
+"output_tokens": 3971,
+"output_reasoning_tokens": 1985,
+"input_audio_tokens": 4443,
+"output_audio_tokens": 992,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-03-16T15:39:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.0402354,
+"output": 0.047652,
+"total": 0.1298874
+},
+{
+"provider": "anthropic",
+"model": "claude-opus-4-6",
+"usage": {
+"input_tokens": 12159,
+"cache_read_tokens": 3931,
+"cache_write_tokens": 2225,
+"cache_write_1h_tokens": 741,
+"output_tokens": 3717,
+"output_reasoning_tokens": 1858,
+"input_audio_tokens": 1500,
+"output_audio_tokens": 929,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-07-07T09:24:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.0486655,
+"output": 0.092925,
+"total": 0.1715905
+},
+{
+"provider": "openai",
+"model": "gpt-6.1-sol",
+"usage": {
+"input_tokens": 679636,
+"cache_read_tokens": 213595,
+"cache_write_tokens": 72809,
+"cache_write_1h_tokens": 24269,
+"output_tokens": 4393,
+"output_reasoning_tokens": 2196,
+"input_audio_tokens": 98308,
+"output_audio_tokens": 1098,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-06-16T00:04:00+00:00",
+"context": {
+"service_tier": "default"
+},
+"input": 1.979692,
+"output": 0.065895,
+"total": 2.075587
+},
+{
+"provider": "google",
+"model": "gemini-embedding-2-preview",
+"usage": {
+"input_tokens": 43840,
+"cache_read_tokens": 1043,
+"cache_write_tokens": 10484,
+"cache_write_1h_tokens": 3494,
+"output_tokens": 146,
+"output_reasoning_tokens": 73,
+"input_audio_tokens": 8078,
+"output_audio_tokens": 36,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-01-19T12:34:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.0596594,
+"output": 0.0,
+"total": 0.0596594
+},
+{
+"provider": "mistral",
+"model": "mistral-ocr-2512",
+"usage": {
+"input_tokens": 269767,
+"cache_read_tokens": 32481,
+"cache_write_tokens": 56574,
+"cache_write_1h_tokens": 18858,
+"output_tokens": 2509,
+"output_reasoning_tokens": 1254,
+"input_audio_tokens": 45178,
+"output_audio_tokens": 627,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-06-10T19:56:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.0,
+"output": 0.0,
+"total": 0.0
+},
+{
+"provider": "anthropic",
+"model": "claude-fable-5-2",
+"usage": {
+"input_tokens": 79057,
+"cache_read_tokens": 22178,
+"cache_write_tokens": 4903,
+"cache_write_1h_tokens": 1634,
+"output_tokens": 4968,
+"output_reasoning_tokens": 2484,
+"input_audio_tokens": 12994,
+"output_audio_tokens": 1242,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-01-18T15:37:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.2395388,
+"output": 0.09936,
+"total": 0.3688988
+},
+{
+"provider": "mistral",
+"model": "mistral-ocr-2512",
+"usage": {
+"input_tokens": 33155,
+"cache_read_tokens": 7078,
+"cache_write_tokens": 2317,
+"cache_write_1h_tokens": 772,
+"output_tokens": 569,
+"output_reasoning_tokens": 284,
+"input_audio_tokens": 5940,
+"output_audio_tokens": 142,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-06-08T04:18:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.0,
+"output": 0.0,
+"total": 0.0
+},
+{
+"provider": "openai",
+"model": "gpt-5-4",
+"usage": {
+"input_tokens": 61295,
+"cache_read_tokens": 15250,
+"cache_write_tokens": 17175,
+"cache_write_1h_tokens": 5725,
+"output_tokens": 4320,
+"output_reasoning_tokens": 2160,
+"input_audio_tokens": 7217,
+"output_audio_tokens": 1080,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-08-23T12:03:00+00:00",
+"context": {
+"service_tier": "priority"
+},
+"input": 0.118925,
+"output": 0.0648,
+"total": 0.213725
+},
+{
+"provider": "anthropic",
+"model": "claude-opus-4-8",
+"usage": {
+"input_tokens": 880190,
+"cache_read_tokens": 253886,
+"cache_write_tokens": 275937,
+"cache_write_1h_tokens": 91979,
+"output_tokens": 620,
+"output_reasoning_tokens": 310,
+"input_audio_tokens": 87591,
+"output_audio_tokens": 155,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-09-08T13:54:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 3.9483055,
+"output": 0.0155,
+"total": 3.9938055
+},
+{
+"provider": "openai",
+"model": "ft:gpt-4o-mini-2024-",
+"usage": {
+"input_tokens": 81916,
+"cache_read_tokens": 5122,
+"cache_write_tokens": 23569,
+"cache_write_1h_tokens": 7856,
+"output_tokens": 90,
+"output_reasoning_tokens": 45,
+"input_audio_tokens": 13306,
+"output_audio_tokens": 22,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-05-20T12:40:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.0245748,
+"output": 0.000108,
+"total": 0.0246828
+},
+{
+"provider": "google",
+"model": "gemini-4-hydrogen",
+"usage": {
+"input_tokens": 742301,
+"cache_read_tokens": 132746,
+"cache_write_tokens": 9654,
+"cache_write_1h_tokens": 3218,
+"output_tokens": 1690,
+"output_reasoning_tokens": 845,
+"input_audio_tokens": 149975,
+"output_audio_tokens": 422,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-09-09T10:45:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.92428845,
+"output": 0.012675,
+"total": 0.97896345
+},
+{
+"provider": "openai",
+"model": "gpt-5-6-terra",
+"usage": {
+"input_tokens": 891123,
+"cache_read_tokens": 218484,
+"cache_write_tokens": 287578,
+"cache_write_1h_tokens": 95859,
+"output_tokens": 431,
+"output_reasoning_tokens": 215,
+"input_audio_tokens": 96265,
+"output_audio_tokens": 107,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-03-04T18:47:00+00:00",
+"context": {
+"service_tier": "flex"
+},
+"input": 3.8319095,
+"output": 0.0096975,
+"total": 3.871607
+},
+{
+"provider": "mistral",
+"model": "ministral-8b-latest",
+"usage": {
+"input_tokens": 464513,
+"cache_read_tokens": 130289,
+"cache_write_tokens": 60994,
+"cache_write_1h_tokens": 20331,
+"output_tokens": 2034,
+"output_reasoning_tokens": 1017,
+"input_audio_tokens": 68307,
+"output_audio_tokens": 508,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-06-22T23:44:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.052087935,
+"output": 0.0003051,
+"total": 0.052393035
+},
+{
+"provider": "openai",
+"model": "gpt-5.4-nano",
+"usage": {
+"input_tokens": 68942,
+"cache_read_tokens": 5206,
+"cache_write_tokens": 5343,
+"cache_write_1h_tokens": 1781,
+"output_tokens": 784,
+"output_reasoning_tokens": 392,
+"input_audio_tokens": 14598,
+"output_audio_tokens": 196,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-11-14T22:13:00+00:00",
+"context": {
+"service_tier": "flex"
+},
+"input": 0.00642566,
+"output": 0.00049,
+"total": 0.03691566
+},
+{
+"provider": "x-ai",
+"model": "grok-4.20-multi-agent-beta-latest",
+"usage": {
+"input_tokens": 641696,
+"cache_read_tokens": 6339,
+"cache_write_tokens": 87916,
+"cache_write_1h_tokens": 29305,
+"output_tokens": 360,
+"output_reasoning_tokens": 180,
+"input_audio_tokens": 136860,
+"output_audio_tokens": 90,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-03T07:17:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 2.5439636,
+"output": 0.00432,
+"total": 2.5482836
+},
+{
+"provider": "openai",
+"model": "gpt-4o-mini-search-preview",
+"usage": {
+"input_tokens": 74027,
+"cache_read_tokens": 1285,
+"cache_write_tokens": 19971,
+"cache_write_1h_tokens": 6657,
+"output_tokens": 307,
+"output_reasoning_tokens": 153,
+"input_audio_tokens": 13192,
+"output_audio_tokens": 76,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-03-27T10:39:00+00:00",
+"context": {
+"service_tier": "fast"
+},
+"input": 0.011007675,
+"output": 0.0001842,
+"total": 0.041191875
+},
+{
+"provider": "google",
+"model": "gemini-3.6-flash",
+"usage": {
+"input_tokens": 554844,
+"cache_read_tokens": 85961,
+"cache_write_tokens": 172353,
+"cache_write_1h_tokens": 57451,
+"output_tokens": 1129,
+"output_reasoning_tokens": 564,
+"input_audio_tokens": 74132,
+"output_audio_tokens": 282,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-05-20T10:50:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.358109325,
+"output": 0.00423375,
+"total": 0.404343075
+},
+{
+"provider": "mistral",
+"model": "voxtral-mini-latest",
+"usage": {
+"input_tokens": 74114,
+"cache_read_tokens": 7331,
+"cache_write_tokens": 5965,
+"cache_write_1h_tokens": 1988,
+"output_tokens": 2279,
+"output_reasoning_tokens": 1139,
+"input_audio_tokens": 15204,
+"output_audio_tokens": 569,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-10-01T03:20:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.0,
+"output": 0.0,
+"total": 0.0
+},
+{
+"provider": "openai",
+"model": "o1-pro-2025-03-19",
+"usage": {
+"input_tokens": 476539,
+"cache_read_tokens": 37433,
+"cache_write_tokens": 147758,
+"cache_write_1h_tokens": 49252,
+"output_tokens": 3860,
+"output_reasoning_tokens": 1930,
+"input_audio_tokens": 72837,
+"output_audio_tokens": 965,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-08T08:27:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 71.48085,
+"output": 2.316,
+"total": 73.79685
+},
+{
+"provider": "anthropic",
+"model": "claude-sonnet-4.6",
+"usage": {
+"input_tokens": 838392,
+"cache_read_tokens": 190999,
+"cache_write_tokens": 211915,
+"cache_write_1h_tokens": 70638,
+"output_tokens": 3183,
+"output_reasoning_tokens": 1591,
+"input_audio_tokens": 108869,
+"output_audio_tokens": 795,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-10-01T04:32:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 2.31735045,
+"output": 0.047745,
+"total": 2.39509545
+},
+{
+"provider": "openai",
+"model": "gpt-4-0125-preview",
+"usage": {
+"input_tokens": 449117,
+"cache_read_tokens": 77812,
+"cache_write_tokens": 93421,
+"cache_write_1h_tokens": 31140,
+"output_tokens": 1441,
+"output_reasoning_tokens": 720,
+"input_audio_tokens": 69471,
+"output_audio_tokens": 360,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-10-23T18:57:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 2.245585,
+"output": 0.021615,
+"total": 2.2672
+},
+{
+"provider": "anthropic",
+"model": "claude-4.5-haiku",
+"usage": {
+"input_tokens": 65479,
+"cache_read_tokens": 1208,
+"cache_write_tokens": 7178,
+"cache_write_1h_tokens": 2392,
+"output_tokens": 3450,
+"output_reasoning_tokens": 1725,
+"input_audio_tokens": 14273,
+"output_audio_tokens": 862,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-08-08T20:56:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.0679803,
+"output": 0.01725,
+"total": 0.1152303
+},
+{
+"provider": "mistral",
+"model": "voxtral-small-2507",
+"usage": {
+"input_tokens": 490645,
+"cache_read_tokens": 34584,
+"cache_write_tokens": 148190,
+"cache_write_1h_tokens": 49396,
+"output_tokens": 4807,
+"output_reasoning_tokens": 2403,
+"input_audio_tokens": 76967,
+"output_audio_tokens": 1201,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-06-27T09:12:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.04595194,
+"output": 0.0014421,
+"total": 0.04739404
+},
+{
+"provider": "openai",
+"model": "gpt-4o",
+"usage": {
+"input_tokens": 17535,
+"cache_read_tokens": 138,
+"cache_write_tokens": 1656,
+"cache_write_1h_tokens": 552,
+"output_tokens": 2508,
+"output_reasoning_tokens": 1254,
+"input_audio_tokens": 3935,
+"output_audio_tokens": 627,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-09-10T13:24:00+00:00",
+"context": {
+"service_tier": "fast"
+},
+"input": 0.043665,
+"output": 0.02508,
+"total": 0.098745
+},
+{
+"provider": "aws",
+"model": "meta.llama3-8b-instruct",
+"usage": {
+"input_tokens": 376060,
+"cache_read_tokens": 113512,
+"cache_write_tokens": 114901,
+"cache_write_1h_tokens": 38300,
+"output_tokens": 884,
+"output_reasoning_tokens": 442,
+"input_audio_tokens": 36911,
+"output_audio_tokens": 221,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-04T08:25:00+00:00",
+"context": null,
+"input": 0.112818,
+"output": 0.0005304,
+"total": 0.1133484
+},
+{
+"provider": "huggingface_together",
+"model": "deepcogito/cogito-671b-v2.1",
+"usage": {
+"input_tokens": 591550,
+"cache_read_tokens": 22724,
+"cache_write_tokens": 56914,
+"cache_write_1h_tokens": 18971,
+"output_tokens": 4696,
+"output_reasoning_tokens": 2348,
+"input_audio_tokens": 127978,
+"output_audio_tokens": 1174,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-08-10T18:59:00+00:00",
+"context": null,
+"input": 0.7394375,
+"output": 0.00587,
+"total": 0.7453075
+},
+{
+"provider": "github-copilot",
+"model": "gpt-6-sol",
+"usage": {
+"input_tokens": 55157,
+"cache_read_tokens": 15636,
+"cache_write_tokens": 7496,
+"cache_write_1h_tokens": 2498,
+"output_tokens": 1388,
+"output_reasoning_tokens": 694,
+"input_audio_tokens": 8006,
+"output_audio_tokens": 347,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-07-05T06:27:00+00:00",
+"context": null,
+"input": 0.0859172,
+"output": 0.01388,
+"total": 0.0997972
+},
+{
+"provider": "openrouter",
+"model": "deepseek/deepseek-chat:free",
+"usage": {
+"input_tokens": 65861,
+"cache_read_tokens": 18511,
+"cache_write_tokens": 9483,
+"cache_write_1h_tokens": 3161,
+"output_tokens": 4593,
+"output_reasoning_tokens": 2296,
+"input_audio_tokens": 9466,
+"output_audio_tokens": 1148,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-03-13T18:40:00+00:00",
+"context": null,
+"input": 0.0,
+"output": 0.0,
+"total": 0.0
+},
+{
+"provider": "databricks",
+"model": "system.ai.inkling",
+"usage": {
+"input_tokens": 82826,
+"cache_read_tokens": 10459,
+"cache_write_tokens": 13382,
+"cache_write_1h_tokens": 4460,
+"output_tokens": 3106,
+"output_reasoning_tokens": 1553,
+"input_audio_tokens": 14746,
+"output_audio_tokens": 776,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-01-24T15:57:00+00:00",
+"context": null,
+"input": 0.07414503,
+"output": 0.0125793,
+"total": 0.08672433
+},
+{
+"provider": "openrouter",
+"model": "openai/gpt-5.4-nano-20260317",
+"usage": {
+"input_tokens": 707741,
+"cache_read_tokens": 169013,
+"cache_write_tokens": 9891,
+"cache_write_1h_tokens": 3297,
+"output_tokens": 3717,
+"output_reasoning_tokens": 1858,
+"input_audio_tokens": 132209,
+"output_audio_tokens": 929,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-01-22T21:15:00+00:00",
+"context": null,
+"input": 0.11112586,
+"output": 0.00464625,
+"total": 0.11577211
+},
+{
+"provider": "aws",
+"model": "global.anthropic.claude-haiku-5-5-v1",
+"usage": {
+"input_tokens": 1829,
+"cache_read_tokens": 104,
+"cache_write_tokens": 408,
+"cache_write_1h_tokens": 136,
+"output_tokens": 2969,
+"output_reasoning_tokens": 1484,
+"input_audio_tokens": 329,
+"output_audio_tokens": 742,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-10-26T05:47:00+00:00",
+"context": null,
+"input": 0.00019394,
+"output": 0.0014845,
+"total": 0.00167844
+},
+{
+"provider": "huggingface_hyperbolic",
+"model": "openai/gpt-oss-120b-fast",
+"usage": {
+"input_tokens": 43995,
+"cache_read_tokens": 3684,
+"cache_write_tokens": 8227,
+"cache_write_1h_tokens": 2742,
+"output_tokens": 3027,
+"output_reasoning_tokens": 1513,
+"input_audio_tokens": 8021,
+"output_audio_tokens": 756,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-05-09T01:01:00+00:00",
+"context": null,
+"input": 0.0131985,
+"output": 0.0009081,
+"total": 0.0141066
+},
+{
+"provider": "zhipuai",
+"model": "GLM-5-Turbo",
+"usage": {
+"input_tokens": 744309,
+"cache_read_tokens": 165703,
+"cache_write_tokens": 180792,
+"cache_write_1h_tokens": 60264,
+"output_tokens": 3740,
+"output_reasoning_tokens": 1870,
+"input_audio_tokens": 99453,
+"output_audio_tokens": 935,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-11-05T01:41:00+00:00",
+"context": null,
+"input": 0.426744838,
+"output": 0.01134716,
+"total": 0.438091998
+},
+{
+"provider": "openrouter",
+"model": "microsoft/microsoft-decision-1",
+"usage": {
+"input_tokens": 27056,
+"cache_read_tokens": 6885,
+"cache_write_tokens": 1708,
+"cache_write_1h_tokens": 569,
+"output_tokens": 2990,
+"output_reasoning_tokens": 1495,
+"input_audio_tokens": 4615,
+"output_audio_tokens": 747,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-06-11T00:15:00+00:00",
+"context": null,
+"input": 0.001136352,
+"output": 0.0,
+"total": 0.001136352
+},
+{
+"provider": "novita",
+"model": "gryphe/mythomax-l2-13b",
+"usage": {
+"input_tokens": 594585,
+"cache_read_tokens": 175382,
+"cache_write_tokens": 167408,
+"cache_write_1h_tokens": 55802,
+"output_tokens": 2768,
+"output_reasoning_tokens": 1384,
+"input_audio_tokens": 62948,
+"output_audio_tokens": 692,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-24T08:53:00+00:00",
+"context": null,
+"input": 0.05351265,
+"output": 0.00024912,
+"total": 0.05376177
+},
+{
+"provider": "minimax",
+"model": "minimax-m1",
+"usage": {
+"input_tokens": 23141,
+"cache_read_tokens": 1244,
+"cache_write_tokens": 5303,
+"cache_write_1h_tokens": 1767,
+"output_tokens": 3745,
+"output_reasoning_tokens": 1872,
+"input_audio_tokens": 4148,
+"output_audio_tokens": 936,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-06-20T12:21:00+00:00",
+"context": null,
+"input": 0.0092564,
+"output": 0.008239,
+"total": 0.0174954
+},
+{
+"provider": "openrouter",
+"model": "qwen/qwen3.7-max-20260520",
+"usage": {
+"input_tokens": 715432,
+"cache_read_tokens": 1180,
+"cache_write_tokens": 35422,
+"cache_write_1h_tokens": 11807,
+"output_tokens": 3626,
+"output_reasoning_tokens": 1813,
+"input_audio_tokens": 169707,
+"output_audio_tokens": 906,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-01-10T16:35:00+00:00",
+"context": null,
+"input": 0.904179375,
+"output": 0.0135975,
+"total": 0.917776875
+},
+{
+"provider": "cloudflare",
+"model": "@cf/deepseek-ai/deepseek-v4-pro-0813",
+"usage": {
+"input_tokens": 15399,
+"cache_read_tokens": 2887,
+"cache_write_tokens": 3011,
+"cache_write_1h_tokens": 1003,
+"output_tokens": 3692,
+"output_reasoning_tokens": 1846,
+"input_audio_tokens": 2375,
+"output_audio_tokens": 923,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-07-06T07:39:00+00:00",
+"context": null,
+"input": 0.016642868,
+"output": 0.01462032,
+"total": 0.031263188
+},
+{
+"provider": "openrouter",
+"model": "qwen/qwen-vl-plus",
+"usage": {
+"input_tokens": 664120,
+"cache_read_tokens": 191065,
+"cache_write_tokens": 25773,
+"cache_write_1h_tokens": 8591,
+"output_tokens": 462,
+"output_reasoning_tokens": 231,
+"input_audio_tokens": 111820,
+"output_audio_tokens": 115,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-27T14:07:00+00:00",
+"context": null,
+"input": 0.1394652,
+"output": 0.00029106,
+"total": 0.13975626
+},
+{
+"provider": "aws",
+"model": "meta.llama3-2-1b-instruct",
+"usage": {
+"input_tokens": 52489,
+"cache_read_tokens": 14885,
+"cache_write_tokens": 9390,
+"cache_write_1h_tokens": 3130,
+"output_tokens": 4269,
+"output_reasoning_tokens": 2134,
+"input_audio_tokens": 7053,
+"output_audio_tokens": 1067,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-07-07T02:24:00+00:00",
+"context": null,
+"input": 0.0052489,
+"output": 0.0004269,
+"total": 0.0056758
+},
+{
+"provider": "openrouter",
+"model": "anthropic/claude-4.8-opus-20260528",
+"usage": {
+"input_tokens": 51478,
+"cache_read_tokens": 11410,
+"cache_write_tokens": 14960,
+"cache_write_1h_tokens": 4986,
+"output_tokens": 2903,
+"output_reasoning_tokens": 1451,
+"input_audio_tokens": 6277,
+"output_audio_tokens": 725,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-09-03T19:26:00+00:00",
+"context": null,
+"input": 0.224745,
+"output": 0.072575,
+"total": 0.29732
+},
+{
+"provider": "huggingface_ovhcloud",
+"model": "qwen/qwen3-32b-fast",
+"usage": {
+"input_tokens": 732184,
+"cache_read_tokens": 203887,
+"cache_write_tokens": 168394,
+"cache_write_1h_tokens": 56131,
+"output_tokens": 3055,
+"output_reasoning_tokens": 1527,
+"input_audio_tokens": 89975,
+"output_audio_tokens": 763,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-07-18T01:38:00+00:00",
+"context": null,
+"input": 0.06589656,
+"output": 0.00076375,
+"total": 0.06666031
+},
+{
+"provider": "quicksilverpro",
+"model": "hy4-preview",
+"usage": {
+"input_tokens": 74181,
+"cache_read_tokens": 14707,
+"cache_write_tokens": 19515,
+"cache_write_1h_tokens": 6505,
+"output_tokens": 4272,
+"output_reasoning_tokens": 2136,
+"input_audio_tokens": 9989,
+"output_audio_tokens": 1068,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-07-09T16:18:00+00:00",
+"context": null,
+"input": 0.040175208,
+"output": 0.0085474176,
+"total": 0.0487226256
+},
+{
+"provider": "huggingface_nebius",
+"model": "nousresearch/hermes-4-405b-fast",
+"usage": {
+"input_tokens": 562065,
+"cache_read_tokens": 148584,
+"cache_write_tokens": 163837,
+"cache_write_1h_tokens": 54612,
+"output_tokens": 3322,
+"output_reasoning_tokens": 1661,
+"input_audio_tokens": 62411,
+"output_audio_tokens": 830,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-10-26T09:04:00+00:00",
+"context": null,
+"input": 0.562065,
+"output": 0.009966,
+"total": 0.572031
+},
+{
+"provider": "anthropic",
+"model": "claude-5.5-sonnet",
+"usage": {
+"input_tokens": 465470,
+"cache_read_tokens": 8322,
+"cache_write_tokens": 82973,
+"cache_write_1h_tokens": 27657,
+"output_tokens": 671,
+"output_reasoning_tokens": 335,
+"input_audio_tokens": 93543,
+"output_audio_tokens": 167,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-02-09T01:56:00+00:00",
+"context": null,
+"input": 0.9981002,
+"output": 0.00671,
+"total": 1.0348102
+},
+{
+"provider": "baseten",
+"model": "zai-org/GLM-5.3",
+"usage": {
+"input_tokens": 10664,
+"cache_read_tokens": 2135,
+"cache_write_tokens": 3115,
+"cache_write_1h_tokens": 1038,
+"output_tokens": 4215,
+"output_reasoning_tokens": 2107,
+"input_audio_tokens": 1353,
+"output_audio_tokens": 1053,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-10-18T07:14:00+00:00",
+"context": null,
+"input": 0.0122395,
+"output": 0.018546,
+"total": 0.0307855
+},
+{
+"provider": "modal",
+"model": "meta-models/Muse-Spark-Open-816B-A42B",
+"usage": {
+"input_tokens": 732627,
+"cache_read_tokens": 157781,
+"cache_write_tokens": 178571,
+"cache_write_1h_tokens": 59523,
+"output_tokens": 3527,
+"output_reasoning_tokens": 1763,
+"input_audio_tokens": 99068,
+"output_audio_tokens": 881,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-09-19T16:33:00+00:00",
+"context": null,
+"input": 0.74222465,
+"output": 0.01498975,
+"total": 0.7572144
+},
+{
+"provider": "x-ai",
+"model": "grok-code-fast",
+"usage": {
+"input_tokens": 74734,
+"cache_read_tokens": 1725,
+"cache_write_tokens": 21649,
+"cache_write_1h_tokens": 7216,
+"output_tokens": 530,
+"output_reasoning_tokens": 265,
+"input_audio_tokens": 12840,
+"output_audio_tokens": 132,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-02-17T20:08:00+00:00",
+"context": null,
+"input": 0.0146363,
+"output": 0.000795,
+"total": 0.0154313
+},
+{
+"provider": "modal",
+"model": "moonshotai/Kimi-K3",
+"usage": {
+"input_tokens": 373296,
+"cache_read_tokens": 122933,
+"cache_write_tokens": 16532,
+"cache_write_1h_tokens": 5510,
+"output_tokens": 907,
+"output_reasoning_tokens": 453,
+"input_audio_tokens": 58457,
+"output_audio_tokens": 226,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-01-12T00:44:00+00:00",
+"context": null,
+"input": 0.7879689,
+"output": 0.013605,
+"total": 0.8015739
+},
+{
+"provider": "together",
+"model": "NousResearch/Nous-Hermes-2-Mixtral-8x7B-SFT",
+"usage": {
+"input_tokens": 514622,
+"cache_read_tokens": 168111,
+"cache_write_tokens": 59142,
+"cache_write_1h_tokens": 19714,
+"output_tokens": 3790,
+"output_reasoning_tokens": 1895,
+"input_audio_tokens": 71842,
+"output_audio_tokens": 947,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-08-23T20:07:00+00:00",
+"context": null,
+"input": 0.4631598,
+"output": 0.003411,
+"total": 0.4665708
+},
+{
+"provider": "openrouter",
+"model": "deepseek/deepseek-r1-0528",
+"usage": {
+"input_tokens": 791017,
+"cache_read_tokens": 57525,
+"cache_write_tokens": 191202,
+"cache_write_1h_tokens": 63734,
+"output_tokens": 832,
+"output_reasoning_tokens": 416,
+"input_audio_tokens": 135572,
+"output_audio_tokens": 208,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-02-09T02:57:00+00:00",
+"context": null,
+"input": 0.3955085,
+"output": 0.0017888,
+"total": 0.3972973
+},
+{
+"provider": "openrouter",
+"model": "inclusionai/ling-2.6-flash",
+"usage": {
+"input_tokens": 2451,
+"cache_read_tokens": 230,
+"cache_write_tokens": 725,
+"cache_write_1h_tokens": 241,
+"output_tokens": 6,
+"output_reasoning_tokens": 3,
+"input_audio_tokens": 374,
+"output_audio_tokens": 1,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-15T19:15:00+00:00",
+"context": null,
+"input": 2.267e-05,
+"output": 1.8e-07,
+"total": 2.285e-05
+},
+{
+"provider": "fireworks",
+"model": "accounts/fireworks/models/qwen3p7-plus",
+"usage": {
+"input_tokens": 2687,
+"cache_read_tokens": 146,
+"cache_write_tokens": 428,
+"cache_write_1h_tokens": 142,
+"output_tokens": 1506,
+"output_reasoning_tokens": 753,
+"input_audio_tokens": 528,
+"output_audio_tokens": 376,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-08-01T04:47:00+00:00",
+"context": null,
+"input": 0.00102808,
+"output": 0.0024096,
+"total": 0.00343768
+},
+{
+"provider": "groq",
+"model": "qwen/qwen3-32b",
+"usage": {
+"input_tokens": 18105,
+"cache_read_tokens": 2408,
+"cache_write_tokens": 1054,
+"cache_write_1h_tokens": 351,
+"output_tokens": 963,
+"output_reasoning_tokens": 481,
+"input_audio_tokens": 3660,
+"output_audio_tokens": 240,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-02-22T19:26:00+00:00",
+"context": null,
+"input": 0.00525045,
+"output": 0.00056817,
+"total": 0.00581862
+},
+{
+"provider": "openrouter",
+"model": "dolphin3.0-r1-mistral-24b:free",
+"usage": {
+"input_tokens": 704789,
+"cache_read_tokens": 187747,
+"cache_write_tokens": 54213,
+"cache_write_1h_tokens": 18071,
+"output_tokens": 4373,
+"output_reasoning_tokens": 2186,
+"input_audio_tokens": 115707,
+"output_audio_tokens": 1093,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-08T18:26:00+00:00",
+"context": null,
+"input": 0.0,
+"output": 0.0,
+"total": 0.0
+},
+{
+"provider": "quicksilverpro",
+"model": "deepseek-v4.1-flash",
+"usage": {
+"input_tokens": 65803,
+"cache_read_tokens": 3562,
+"cache_write_tokens": 1496,
+"cache_write_1h_tokens": 498,
+"output_tokens": 3834,
+"output_reasoning_tokens": 1917,
+"input_audio_tokens": 15186,
+"output_audio_tokens": 958,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-07-03T22:32:00+00:00",
+"context": null,
+"input": 0.00782465,
+"output": 0.0021087,
+"total": 0.00993335
+},
+{
+"provider": "cloudflare",
+"model": "@cf/ibm-granite/granite-4.0-h-micro",
+"usage": {
+"input_tokens": 590709,
+"cache_read_tokens": 9407,
+"cache_write_tokens": 61206,
+"cache_write_1h_tokens": 20402,
+"output_tokens": 4724,
+"output_reasoning_tokens": 2362,
+"input_audio_tokens": 130024,
+"output_audio_tokens": 1181,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-06-24T18:06:00+00:00",
+"context": null,
+"input": 0.010042053,
+"output": 0.000529088,
+"total": 0.010571141
+},
+{
+"provider": "huggingface_novita",
+"model": "zai-org/glm-4.7",
+"usage": {
+"input_tokens": 49124,
+"cache_read_tokens": 4277,
+"cache_write_tokens": 6163,
+"cache_write_1h_tokens": 2054,
+"output_tokens": 172,
+"output_reasoning_tokens": 86,
+"input_audio_tokens": 9671,
+"output_audio_tokens": 43,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-05-11T23:29:00+00:00",
+"context": null,
+"input": 0.0294744,
+"output": 0.0003784,
+"total": 0.0298528
+},
+{
+"provider": "github-copilot",
+"model": "gpt-6-luna",
+"usage": {
+"input_tokens": 447006,
+"cache_read_tokens": 93539,
+"cache_write_tokens": 139927,
+"cache_write_1h_tokens": 46642,
+"output_tokens": 2595,
+"output_reasoning_tokens": 1297,
+"input_audio_tokens": 53385,
+"output_audio_tokens": 648,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-10-03T03:06:00+00:00",
+"context": null,
+"input": 0.07956053,
+"output": 0.00194625,
+"total": 0.08150678
+},
+{
+"provider": "huggingface_nscale",
+"model": "qwen/qwen3-14b-fast",
+"usage": {
+"input_tokens": 305442,
+"cache_read_tokens": 18083,
+"cache_write_tokens": 78199,
+"cache_write_1h_tokens": 26066,
+"output_tokens": 2825,
+"output_reasoning_tokens": 1412,
+"input_audio_tokens": 52290,
+"output_audio_tokens": 706,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-02-04T11:32:00+00:00",
+"context": null,
+"input": 0.02138094,
+"output": 0.000565,
+"total": 0.02194594
+},
+{
+"provider": "openrouter",
+"model": "stepfun/step-3.5-flash",
+"usage": {
+"input_tokens": 15830,
+"cache_read_tokens": 1584,
+"cache_write_tokens": 4584,
+"cache_write_1h_tokens": 1528,
+"output_tokens": 466,
+"output_reasoning_tokens": 233,
+"input_audio_tokens": 2415,
+"output_audio_tokens": 116,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-05-07T09:05:00+00:00",
+"context": null,
+"input": 0.00131382,
+"output": 0.0001398,
+"total": 0.00145362
+},
+{
+"provider": "openrouter",
+"model": "mistral-nemo:free",
+"usage": {
+"input_tokens": 559984,
+"cache_read_tokens": 171905,
+"cache_write_tokens": 80137,
+"cache_write_1h_tokens": 26712,
+"output_tokens": 1068,
+"output_reasoning_tokens": 534,
+"input_audio_tokens": 76985,
+"output_audio_tokens": 267,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-12-27T04:50:00+00:00",
+"context": null,
+"input": 0.0,
+"output": 0.0,
+"total": 0.0
+},
+{
+"provider": "openrouter",
+"model": "llama-3.1-nemotron-ultra-253b-v1:free",
+"usage": {
+"input_tokens": 45598,
+"cache_read_tokens": 9962,
+"cache_write_tokens": 6233,
+"cache_write_1h_tokens": 2077,
+"output_tokens": 14,
+"output_reasoning_tokens": 7,
+"input_audio_tokens": 7350,
+"output_audio_tokens": 3,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-03-07T16:53:00+00:00",
+"context": null,
+"input": 0.0,
+"output": 0.0,
+"total": 0.0
+},
+{
+"provider": "openrouter",
+"model": "phi-3-mini-128k-instruct",
+"usage": {
+"input_tokens": 44250,
+"cache_read_tokens": 3206,
+"cache_write_tokens": 3999,
+"cache_write_1h_tokens": 1333,
+"output_tokens": 997,
+"output_reasoning_tokens": 498,
+"input_audio_tokens": 9261,
+"output_audio_tokens": 249,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-09-24T05:05:00+00:00",
+"context": null,
+"input": 0.004425,
+"output": 9.97e-05,
+"total": 0.0045247
+},
+{
+"provider": "openrouter",
+"model": "z-ai/glm-4.5v",
+"usage": {
+"input_tokens": 40115,
+"cache_read_tokens": 7217,
+"cache_write_tokens": 379,
+"cache_write_1h_tokens": 126,
+"output_tokens": 1271,
+"output_reasoning_tokens": 635,
+"input_audio_tokens": 8129,
+"output_audio_tokens": 317,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-03-19T01:53:00+00:00",
+"context": null,
+"input": 0.02053267,
+"output": 0.0022878,
+"total": 0.02282047
+},
+{
+"provider": "openrouter",
+"model": "minimax/minimax-m2.7-20260318",
+"usage": {
+"input_tokens": 77624,
+"cache_read_tokens": 23599,
+"cache_write_tokens": 5898,
+"cache_write_1h_tokens": 1966,
+"output_tokens": 2044,
+"output_reasoning_tokens": 1022,
+"input_audio_tokens": 12031,
+"output_audio_tokens": 511,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-06-23T13:43:00+00:00",
+"context": null,
+"input": 0.015861096,
+"output": 0.00220752,
+"total": 0.018068616
+},
+{
+"provider": "openai",
+"model": "gpt-5-nano-",
+"usage": {
+"input_tokens": 342933,
+"cache_read_tokens": 106043,
+"cache_write_tokens": 61891,
+"cache_write_1h_tokens": 20630,
+"output_tokens": 4666,
+"output_reasoning_tokens": 2333,
+"input_audio_tokens": 43749,
+"output_audio_tokens": 1166,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-01-15T23:58:00+00:00",
+"context": null,
+"input": 0.012374715,
+"output": 0.0018664,
+"total": 0.044241115
+},
+{
+"provider": "together",
+"model": "meta-llama/Llama-2-70b-chat-hf",
+"usage": {
+"input_tokens": 624577,
+"cache_read_tokens": 66311,
+"cache_write_tokens": 178461,
+"cache_write_1h_tokens": 59487,
+"output_tokens": 204,
+"output_reasoning_tokens": 102,
+"input_audio_tokens": 94951,
+"output_audio_tokens": 51,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-05-13T09:11:00+00:00",
+"context": null,
+"input": 0.5621193,
+"output": 0.0001836,
+"total": 0.5623029
+},
+{
+"provider": "avian",
+"model": "moonshotai/kimi-k2.6",
+"usage": {
+"input_tokens": 310059,
+"cache_read_tokens": 38692,
+"cache_write_tokens": 62319,
+"cache_write_1h_tokens": 20773,
+"output_tokens": 2300,
+"output_reasoning_tokens": 1150,
+"input_audio_tokens": 52262,
+"output_audio_tokens": 575,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-21T15:48:00+00:00",
+"context": null,
+"input": 0.26398937,
+"output": 0.0092,
+"total": 0.27318937
+},
+{
+"provider": "databricks",
+"model": "system.ai.meta-llama-3-3-70b-instruct",
+"usage": {
+"input_tokens": 18000,
+"cache_read_tokens": 2506,
+"cache_write_tokens": 575,
+"cache_write_1h_tokens": 191,
+"output_tokens": 1950,
+"output_reasoning_tokens": 975,
+"input_audio_tokens": 3729,
+"output_audio_tokens": 487,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-07-26T10:48:00+00:00",
+"context": null,
+"input": 0.009,
+"output": 0.002925,
+"total": 0.011925
+},
+{
+"provider": "openrouter",
+"model": "ai21/jamba-1-5-mini",
+"usage": {
+"input_tokens": 628728,
+"cache_read_tokens": 206256,
+"cache_write_tokens": 8539,
+"cache_write_1h_tokens": 2846,
+"output_tokens": 2971,
+"output_reasoning_tokens": 1485,
+"input_audio_tokens": 103483,
+"output_audio_tokens": 742,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-12T02:42:00+00:00",
+"context": null,
+"input": 0.1257456,
+"output": 0.0011884,
+"total": 0.126934
+},
+{
+"provider": "google",
+"model": "gemini-3.1-flash-live-preview",
+"usage": {
+"input_tokens": 87994,
+"cache_read_tokens": 1540,
+"cache_write_tokens": 2544,
+"cache_write_1h_tokens": 848,
+"output_tokens": 4235,
+"output_reasoning_tokens": 2117,
+"input_audio_tokens": 20977,
+"output_audio_tokens": 1058,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-02-19T04:55:00+00:00",
+"context": null,
+"input": 0.11319375,
+"output": 0.0269925,
+"total": 0.18218625
+},
+{
+"provider": "openrouter",
+"model": "bytedance-seed/seed-2.0-mini-20260224",
+"usage": {
+"input_tokens": 848846,
+"cache_read_tokens": 13477,
+"cache_write_tokens": 379,
+"cache_write_1h_tokens": 126,
+"output_tokens": 2589,
+"output_reasoning_tokens": 1294,
+"input_audio_tokens": 208747,
+"output_audio_tokens": 647,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-02-25T13:05:00+00:00",
+"context": null,
+"input": 0.0848846,
+"output": 0.0010356,
+"total": 0.0859202
+},
+{
+"provider": "openrouter",
+"model": "x-ai/grok-3-mini-beta",
+"usage": {
+"input_tokens": 327878,
+"cache_read_tokens": 1103,
+"cache_write_tokens": 100106,
+"cache_write_1h_tokens": 33368,
+"output_tokens": 2590,
+"output_reasoning_tokens": 1295,
+"input_audio_tokens": 56667,
+"output_audio_tokens": 647,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-09-20T04:55:00+00:00",
+"context": null,
+"input": 0.0983634,
+"output": 0.001295,
+"total": 0.0996584
+},
+{
+"provider": "github-copilot",
+"model": "gpt-6-astra",
+"usage": {
+"input_tokens": 555803,
+"cache_read_tokens": 164825,
+"cache_write_tokens": 75614,
+"cache_write_1h_tokens": 25204,
+"output_tokens": 4760,
+"output_reasoning_tokens": 2380,
+"input_audio_tokens": 78841,
+"output_audio_tokens": 1190,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-05-01T17:57:00+00:00",
+"context": null,
+"input": 8.52728,
+"output": 0.357,
+"total": 8.88428
+},
+{
+"provider": "github-copilot",
+"model": "gpt-3.5-turbo",
+"usage": {
+"input_tokens": 52033,
+"cache_read_tokens": 13605,
+"cache_write_tokens": 7301,
+"cache_write_1h_tokens": 2433,
+"output_tokens": 3561,
+"output_reasoning_tokens": 1780,
+"input_audio_tokens": 7781,
+"output_audio_tokens": 890,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-08-06T02:33:00+00:00",
+"context": null,
+"input": 0.0,
+"output": 0.0,
+"total": 0.0
+},
+{
+"provider": "openrouter",
+"model": "gpt-4-0314",
+"usage": {
+"input_tokens": 20192,
+"cache_read_tokens": 715,
+"cache_write_tokens": 280,
+"cache_write_1h_tokens": 93,
+"output_tokens": 3435,
+"output_reasoning_tokens": 1717,
+"input_audio_tokens": 4799,
+"output_audio_tokens": 858,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-01-02T15:27:00+00:00",
+"context": null,
+"input": 0.60576,
+"output": 0.2061,
+"total": 0.81186
+},
+{
+"provider": "doubleword",
+"model": "deepseek-ai/DeepSeek-V4.1-Flash",
+"usage": {
+"input_tokens": 58513,
+"cache_read_tokens": 5041,
+"cache_write_tokens": 3119,
+"cache_write_1h_tokens": 1039,
+"output_tokens": 1886,
+"output_reasoning_tokens": 943,
+"input_audio_tokens": 12588,
+"output_audio_tokens": 471,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-10-08T19:10:00+00:00",
+"context": null,
+"input": 0.00807121,
+"output": 0.0011316,
+"total": 0.00920281
+},
+{
+"provider": "novita",
+"model": "deepseek/deepseek-v4-pro",
+"usage": {
+"input_tokens": 519338,
+"cache_read_tokens": 132381,
+"cache_write_tokens": 106934,
+"cache_write_1h_tokens": 35644,
+"output_tokens": 3170,
+"output_reasoning_tokens": 1585,
+"input_audio_tokens": 70005,
+"output_audio_tokens": 792,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-02-22T01:01:00+00:00",
+"context": null,
+"input": 0.637002635,
+"output": 0.010144,
+"total": 0.647146635
+},
+{
+"provider": "github-copilot",
+"model": "claude-haiku-5.5",
+"usage": {
+"input_tokens": 14793,
+"cache_read_tokens": 3692,
+"cache_write_tokens": 1180,
+"cache_write_1h_tokens": 393,
+"output_tokens": 1260,
+"output_reasoning_tokens": 630,
+"input_audio_tokens": 2480,
+"output_audio_tokens": 315,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-07-11T14:29:00+00:00",
+"context": null,
+"input": 0.00117652,
+"output": 0.00063,
+"total": 0.00180652
+},
+{
+"provider": "huggingface_novita",
+"model": "qwen/qwen2.5-72b-instruct-fast",
+"usage": {
+"input_tokens": 14587,
+"cache_read_tokens": 356,
+"cache_write_tokens": 3676,
+"cache_write_1h_tokens": 1225,
+"output_tokens": 2782,
+"output_reasoning_tokens": 1391,
+"input_audio_tokens": 2638,
+"output_audio_tokens": 695,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-01-17T23:34:00+00:00",
+"context": null,
+"input": 0.00554306,
+"output": 0.0011128,
+"total": 0.00665586
+},
+{
+"provider": "huggingface_nscale",
+"model": "openai/gpt-oss-120b",
+"usage": {
+"input_tokens": 88137,
+"cache_read_tokens": 9688,
+"cache_write_tokens": 9529,
+"cache_write_1h_tokens": 3176,
+"output_tokens": 2671,
+"output_reasoning_tokens": 1335,
+"input_audio_tokens": 17230,
+"output_audio_tokens": 667,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-05-27T05:52:00+00:00",
+"context": null,
+"input": 0.0088137,
+"output": 0.0010684,
+"total": 0.0098821
+},
+{
+"provider": "quicksilverpro",
+"model": "qwen3.6-plus",
+"usage": {
+"input_tokens": 271167,
+"cache_read_tokens": 35659,
+"cache_write_tokens": 11145,
+"cache_write_1h_tokens": 3715,
+"output_tokens": 571,
+"output_reasoning_tokens": 285,
+"input_audio_tokens": 56090,
+"output_audio_tokens": 142,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-10-01T17:21:00+00:00",
+"context": null,
+"input": 0.071227845,
+"output": 0.00089076,
+"total": 0.072118605
+},
+{
+"provider": "zhipuai",
+"model": "GLM-4.5-Air",
+"usage": {
+"input_tokens": 26362,
+"cache_read_tokens": 3414,
+"cache_write_tokens": 2160,
+"cache_write_1h_tokens": 720,
+"output_tokens": 4294,
+"output_reasoning_tokens": 2147,
+"input_audio_tokens": 5197,
+"output_audio_tokens": 1073,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-10-18T18:51:00+00:00",
+"context": null,
+"input": 0.002599388,
+"output": 0.001185144,
+"total": 0.003784532
+},
+{
+"provider": "baseten",
+"model": "thinkingmachines/inkling-small",
+"usage": {
+"input_tokens": 338791,
+"cache_read_tokens": 23466,
+"cache_write_tokens": 60558,
+"cache_write_1h_tokens": 20186,
+"output_tokens": 48,
+"output_reasoning_tokens": 24,
+"input_audio_tokens": 63691,
+"output_audio_tokens": 12,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-05-11T19:40:00+00:00",
+"context": null,
+"input": 0.1600091,
+"output": 5.76e-05,
+"total": 0.1600667
+},
+{
+"provider": "openrouter",
+"model": "mistral-medium",
+"usage": {
+"input_tokens": 78238,
+"cache_read_tokens": 2467,
+"cache_write_tokens": 10274,
+"cache_write_1h_tokens": 3424,
+"output_tokens": 4125,
+"output_reasoning_tokens": 2062,
+"input_audio_tokens": 16374,
+"output_audio_tokens": 1031,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-08-01T23:37:00+00:00",
+"context": null,
+"input": 0.2151545,
+"output": 0.0334125,
+"total": 0.248567
+},
+{
+"provider": "aws",
+"model": "mistral.mistral-7b-instruct-v0",
+"usage": {
+"input_tokens": 65254,
+"cache_read_tokens": 5848,
+"cache_write_tokens": 19584,
+"cache_write_1h_tokens": 6528,
+"output_tokens": 3184,
+"output_reasoning_tokens": 1592,
+"input_audio_tokens": 9955,
+"output_audio_tokens": 796,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-11-16T16:00:00+00:00",
+"context": null,
+"input": 0.0097881,
+"output": 0.0006368,
+"total": 0.0104249
+},
+{
+"provider": "together",
+"model": "google/gemma-7b",
+"usage": {
+"input_tokens": 15283,
+"cache_read_tokens": 1732,
+"cache_write_tokens": 4194,
+"cache_write_1h_tokens": 1398,
+"output_tokens": 3056,
+"output_reasoning_tokens": 1528,
+"input_audio_tokens": 2339,
+"output_audio_tokens": 764,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-01T01:34:00+00:00",
+"context": null,
+"input": 0.0030566,
+"output": 0.0006112,
+"total": 0.0036678
+},
+{
+"provider": "aws",
+"model": "claude-3-5-sonnet-20240620",
+"usage": {
+"input_tokens": 593937,
+"cache_read_tokens": 40453,
+"cache_write_tokens": 67710,
+"cache_write_1h_tokens": 22570,
+"output_tokens": 4340,
+"output_reasoning_tokens": 2170,
+"input_audio_tokens": 121443,
+"output_audio_tokens": 1085,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-06-19T03:58:00+00:00",
+"context": null,
+"input": 1.7233704,
+"output": 0.0651,
+"total": 1.7884704
+},
+{
+"provider": "openrouter",
+"model": "meta-llama/llama-3.3-70b-instruct",
+"usage": {
+"input_tokens": 34277,
+"cache_read_tokens": 5969,
+"cache_write_tokens": 173,
+"cache_write_1h_tokens": 57,
+"output_tokens": 3406,
+"output_reasoning_tokens": 1703,
+"input_audio_tokens": 7033,
+"output_audio_tokens": 851,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-09-16T18:45:00+00:00",
+"context": null,
+"input": 0.00171385,
+"output": 0.00081744,
+"total": 0.00253129
+},
+{
+"provider": "openrouter",
+"model": "openai/gpt-5.2-pro-20251211",
+"usage": {
+"input_tokens": 735877,
+"cache_read_tokens": 87906,
+"cache_write_tokens": 42869,
+"cache_write_1h_tokens": 14289,
+"output_tokens": 3075,
+"output_reasoning_tokens": 1537,
+"input_audio_tokens": 151275,
+"output_audio_tokens": 768,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-06-12T11:32:00+00:00",
+"context": null,
+"input": 15.453417,
+"output": 0.5166,
+"total": 15.970017
+},
+{
+"provider": "openrouter",
+"model": "google/gemini-3.7-flash-20260813",
+"usage": {
+"input_tokens": 856863,
+"cache_read_tokens": 265666,
+"cache_write_tokens": 164327,
+"cache_write_1h_tokens": 54775,
+"output_tokens": 2154,
+"output_reasoning_tokens": 1077,
+"input_audio_tokens": 106717,
+"output_audio_tokens": 538,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-01-17T02:11:00+00:00",
+"context": null,
+"input": 0.3469244083333333,
+"output": 0.0080775,
+"total": 0.35500190833333334
+},
+{
+"provider": "github-copilot",
+"model": "gemini-3.6-flash",
+"usage": {
+"input_tokens": 59306,
+"cache_read_tokens": 16566,
+"cache_write_tokens": 4254,
+"cache_write_1h_tokens": 1418,
+"output_tokens": 2364,
+"output_reasoning_tokens": 1182,
+"input_audio_tokens": 9621,
+"output_audio_tokens": 591,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-11-20T17:35:00+00:00",
+"context": null,
+"input": 0.03329745,
+"output": 0.008865,
+"total": 0.04216245
+},
+{
+"provider": "mistral",
+"model": "mistral-large-4",
+"usage": {
+"input_tokens": 630913,
+"cache_read_tokens": 179529,
+"cache_write_tokens": 181573,
+"cache_write_1h_tokens": 60524,
+"output_tokens": 3143,
+"output_reasoning_tokens": 1571,
+"input_audio_tokens": 67452,
+"output_audio_tokens": 785,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-12T18:56:00+00:00",
+"context": {
+"processing": "batch"
+},
+"input": 0.31950815,
+"output": 0.00656887,
+"total": 0.32607702
+},
+{
+"provider": "openrouter",
+"model": "tencent/hy-mt2-7b",
+"usage": {
+"input_tokens": 55841,
+"cache_read_tokens": 10140,
+"cache_write_tokens": 2501,
+"cache_write_1h_tokens": 833,
+"output_tokens": 4531,
+"output_reasoning_tokens": 2265,
+"input_audio_tokens": 10800,
+"output_audio_tokens": 1132,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-10-19T16:51:00+00:00",
+"context": null,
+"input": 0.004132234,
+"output": 0.001336645,
+"total": 0.005468879
+},
+{
+"provider": "meta",
+"model": "muse-spark-1.2-contributor",
+"usage": {
+"input_tokens": 480196,
+"cache_read_tokens": 60814,
+"cache_write_tokens": 126990,
+"cache_write_1h_tokens": 42330,
+"output_tokens": 2577,
+"output_reasoning_tokens": 1288,
+"input_audio_tokens": 73098,
+"output_audio_tokens": 644,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-01-18T09:25:00+00:00",
+"context": null,
+"input": 0.042059828,
+"output": 0.0005154,
+"total": 0.050075228
+},
+{
+"provider": "huggingface_ovhcloud",
+"model": "qwen/qwen3-32b-fast",
+"usage": {
+"input_tokens": 11043,
+"cache_read_tokens": 2710,
+"cache_write_tokens": 969,
+"cache_write_1h_tokens": 323,
+"output_tokens": 2454,
+"output_reasoning_tokens": 1227,
+"input_audio_tokens": 1841,
+"output_audio_tokens": 613,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-04-19T06:17:00+00:00",
+"context": null,
+"input": 0.00099387,
+"output": 0.0006135,
+"total": 0.00160737
+},
+{
+"provider": "aws",
+"model": "mistral.voxtral-small-24b-2507",
+"usage": {
+"input_tokens": 89572,
+"cache_read_tokens": 20212,
+"cache_write_tokens": 27562,
+"cache_write_1h_tokens": 9187,
+"output_tokens": 3103,
+"output_reasoning_tokens": 1551,
+"input_audio_tokens": 10449,
+"output_audio_tokens": 775,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-09-10T19:09:00+00:00",
+"context": null,
+"input": 0.0089572,
+"output": 0.0009309,
+"total": 0.0098881
+},
+{
+"provider": "openrouter",
+"model": "qwen/qwen-2.5-72b-instruct:free",
+"usage": {
+"input_tokens": 63064,
+"cache_read_tokens": 3747,
+"cache_write_tokens": 696,
+"cache_write_1h_tokens": 232,
+"output_tokens": 663,
+"output_reasoning_tokens": 331,
+"input_audio_tokens": 14655,
+"output_audio_tokens": 165,
+"web_searches": 3,
+"requests": 1
+},
+"at": "2026-03-17T08:34:00+00:00",
+"context": null,
+"input": 0.0,
+"output": 0.0,
+"total": 0.0
+}
+]

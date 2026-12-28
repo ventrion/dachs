@@ -1,0 +1,50 @@
+{
+ "source": "models/cassettes/test_cohere/test_cohere_model_instructions",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.cohere.com/v2/chat",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "messages": [
+     {
+      "content": "You are a helpful assistant.",
+      "role": "system"
+     },
+     {
+      "content": "What is the capital of France?",
+      "role": "user"
+     }
+    ],
+    "model": "command-r7b-12-2024",
+    "stream": false
+   },
+   "response": {
+    "finish_reason": "COMPLETE",
+    "id": "cf7be73f-dcee-4589-9eea-2dca902b27ec",
+    "message": {
+     "content": [
+      {
+       "text": "The capital of France is Paris. It is the country's largest city and serves as the economic, cultural, and political center of France. Paris is known for its rich history, iconic landmarks such as the Eiffel Tower and the Louvre Museum, and its significant influence on fashion, cuisine, and the arts.",
+       "type": "text"
+      }
+     ],
+     "role": "assistant"
+    },
+    "usage": {
+     "billed_units": {
+      "input_tokens": 13,
+      "output_tokens": 61
+     },
+     "tokens": {
+      "input_tokens": 542,
+      "output_tokens": 63
+     }
+    }
+   }
+  }
+ ]
+}

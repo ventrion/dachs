@@ -1,0 +1,125 @@
+{
+ "source": "models/cassettes/test_google/test_google_vertexai_count_tokens_forwards_native_tools",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://aiplatform.googleapis.com/v1beta1/projects/pydantic-ai/locations/global/publishers/google/models/gemini-2.5-flash:countTokens",
+   "status": 200,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "request": {
+    "contents": [
+     {
+      "parts": [
+       {
+        "text": "What is the capital of France?"
+       }
+      ],
+      "role": "user"
+     }
+    ],
+    "generationConfig": {},
+    "systemInstruction": {
+     "parts": [
+      {
+       "text": "You are a helpful chatbot."
+      }
+     ],
+     "role": "user"
+    },
+    "tools": [
+     {
+      "googleSearch": {}
+     }
+    ]
+   },
+   "response": {
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 13
+     }
+    ],
+    "totalBillableCharacters": 47,
+    "totalTokens": 13
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://aiplatform.googleapis.com/v1beta1/projects/pydantic-ai/locations/global/publishers/google/models/gemini-2.5-flash:generateContent",
+   "status": 200,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "request": {
+    "contents": [
+     {
+      "parts": [
+       {
+        "text": "What is the capital of France?"
+       }
+      ],
+      "role": "user"
+     }
+    ],
+    "generationConfig": {
+     "responseModalities": [
+      "TEXT"
+     ]
+    },
+    "systemInstruction": {
+     "parts": [
+      {
+       "text": "You are a helpful chatbot."
+      }
+     ],
+     "role": "user"
+    },
+    "tools": [
+     {
+      "googleSearch": {}
+     }
+    ]
+   },
+   "response": {
+    "candidates": [
+     {
+      "content": {
+       "parts": [
+        {
+         "text": "The capital of France is Paris."
+        }
+       ],
+       "role": "model"
+      },
+      "finishReason": "STOP",
+      "groundingMetadata": {}
+     }
+    ],
+    "createTime": "2026-06-15T18:18:30.977177Z",
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "9kEwapnSO7Ppj8MP-O2CoAw",
+    "usageMetadata": {
+     "candidatesTokenCount": 7,
+     "candidatesTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 7
+      }
+     ],
+     "promptTokenCount": 13,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 13
+      }
+     ],
+     "thoughtsTokenCount": 32,
+     "totalTokenCount": 52,
+     "trafficType": "ON_DEMAND"
+    }
+   }
+  }
+ ]
+}

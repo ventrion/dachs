@@ -1,0 +1,119 @@
+{
+ "source": "models/cassettes/test_openrouter/test_openrouter_tool_choice_on_routes_that_reject_forcing_while_reasoning[qwen-flash-thinking]",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://openrouter.ai/api/v1/chat/completions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "qwen/qwen3.8-flash",
+    "stream": false,
+    "messages": [
+     {
+      "role": "user",
+      "content": "What's the weather in Zurich?"
+     }
+    ],
+    "tool_choice": "auto",
+    "tools": [
+     {
+      "type": "function",
+      "function": {
+       "name": "get_weather",
+       "description": "",
+       "parameters": {
+        "type": "object",
+        "properties": {}
+       },
+       "strict": true
+      }
+     },
+     {
+      "type": "function",
+      "function": {
+       "name": "final_result",
+       "description": "",
+       "parameters": {
+        "type": "object",
+        "properties": {}
+       },
+       "strict": true
+      }
+     }
+    ],
+    "reasoning": {
+     "effort": "low",
+     "enabled": true
+    }
+   },
+   "response": {
+    "id": "gen-1794890401-eVN5o1206IzdBd7GIRlo",
+    "object": "chat.completion",
+    "created": 1794890401,
+    "model": "qwen/qwen3.8-flash",
+    "provider": "Alibaba",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+     {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "native_finish_reason": "tool_calls",
+      "message": {
+       "role": "assistant",
+       "content": null,
+       "refusal": null,
+       "reasoning": "The user wants the weather in Zurich. I should use the get_weather tool. It takes no parameters apparently (empty object). Let me call it. Possibly it needs a location param but schema says no properties. I'll just call it.",
+       "tool_calls": [
+        {
+         "type": "function",
+         "index": 0,
+         "id": "call_3187cd66f4664c6895f06737",
+         "function": {
+          "name": "get_weather",
+          "arguments": "{}"
+         }
+        }
+       ],
+       "reasoning_details": [
+        {
+         "type": "reasoning.text",
+         "text": "The user wants the weather in Zurich. I should use the get_weather tool. It takes no parameters apparently (empty object). Let me call it. Possibly it needs a location param but schema says no properties. I'll just call it.",
+         "format": "unknown",
+         "index": 0
+        }
+       ]
+      }
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 337,
+     "completion_tokens": 64,
+     "total_tokens": 401,
+     "cost": 4.6326e-05,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 4.6326e-05,
+      "upstream_inference_prompt_cost": 1.6246e-05,
+      "upstream_inference_completions_cost": 3.008e-05
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 48,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   }
+  }
+ ]
+}

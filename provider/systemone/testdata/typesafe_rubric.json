@@ -1,0 +1,57 @@
+{
+ "source": "models/cassettes/test_typesafe/test_rubric_output",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.typesafe.ai/v1/systemone",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "jev-latest",
+    "questions": {
+     "clarity": {
+      "criteria": [
+       "Leaves a reader who did not already know none the wiser.",
+       "Explains some of it, and leaves an obvious question unanswered.",
+       "A reader who did not already know could act on it."
+      ],
+      "instructions": {
+       "goal": "Grade a piece of writing.",
+       "question": "How clearly does the text explain itself?"
+      },
+      "type": "score"
+     }
+    },
+    "state": {
+     "prompt": "Jevantic gives Python programs typed, probabilistic decisions from Jev."
+    }
+   },
+   "response": {
+    "answers": {
+     "clarity": {
+      "confidence": 0.76,
+      "legend": {
+       "0": "Leaves a reader who did not already know none the wiser.",
+       "1": "Explains some of it, and leaves an obvious question unanswered.",
+       "2": "A reader who did not already know could act on it."
+      },
+      "probabilities": {
+       "0": 0.84,
+       "1": 0.16,
+       "2": 0.0
+      },
+      "score": 0.16,
+      "type": "score"
+     }
+    },
+    "model": "jev-1.13.0",
+    "usage": {
+     "input_tokens": 375,
+     "output_tokens": 18
+    }
+   }
+  }
+ ]
+}

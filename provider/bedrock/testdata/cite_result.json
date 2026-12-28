@@ -1,0 +1,158 @@
+{
+ "source": "models/cassettes/test_citations/test_bedrock_tool_return_document_citations",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://bedrock-runtime.us-east-1.amazonaws.com/model/us.anthropic.claude-sonnet-4-5-20250929-v1%3A0/converse-stream",
+   "status": 200,
+   "header": {
+    "content-type": "application/vnd.amazon.eventstream"
+   },
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "What are the return window and the shipping time? Read the shipping policy first. Answer in two sentences and cite the documents."
+       },
+       {
+        "document": {
+         "name": "Document 1",
+         "format": "txt",
+         "source": {
+          "text": "The return window is thirty days from purchase."
+         },
+         "citations": {
+          "enabled": true
+         }
+        }
+       }
+      ]
+     }
+    ],
+    "system": [],
+    "inferenceConfig": {
+     "maxTokens": 64000
+    },
+    "toolConfig": {
+     "tools": [
+      {
+       "toolSpec": {
+        "name": "read_shipping_policy",
+        "inputSchema": {
+         "json": {
+          "additionalProperties": false,
+          "properties": {},
+          "type": "object"
+         }
+        },
+        "description": "Read the shipping policy document."
+       }
+      }
+     ],
+     "toolChoice": {
+      "auto": {}
+     }
+    }
+   },
+   "response": "AAAAiQAAAFJcsT1SCzpldmVudC10eXBlBwAMbWVzc2FnZVN0YXJ0DTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsicCI6ImFiY2RlZmdoaWprbCIsInJvbGUiOiJhc3Npc3RhbnQifXBfPHkAAAExAAAAV8cwWa0LOmV2ZW50LXR5cGUHABFjb250ZW50QmxvY2tTdGFydA06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjowLCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXpBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWjAxMjM0Iiwic3RhcnQiOnsidG9vbFVzZSI6eyJuYW1lIjoicmVhZF9zaGlwcGluZ19wb2xpY3kiLCJ0b29sVXNlSWQiOiJ0b29sdXNlX0wyREJ6V0twNkhhUWlBdlM0eHZtZGciLCJ0eXBlIjoidG9vbF91c2UifX192HXfugAAAOEAAABXhZn1UQs6ZXZlbnQtdHlwZQcAEWNvbnRlbnRCbG9ja0RlbHRhDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsiY29udGVudEJsb2NrSW5kZXgiOjAsImRlbHRhIjp7InRvb2xVc2UiOnsiaW5wdXQiOiIifX0sInAiOiJhYmNkZWZnaGlqa2xtbm9wcXJzdHV2d3h5ekFCQ0RFRkdISUpLTE1OT1BRUlNUVVZXWFlaMDEyMzQ1NiJ9paJUTwAAAIgAAABWZrzQ+ws6ZXZlbnQtdHlwZQcAEGNvbnRlbnRCbG9ja1N0b3ANOmNvbnRlbnQtdHlwZQcAEGFwcGxpY2F0aW9uL2pzb24NOm1lc3NhZ2UtdHlwZQcABWV2ZW50eyJjb250ZW50QmxvY2tJbmRleCI6MCwicCI6ImFiY2QifW9+044AAACsAAAAUcyZzJwLOmV2ZW50LXR5cGUHAAttZXNzYWdlU3RvcA06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7InAiOiJhYmNkZWZnaGlqa2xtbm9wcXJzdHV2d3h5ekFCQ0RFRkdISUpLTE1OT1BRIiwic3RvcFJlYXNvbiI6InRvb2xfdXNlIn3iNNzDAAABFgAAAE7QugJ5CzpldmVudC10eXBlBwAIbWV0YWRhdGENOmNvbnRlbnQtdHlwZQcAEGFwcGxpY2F0aW9uL2pzb24NOm1lc3NhZ2UtdHlwZQcABWV2ZW50eyJtZXRyaWNzIjp7ImxhdGVuY3lNcyI6MTg4NH0sInAiOiJhYmNkZWZnaGlqa2xtbm9wcXJzdHV2d3h5ekFCQ0RFRkdISUpLTE1OT1BRUlNUVVZXWFlaMDEyMzQ1NjciLCJ1c2FnZSI6eyJpbnB1dFRva2VucyI6MTEzMywib3V0cHV0VG9rZW5zIjozOCwic2VydmVyVG9vbFVzYWdlIjp7fSwidG90YWxUb2tlbnMiOjExNzF9fVuwI1s=",
+   "base64": true
+  },
+  {
+   "method": "POST",
+   "url": "https://bedrock-runtime.us-east-1.amazonaws.com/model/us.anthropic.claude-sonnet-4-5-20250929-v1%3A0/converse-stream",
+   "status": 200,
+   "header": {
+    "content-type": "application/vnd.amazon.eventstream"
+   },
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "What are the return window and the shipping time? Read the shipping policy first. Answer in two sentences and cite the documents."
+       },
+       {
+        "document": {
+         "name": "Document 1",
+         "format": "txt",
+         "source": {
+          "text": "The return window is thirty days from purchase."
+         },
+         "citations": {
+          "enabled": true
+         }
+        }
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "toolUse": {
+         "toolUseId": "tooluse_L2DBzWKp6HaQiAvS4xvmdg",
+         "name": "read_shipping_policy",
+         "input": {}
+        }
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "toolResult": {
+         "toolUseId": "tooluse_L2DBzWKp6HaQiAvS4xvmdg",
+         "content": [
+          {
+           "document": {
+            "name": "Document 2",
+            "format": "txt",
+            "source": {
+             "text": "Orders ship within two business days."
+            },
+            "citations": {
+             "enabled": true
+            }
+           }
+          }
+         ],
+         "status": "success"
+        }
+       }
+      ]
+     }
+    ],
+    "system": [],
+    "inferenceConfig": {
+     "maxTokens": 64000
+    },
+    "toolConfig": {
+     "tools": [
+      {
+       "toolSpec": {
+        "name": "read_shipping_policy",
+        "inputSchema": {
+         "json": {
+          "additionalProperties": false,
+          "properties": {},
+          "type": "object"
+         }
+        },
+        "description": "Read the shipping policy document."
+       }
+      }
+     ],
+     "toolChoice": {
+      "auto": {}
+     }
+    }
+   },
+   "response": "AAAArgAAAFIvUM5GCzpldmVudC10eXBlBwAMbWVzc2FnZVN0YXJ0DTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsicCI6ImFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6QUJDREVGR0hJSktMTU5PUFFSU1RVVlciLCJyb2xlIjoiYXNzaXN0YW50In2uE8nsAAABaQAAAFfPU92nCzpldmVudC10eXBlBwARY29udGVudEJsb2NrRGVsdGENOmNvbnRlbnQtdHlwZQcAEGFwcGxpY2F0aW9uL2pzb24NOm1lc3NhZ2UtdHlwZQcABWV2ZW50eyJjb250ZW50QmxvY2tJbmRleCI6MCwiZGVsdGEiOnsiY2l0YXRpb24iOnsibG9jYXRpb24iOnsiZG9jdW1lbnRDaGFyIjp7ImRvY3VtZW50SW5kZXgiOjAsImVuZCI6NDcsInN0YXJ0IjowfX0sInNvdXJjZUNvbnRlbnQiOlt7InRleHQiOiJUaGUgcmV0dXJuIHdpbmRvdyBpcyB0aGlydHkgZGF5cyBmcm9tIHB1cmNoYXNlLiJ9XSwidGl0bGUiOiJEb2N1bWVudCAxIn19LCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXpBQkNERUZHSElKS0xNTiJ9gouFxAAAAOQAAABXTXl6IQs6ZXZlbnQtdHlwZQcAEWNvbnRlbnRCbG9ja0RlbHRhDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsiY29udGVudEJsb2NrSW5kZXgiOjAsImRlbHRhIjp7InRleHQiOiJUaGUgcmV0dXJuIHdpbmRvdyBpcyB0aGlydHkifSwicCI6ImFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6QUJDREVGR0hJSktMTU5PUFFSU1RVViJ9wAll3QAAAOkAAABXtem+kAs6ZXZlbnQtdHlwZQcAEWNvbnRlbnRCbG9ja0RlbHRhDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsiY29udGVudEJsb2NrSW5kZXgiOjAsImRlbHRhIjp7InRleHQiOiIgZGF5cyBmcm9tIHB1cmNoYXNlLiJ9LCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXpBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWjAxMjM0NTY3In3I2TwHAAAApwAAAFYlLWguCzpldmVudC10eXBlBwAQY29udGVudEJsb2NrU3RvcA06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjowLCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXpBQkNERUZHSEkifbGce5YAAACuAAAAV186OskLOmV2ZW50LXR5cGUHABFjb250ZW50QmxvY2tEZWx0YQ06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjoxLCJkZWx0YSI6eyJ0ZXh0IjoiICJ9LCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3QifStkqk8AAAC6AAAAVr1dOx0LOmV2ZW50LXR5cGUHABBjb250ZW50QmxvY2tTdG9wDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsiY29udGVudEJsb2NrSW5kZXgiOjEsInAiOiJhYmNkZWZnaGlqa2xtbm9wcXJzdHV2d3h5ekFCQ0RFRkdISUpLTE1OT1BRUlNUVVZXWFlaMDEifcGoM00AAAE8AAAAVz+gnRwLOmV2ZW50LXR5cGUHABFjb250ZW50QmxvY2tEZWx0YQ06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjoyLCJkZWx0YSI6eyJjaXRhdGlvbiI6eyJsb2NhdGlvbiI6eyJkb2N1bWVudENoYXIiOnsiZG9jdW1lbnRJbmRleCI6MSwiZW5kIjozNywic3RhcnQiOjB9fSwic291cmNlQ29udGVudCI6W3sidGV4dCI6Ik9yZGVycyBzaGlwIHdpdGhpbiB0d28gYnVzaW5lc3MgZGF5cy4ifV0sInRpdGxlIjoiRG9jdW1lbnQgMiJ9fSwicCI6ImFiY2RlIn1AHtvIAAAA6QAAAFe16b6QCzpldmVudC10eXBlBwARY29udGVudEJsb2NrRGVsdGENOmNvbnRlbnQtdHlwZQcAEGFwcGxpY2F0aW9uL2pzb24NOm1lc3NhZ2UtdHlwZQcABWV2ZW50eyJjb250ZW50QmxvY2tJbmRleCI6MiwiZGVsdGEiOnsidGV4dCI6Ik9yZGVycyBzaGlwIHdpdGhpbiB0d28gYnVzaW5lc3MifSwicCI6ImFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6QUJDREVGR0hJSktMTU5PUFFSU1RVVlcifSkAbAIAAACsAAAAVyX6aakLOmV2ZW50LXR5cGUHABFjb250ZW50QmxvY2tEZWx0YQ06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjoyLCJkZWx0YSI6eyJ0ZXh0IjoiIGRheXMuIn0sInAiOiJhYmNkZWZnaGlqa2xtIn2d7XCUAAAAowAAAFbQrc7uCzpldmVudC10eXBlBwAQY29udGVudEJsb2NrU3RvcA06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjoyLCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXpBQkNERSJ9xhqCpQAAALwAAABRrHlbHgs6ZXZlbnQtdHlwZQcAC21lc3NhZ2VTdG9wDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsicCI6ImFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6QUJDREVGR0hJSktMTU5PUFFSU1RVVldYWVowMTIzNDU2Iiwic3RvcFJlYXNvbiI6ImVuZF90dXJuIn32fe5cAAAA7AAAAE4ZYpkgCzpldmVudC10eXBlBwAIbWV0YWRhdGENOmNvbnRlbnQtdHlwZQcAEGFwcGxpY2F0aW9uL2pzb24NOm1lc3NhZ2UtdHlwZQcABWV2ZW50eyJtZXRyaWNzIjp7ImxhdGVuY3lNcyI6MjAzOX0sInAiOiJhYmNkZWZnaGlqa2xtbm9wcXIiLCJ1c2FnZSI6eyJpbnB1dFRva2VucyI6MTI1OCwib3V0cHV0VG9rZW5zIjo1MSwic2VydmVyVG9vbFVzYWdlIjp7fSwidG90YWxUb2tlbnMiOjEzMDl9fYmmCos=",
+   "base64": true
+  }
+ ]
+}

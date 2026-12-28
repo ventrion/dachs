@@ -1,0 +1,84 @@
+{
+ "source": "cassettes/test_transcription_providers/test_hosted_url_passthrough_vcr[groq]",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.groq.com/openai/v1/audio/transcriptions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "whisper-large-v3-turbo",
+    "response_format": "verbose_json",
+    "url": "https://cdn.openai.com/API/docs/audio/alloy.wav"
+   },
+   "response": {
+    "task": "transcribe",
+    "language": "English",
+    "duration": 6.96,
+    "text": " The sun rises in the east and sets in the west. This simple fact has been observed by humans for thousands of years.",
+    "segments": [
+     {
+      "id": 0,
+      "seek": 0,
+      "start": 0,
+      "end": 2.58,
+      "text": " The sun rises in the east and sets in the west.",
+      "tokens": [
+       50365,
+       440,
+       3295,
+       21373,
+       294,
+       264,
+       10648,
+       293,
+       6352,
+       294,
+       264,
+       7009,
+       13,
+       50494
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.18809281,
+      "compression_ratio": 1.2580645,
+      "no_speech_prob": 0
+     },
+     {
+      "id": 1,
+      "seek": 0,
+      "start": 3.06,
+      "end": 6.48,
+      "text": " This simple fact has been observed by humans for thousands of years.",
+      "tokens": [
+       50518,
+       639,
+       2199,
+       1186,
+       575,
+       668,
+       13095,
+       538,
+       6255,
+       337,
+       5383,
+       295,
+       924,
+       13,
+       50689
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.18809281,
+      "compression_ratio": 1.2580645,
+      "no_speech_prob": 0
+     }
+    ],
+    "x_groq": {
+     "id": "req_01m9ybz8w9esc9cvyp41rwjn54"
+    }
+   }
+  }
+ ]
+}

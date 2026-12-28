@@ -1,0 +1,54 @@
+{
+ "source": "cassettes/test_transcription/test_openai_whisper_verbose_json_vcr",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.openai.com/v1/audio/transcriptions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "whisper-1",
+    "language": "en",
+    "response_format": "verbose_json",
+    "file": "audio.mp3 (audio/mpeg)"
+   },
+   "response": {
+    "task": "transcribe",
+    "language": "english",
+    "duration": 4.480000019073486,
+    "text": "Hello, my name is Marcelo.",
+    "segments": [
+     {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": " Hello, my name is Marcelo.",
+      "tokens": [
+       50364,
+       2425,
+       11,
+       452,
+       1315,
+       307,
+       34738,
+       78,
+       13,
+       50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.46499335765838623,
+      "compression_ratio": 0.7647058963775635,
+      "no_speech_prob": 0.07304132729768753
+     }
+    ],
+    "usage": {
+     "type": "duration",
+     "seconds": 5
+    }
+   }
+  }
+ ]
+}

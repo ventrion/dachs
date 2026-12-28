@@ -1,0 +1,178 @@
+{
+ "source": "models/anthropic/cassettes/test_output/test_strict_true_tool_native_output",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.anthropic.com/v1/messages?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "text/event-stream; charset=utf-8"
+   },
+   "request": {
+    "max_tokens": 128000,
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "Give me details about Paris",
+        "type": "text"
+       }
+      ]
+     }
+    ],
+    "model": "claude-sonnet-5-5",
+    "output_config": {
+     "format": {
+      "type": "json_schema",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "city": {
+         "type": "string"
+        },
+        "country": {
+         "type": "string"
+        },
+        "population": {
+         "type": "integer"
+        }
+       },
+       "additionalProperties": false,
+       "required": [
+        "city",
+        "country",
+        "population"
+       ]
+      }
+     }
+    },
+    "stream": true,
+    "tool_choice": {
+     "type": "auto"
+    },
+    "tools": [
+     {
+      "name": "lookup_country",
+      "description": "",
+      "input_schema": {
+       "type": "object",
+       "properties": {
+        "city": {
+         "type": "string"
+        }
+       },
+       "additionalProperties": false,
+       "required": [
+        "city"
+       ]
+      },
+      "strict": true
+     }
+    ]
+   },
+   "response": "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-sonnet-5-5\",\"id\":\"msg_011CgPFtnSDUEA68MF33NnLY\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":600,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":0},\"output_tokens\":24,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null}             }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01VAyywUF7h9aYADHGLxoM1d\",\"name\":\"lookup_country\",\"input\":{},\"caller\":{\"type\":\"direct\"}}               }\n\nevent: ping\ndata: {\"type\": \"ping\"}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"\"}    }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"{\\\"city\\\"\"}               }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\": \\\"Pari\"}      }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"s\\\"}\"}        }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0      }\n\nevent: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"tool_use\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":600,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":51,\"output_tokens_details\":{\"thinking_tokens\":0}} }\n\nevent: message_stop\ndata: {\"type\":\"message_stop\"      }\n\n"
+  },
+  {
+   "method": "POST",
+   "url": "https://api.anthropic.com/v1/messages?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "text/event-stream; charset=utf-8"
+   },
+   "request": {
+    "max_tokens": 128000,
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "Give me details about Paris",
+        "type": "text"
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "id": "toolu_01VAyywUF7h9aYADHGLxoM1d",
+        "type": "tool_use",
+        "name": "lookup_country",
+        "input": {
+         "city": "Paris"
+        }
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "tool_use_id": "toolu_01VAyywUF7h9aYADHGLxoM1d",
+        "type": "tool_result",
+        "content": [
+         {
+          "text": "France",
+          "type": "text"
+         }
+        ],
+        "is_error": false
+       }
+      ]
+     }
+    ],
+    "model": "claude-sonnet-5-5",
+    "output_config": {
+     "format": {
+      "type": "json_schema",
+      "schema": {
+       "type": "object",
+       "properties": {
+        "city": {
+         "type": "string"
+        },
+        "country": {
+         "type": "string"
+        },
+        "population": {
+         "type": "integer"
+        }
+       },
+       "additionalProperties": false,
+       "required": [
+        "city",
+        "country",
+        "population"
+       ]
+      }
+     }
+    },
+    "stream": true,
+    "tool_choice": {
+     "type": "auto"
+    },
+    "tools": [
+     {
+      "name": "lookup_country",
+      "description": "",
+      "input_schema": {
+       "type": "object",
+       "properties": {
+        "city": {
+         "type": "string"
+        }
+       },
+       "additionalProperties": false,
+       "required": [
+        "city"
+       ]
+      },
+      "strict": true
+     }
+    ]
+   },
+   "response": "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-sonnet-5-5\",\"id\":\"msg_011CgPFu4w9MCeb3vJpsPTDt\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":657,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":0},\"output_tokens\":22,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null}       }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"text\",\"text\":\"\"}     }\n\nevent: ping\ndata: {\"type\": \"ping\"}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"text_delta\",\"text\":\"{\"}          }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"text_delta\",\"text\":\"\\\"city\\\":\\\"Paris\\\",\\\"\"}            }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"text_delta\",\"text\":\"country\\\":\\\"France\\\",\\\"population\\\":2\"}}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"text_delta\",\"text\":\"102\"}}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"text_delta\",\"text\":\"650\"}  }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"text_delta\",\"text\":\"}\"}  }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0        }\n\nevent: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"end_turn\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":657,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":22,\"output_tokens_details\":{\"thinking_tokens\":0}}            }\n\nevent: message_stop\ndata: {\"type\":\"message_stop\"      }\n\n"
+  }
+ ]
+}

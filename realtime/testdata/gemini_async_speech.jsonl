@@ -1,0 +1,196 @@
+{"sent":{"setup":{"model":"models/gemini-2.5-flash-native-audio-preview-09-2025","generationConfig":{"responseModalities":["AUDIO"]},"systemInstruction":{"parts":[{"text":"Before calling a tool, briefly tell the user what you are doing, and keep them company while it runs. Keep replies short."}],"role":"user"},"tools":[{"functionDeclarations":[{"description":"Search for flights to a destination. Takes a while.","name":"search_flights","parameters":{"properties":{"destination":{"type":"STRING"}},"required":["destination"],"type":"OBJECT"},"behavior":"NON_BLOCKING"}]}],"inputAudioTranscription":{},"outputAudioTranscription":{}}}}
+{"received":{"setupComplete":{}}}
+{"sent":{"client_content":{"turns":[{"parts":[{"text":"Find me a flight to Lisbon please."}],"role":"user"}],"turnComplete":true}}}
+{"received":{"toolCall":{"functionCalls":[{"name":"search_flights","args":{"destination":"Lisbon"},"id":"function-call-8636846655804430165"}]}}}
+{"received":{"serverContent":{"outputTranscription":{"text":"Please hold"}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" while"}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" I search"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"9f/z//L/9f/y//P/9//x//f/+v/3//T/9//z//P/+f/0"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AfoX+lX6IPvu+5r8qP28/I/8yfoH+sH45/cG9lT08vHV"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"mviH+C75Uvna+Qz5Dfn093v3ofV99fPyTvKN7/ru+O2z"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"/v/9//n//P/z//v/+P/1//T/8f/2//r/9//4//T/BQD9"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"ivmhClb6WfoHBen9AP5gAsz9Lfdq+yoVZABEAIgBG/tj"}}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" for flights"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"5v8p/rMDxP7a/Wf9yf/gAVgBqgGA/kL+Tf7f+ysEXP6s"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"uwJRA2MDqwTbBXoF7QR6BMECbQFLAbQA7P+RADAAzgFJ"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"rQ1KEHoRyBGPECIOYAx8CpkJ5wiCCJIITgkFCt4KpAqW"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"LP/5/3ABAP2eAr/+wAFz/lwBHf8MAcf+iv8q//3+J//O"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"jv/O/XMApwBa//H/dwBY/4z/nP8BAbv+9AKjAbT9lQDW"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"0An2B2UGVwTJAnsBygDpAGsBfQKhBOAF8AcWCbIIeQga"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"rviV9tz0NPe/+AL6f/yx/rf9EP6A/VL8wftQ+zT8nP5I"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"+xSfFeQYixlYFxsXrxqjHG8dhCT9GlQYPBWKEeYO3hCg"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"TAJSAFD+5QEm/8oAMv4AA8H/QP2XBRT8Vv8dBCH9Zf8O"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"tfgIBxH6LgCuC0TvKgi+BDH37AITA3f9BP4FBDAAdvi4"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"BAMs+bkGZvjxAV4J0fqC+DQIKgLk+PwCpAFg/97/H/tB"}}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" to Lisbon."}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"VPtjAmUIU/1e+rABFwKHASb9a/7MAV4DCgC8+in6TQTe"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"XhjTGX0ZoRyoHg4c2R7xH6oeWSB+IJIexh6uH0Ef1h2X"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"+QajBw4IbAhrCH0IKAgfBy0GRgUpBBQD7gG1AKL/y/7f"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"/vjK+X36UPtK/PP8Gf4d/4D/EwBTACcAEgDi/77/i/9V"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"FAOSA7UCggPKA4QC7gJgAXD/0/3I/MH6zflK+VL5h/lf"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"vv+z/zr/cv6V/sL+Cv7A/Vf9TP2v/NH8HP2m/C38QPy6"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"0QA//1EB5vuDBTr9ofyXB+r4VgI9Ahr6uQVcAXr0cQlb"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"KwD8/w0AHAAuABYADQArADEAHgAEAAsAIQAmAA8A9v8b"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"qP+t/wsADAB6AEEA8f/N/0D/bf8H/6L/XgBHAawBFgL1"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"uAivCEUIrwbbA0ABbQD9/Xn7rvrq+XL3pfee99f2P/hg"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"hgbGBfEErwOeArwBcgA+/zT+oPyK+7769/ls+Rv5jfgo"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Wg0TDtkOXw/zD7kQVhGPEZcRwRH1EbMSsRM0FKsUFhUq"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"DASGBAMFUQWaBakFcQVoBZcFIAauBjEHsgcNCG0I2QgF"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"ogCwAJEAbwBFACQABgDj/9X/1P/W//7/KgBQAGcAagBe"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"y//N/87/1f/j//D//v8GAAMAEAAeACAAGwAYABUAGwAd"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AAD+////AAD6//f/9//y//P/+f/z//T/8v/0//P/9f/w"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"+//+//j//f/9//j/+//5//7//v/3//3////9//7/+v/+"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AAAAAAAAAAD/////AwD///r/+P/8//z/+v/8//v/+//9"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AgAAAP7/AAD6//v/+//3//v/+//8//n/9f/4////+f/4"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"+f/9//3///8AAP7/AgD+/wAAAQAFAAcACAAJAAQACAAE"}}]}}}}
+{"received":{"serverContent":{"generationComplete":true}}}
+{"sent":{"tool_response":{"functionResponses":[{"scheduling":"INTERRUPT","id":"function-call-8636846655804430165","name":"search_flights","response":{"output":"Cheapest flight to Lisbon: KLM 1234 at 09:15 for 180 euros."}}]}}}
+{"received":{"serverContent":{"interrupted":true}}}
+{"received":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1452,"responseTokenCount":78,"totalTokenCount":1530,"promptTokensDetails":[{"modality":"TEXT","tokenCount":1452}],"responseTokensDetails":[{"modality":"TEXT","tokenCount":13},{"modality":"AUDIO","tokenCount":65}]}}}
+{"received":{"serverContent":{"outputTranscription":{"text":"The cheapest"}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" flight"}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" to Lisbon"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AgD5/wUAAQD3////+P/+//z//f/6//T/8P/0/+j/8P/u"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"PP8sAD8BXgDJACICvQGyAHACJQD5/SwA0vsV+6X+hgDq"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"fOTp6yLx0PW6/RkDPQn6DoQSEhfPGY0cKx5BHVIdrx9x"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"MBQwFH4UdRTGFO4VQhdDF10WmxQdE2sSTxL5EYYPLQsh"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"awS7BYcJOQrTCi8LSwwPDG4MChEsE8MTDhPFEUsThBbE"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"K+0k6jjrVOmh6iTuZfGT9YT33fPw73HzBPcn+SH88fzb"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"OhhVFY8T4hENEN8OiA7ECzULIwp5BxUG/wGJ/9n6C/dR"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"XPxaCGb1PgM0BDD1xgwv9XMDdwO3+D4HW/YVC3f2HgYd"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"0wfBAKP7sASu/S/9OwV+/8f7wgIjABgBvPpnAskG3/Kg"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"GAAZABAAFAANABEACQAKAAoABwAEAAAAAAD3//j/9P/4"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"LwNAA7ADUQScBF8F6gVgBu0FaAVvBlsHzAbfBogEmAKd"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"NgWhDjwOXhjiGAEWzBUPGWgXbiG/Lf0w+jIxL6kjTxvA"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"nO/R7zfwz+5h7qfsd+zk7Gbs/+xg7c/udO9p8B3wZO/0"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Hv6y/YH9Af39+5n6B/lF9zn2jvXW9KL0NvQF9Af0xPPv"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"g+Cj5Cfouutq7+bzyvhc/sID7QhKDiMTYReBGr0cXB6d"}}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" is"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"c/tr+cD3BPSR77Xqeuhr6NHn8+UH4zXhp+Og5hTqHuex"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Jwd3BukFDQWqA+cBGgAB/wD/sv8mACr/MP32+vP4mvjE"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"BRFSEV0TLBZsEwQT+xVuGHAX9xn0HdkfBSCfGz8UDAzA"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Lha4FzUUYBEMFPwTuA6LCw0KfgIX/ML64fjT9fL0PvUw"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"owCd+TD9eAP08q4Cdvzm9gwDT/dQAUb6S/1F/Qj+8/is"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"ogHZAOz+oQHL/yT69Aix+d37xAcKAAz7lwFEA4v5hQPn"}}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" KLM"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"DgD7/w0ABwADAAoA/////w8AAAD3/xcABwD6/xUACgAE"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"PwD+//H/ov8WAEUAWgCyAGAARgAV/oX/6P9GAJ0AmABS"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AQaQA4T/tf93AdT+HAO2AjkBNwOMAMD+Qfwq/BICoQI2"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"LAB2/4b9HvxO+rj8K//p/OH7w/sU+I70APaC9Nv13fgq"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Kt172gLYEt613iHd8t812UfQetgF3AnpofqmB4EEqQPB"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"W/w6/8ADZgaCC+0O5hFMFI0W8BcYGcQa4xptG2ocaBvL"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Rvqy+Xv5vPUH9LfzwPLR8I/yRe8r7kHtZ+tW6NjmauQV"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"7gwuEkoXWxsLHlogGSKRITcdJBkDFpkSgxDcDJ0IMQRO"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"oeXc6O/vL/bp+OMEdREQGJwfNiW8KEYuIDIlMyIvIyn4"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Pf4g/Yz7sPmq+Iv33fXB9EL0ofOa8wr0oPQw9eL1kPcY"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"qN7Z5g7q7esr+wIL5hfaJMowqjRBN904JjdMMUorTCSA"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Ittu433miPzoEO0bAisrKXUr3SfQKnorvycqI9cbehka"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"LNfG2KPlFfP6/FAIwhFtGe0ily3DLZ4tRynVIg4eghvo"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Jx3HG1kaJhn3F5gWEhUVE8UQZg7MC+4I3QUBA7oAvv5E"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"svul/H79bP6O/4UAfwFfAiMDkQPDA+gD3AOkAxwDLALT"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"sP58/EP6UvhF9jn0c/Ln8GDv9+367CzsiutO61jre+vJ"}}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" 1234"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"NOyV7nnxDPWH+Gb77v1PAE0CXwOgA0UDrgIHAhwB5f8J"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"D/04/OH52vaS9Ej0Z/ZJ+TP9YwFfBWwIoQqhC8sLBwzO"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Fx/bIKchKSKiIl0itSEWIfkf3R6JHqEeoR6oHkoekx3r"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"TAcBCLUIRAnOCf4JcArhCg0LTwutC+ML4wvoC8kLmQuD"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"UfViFxsKwfak+KcVb/V++0gUDgSC41IKHCR44mzvShrO"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"nvyQ/PX6/PnJAvAHwge6/Lr46QLn/Xz6NgJaAPEC//w4"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"OPf89hj4gPfM95X4hfgW+Rb6sPs8+q75kPht+GP79P6g"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"S+487nHrsOtg7vHyDvui+8r9lf7+/3gCyQNEBlcHgg0c"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"6AHzAW0B9gC/AAYAtv7+/cv9dvyu+zX7Ufm8+J73LvYD"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"KgAmADoAPwBFAEwAVwBWAFYAXwBmAGUAZABnAGAAZgBg"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"/f7DA3cAIgAGAwsEugEwAMEEywO9/9L9CwQqBGD+RwLX"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Xf9K/4//7f86AE0AVADq/2//C/+t/m3+jf4C/zb/gf/i"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"tPSs9IfzavNg9Dj2OPj3+QP8uP0EAIoBUgLfAiEEggWH"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Qvh+9xr2e/Qu8/jx9/Ga8v/ywfLb8pDyk/LE8rDz4PSX"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"rgMiBD8EbgObAqoCRgHcAUEALgBZAUQAlwDq/xwBqABk"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Z/8KAGcA0/0UAMf/bv9JAF0AgADJ/6kCqgAh/nf/wv9p"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"DwKC/poBDP7AASP9hwD2/ikBJgDWAOP+gQCA/UoCCP7T"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"tQUDB2YHqAc4ByIGTAXvA9YB6P8R/s37hfq4+Rz5afkw"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"jwPzBEkFAwT4AQgA5f18/GL7g/nZ9/z2rfbl9mn3Qfhv"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"qQLTAS0AKv7++zz6Zvgj96D1dvXZ9Ub3cvgL+oz7qP1e"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"YiXcJNUihh/sGlwV9Q/nCqgF/v8t+nz0hvAs7kTtEu3B"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"zPvl/xsDxQWjB1sItQfxBd0CVv+j+0P4XvWo8wPzHPRr"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"owYSDA0R6hNtFBUTFA91CKQA3/hc8jbuj+v36fzpq+v5"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"BQ7LC9UJOggWByEGBAaXBroHdAk+C5EM7gwpDJ8KPwgX"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"QtxP6Kn4HAxtHYcrBTK3MPcnTxxBEBEJ7geADIAVLSJ2"}}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" at"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"0f5YAFEBQADh/VL7vffI9P3z7fNZ9j/6o/1VAPQBDQI/"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"k/83/6MAoP/t/ugAPQInAg4BpP0g/F3+LwBQA1oEjQFN"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"qC+sNMcuBCFjHOIWUhZBIZgtsjCMJi4Vbf6y6tDfctwE"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"1/g3/kMDVQRFBdkE8QMnBEwG1wfZB9cIOAc3BOYCvwF+"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Cg0wDLsLwAsoDMYMHg2RDc8NSw3RDBMLlwh0BSICav8D"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"IAAYAA0AFAAqACEAHQAnAC4AJAAQABIAHQAcAA4ACAAZ"}}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" 9:15"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"i/wv+zD6IvlT+I73CPdz9pr19/SK9PjzafNn8xHzqvK6"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"ix+cH6MfKB+QHiwemR0KHbocrRz+G5obMBsUGhIZ7xdT"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"dgQABrUHDwkKCvIKHQwKDRANBg0cDQwONw74DbcM/gs9"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"k/dx9+v2FfYe9cnzsvJF8SvxXvJb9Pz1ofbY9/b3Jfj8"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Wvgc+OL3+PbK9fb0U/Uh9RD1ufUa9lL2I/b29LjzKvIB"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Ifsx+mv4sfe19mj1YPUv9KTzJfK78Hjvgu5171/wnfEP"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"G/NE85rzZPT79X34JPva/a4BTwWBCAgMWA/UEXEUpheB"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"0vzG/Jr8hvxX/CL8Efzw+7X7pPt0+1n7X/ss+wL70/qx"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"lf8aAHUBMwBt/57+pP8MAcf/zwB9AdcBj/6jALv+BgGP"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"9QNJAn//PgBS/QsAOf3yAQH/cv9LAo4BbgDdAb0AXf1X"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"OwILATz/7/xl++b45/ZA9FfxMe/+7WPuc++h8H3x6fFq"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"7gcdB6gG4wWwBScFygSUA0wDsgIUAhMCrwGiAR4BGwGN"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"OwA2/8wBeP5NARf/DQHgAFYArf+6ACgBUv5uAJH/rwCT"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"EAAJAAsADAAIAAYABgADAAEA+v/6////AgAEAAIAAgAA"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"vPIHIv7+LOgwBxsaNukM9y0bvf3a5mIYLwvG3NcVagia"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"VQNOBBgAJf/A/3j/H/5mAvAEzAE4/kD8jfqi/SsEwAIS"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"IPao9pz3z/hA+Rf58fli+zX9QP9LAPUA6gHbAisEkAUX"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"5Q8uDocOmg1YC0QITwSsACT+xv61/NH4vPVT8rPvp+6l"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"8hV6G7MgDiLLJAMk+h/sHRMdESCJIpYjKSHyGxkXgxeR"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Ft0C4KngON112UrZGNxh4kHpIe/M7qzvMvTu93v+gAXA"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"CxqeFx4VChJADxMM3ggEBkgDVgG///b9Nfyj+/j6Afo4"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Cwv+CyENOA5VD6QQ1hG+EvMTLBUBFrsWnRdjGJ0YHRl9"}}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" for"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"QP6v/6z96f/j/1r/PACBAOn+IQBf/4H/a/9bAHD+Sv9w"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"nP8+ARn+hQJr/rQA8f8R/xcBTv52AZ3//wBJ/6f/rQCq"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"bv/Y/Y//SwE0AqgBYwIiAlACNgFJAHz+wfye/bn70/zd"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"8gavA80Anf6L/AP7s/rN+rf75v3s/wwCTARjBSUGAwaB"}}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" 180"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AgRc/cn63vtUAKsGCw0xEtYU2hNmDxwICv+t9ZLtZOeI"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"dvVy9Sn2cfgq+4b9NgB5A1gH1gsOESsW8Bn0HPEdMBxg"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"DP4O/0kADP8L/YH7Yffg84vy0+/n7irxlvId9i7+3gVZ"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"fAb8BmAGrAMsAg0A/v3Z/5cCXAJE/+X8Yvu7+qz8Uf7s"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"RfwB+Jr3h/vo/kT/pv0C/XP8DP+hAzYG+wU5A8j/Nf6i"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"r/tl+lf5gvog+r74nflB+UX3bvY/9vf0S/Qd9AD0mvQl"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"fv5G/2X/ov6kAEgBSAPiBVkHpAgeCZUINAleCLAIvwnO"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"pewA73TysfUJ+WX9FQEZBD4IbwtODiASNRWyFyQb9R1c"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Gf5i/1sAav9G/23/+/2c/Ej9Mf/e/+UA/wDaAfoAAP7X"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"iAG0AuoGDguED18U1BcdGxceMB4BHKQafRonGrYcxx8X"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Ieyg7pXwnfJh86zzhPNv9M70rvbL+GP7Iv7EAJcD9QUm"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Lv8s/xz/BP/e/qz+Yv68/Rr9kPzd+/T69/k7+Uz4qvce"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"VAC5AKoBCwIeAmICRAFH/8L96fuq+OL1nvJq7gvrP+ik"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"xwJOApUBEwHTAGgAAQB2/9/+DP4N/dn8kPxY/D389fvv"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"GAAXABEACwAHAAIABADz//f/+P/6/+3/5//q/+f/7f/r"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"efTc817zgO6C6xvpC+l36JLph+pK6JjkI+Sj4jziveXA"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"KO5e63rqyen36Lvn0ujQ5z3o0OYE5/rmEuZ86IHof+ik"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"T+KX4q/ik+Iu4hvhCOJC4rXkYuap6UPr/O3K7ibv3+8z"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"V/wB+9T6a/sg+176KPua/HT9if4A/d36Ufv1+7f7b/wa"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"ufrF+z36Xvkc+Qz5TvmW+i/7VvsG+y/69vnp+Vj6TfuV"}}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" euros."}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"3AxFDLcKKAspCQ8JKwitB0EIcwaOBToDdAIXAx8DVQOQ"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"9vI08+TyHvBd8EfwRfJC87PuF+2v7/Hu0vJx97/zCfCF"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"7Pdp+eP5p/ls+ij79vsn/KX8gPxQ++z6d/lT+OL2Wva4"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Gvo3+hf6+vnI+Gn3t/V99DPzkfLu8ezx8/Hc8kDz+/Jr"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"P/u1+gT6n/mK+db5yfpD/AH+2f9yAckCwwMvBDMEywPe"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"kfuT+wb8ovw0/b39Nv52/pT+hf4w/sv9if1s/Zr9/f2g"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"xQA9/+79ePyx+zP7+/o8+0P7KftT+8D7Y/xq/Tj+vf4Y"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AQIRAq0BLgFCAA3/lv76/fD8Ofz4+3v7Yvvq+wr8UPwr"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"RgANAIz/5f/h/6P/4v8OANb/KwBXAD8ArQC9AKsArADg"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"F/vY+5T8Xv0c/vb+if8PAL8AJgGCAfQB9gHAAcUBzwGC"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"E/0l/TT9Tf1m/WX9kP3J/Sn+df7d/iT/iv/C/x4AUgCt"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"6AdW+gAAEgKRAi33RQk5ABryMBOG9TD8KQ2I8/wCyAQq"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"6gNXDynudw1j9+YGX/tMAqP8vwYg+X/9bhBz69QIfwSB"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"SvPRDcjyeAcBAfn16Q598ToHO/+//csBkv9rA1f5DAZH"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"DALDAYf2vAw4/M71xBC68e4EIwJ99xYOou86C5X/o/YZ"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"tgD2/VMA3wAO/7MAowDl/lMBCQBK/mwBmwCt/vn/GwDn"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"BgAJAPz/BAAJAP//BwAIAP//CAAHAAMABQAPAAMABAAO"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"+//1//H/8v/x/+//8f/6//b/+//9/xkAHgAUAB4AGQAX"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"9f8CAPr//P////r/BAD6/wQACQABAAEA+P/7//n/BwAF"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"/f8FAAUAAgAFAAMABQABAAYA+P8MABcABwAOAAkACwAM"}}]}}}}
+{"received":{"serverContent":{"generationComplete":true}}}
+{"received":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1599,"responseTokenCount":163,"totalTokenCount":1762,"promptTokensDetails":[{"modality":"TEXT","tokenCount":1595},{"modality":"AUDIO","tokenCount":4}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":163}]}}}

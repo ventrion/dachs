@@ -1,0 +1,75 @@
+{
+ "source": "models/cassettes/test_openai_decisions/test_output_type",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.openai.com/v1/decisions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "gpt-6-luna",
+    "input": "My invoice was charged twice and nobody answers the phone!",
+    "questions": [
+     {
+      "type": "predicate",
+      "name": "urgent",
+      "instructions": "{\"field\": \"urgent\", \"question\": \"Does this need a reply within the hour?\", \"goal\": \"Triage a support ticket.\"}"
+     },
+     {
+      "type": "choice",
+      "name": "area",
+      "instructions": "{\"field\": \"area\", \"question\": \"Which team owns it?\", \"goal\": \"Triage a support ticket.\"}",
+      "choices": [
+       {
+        "value": "billing"
+       },
+       {
+        "value": "bug"
+       }
+      ]
+     }
+    ]
+   },
+   "response": {
+    "model": "gpt-6-luna",
+    "answers": [
+     {
+      "type": "predicate",
+      "name": "urgent",
+      "probability": 0.53
+     },
+     {
+      "type": "choice",
+      "name": "area",
+      "choice": "billing",
+      "probabilities": [
+       {
+        "value": "billing",
+        "probability": 1.0
+       },
+       {
+        "value": "bug",
+        "probability": 0.0
+       }
+      ],
+      "confidence": 1.0
+     }
+    ],
+    "usage": {
+     "input_tokens": 312,
+     "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+     },
+     "output_tokens": 0,
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     },
+     "total_tokens": 312
+    }
+   }
+  }
+ ]
+}

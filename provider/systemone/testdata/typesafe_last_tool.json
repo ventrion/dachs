@@ -1,0 +1,67 @@
+{
+ "source": "models/cassettes/test_decision_instrumentation/test_the_last_route_left_is_filled_without_a_route_question",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.typesafe.ai/v1/systemone",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "jev-latest",
+    "questions": {
+     "reason": {
+      "criteria": {
+       "cancelled_order": null,
+       "duplicate_charge": null,
+       "service_outage": null
+      },
+      "instructions": {
+       "field": "reason",
+       "premise": "If the user's request calls for issue_refund: Refund the customer for the order.",
+       "question": "Why is the refund due?"
+      },
+      "type": "choice"
+     }
+    },
+    "state": {
+     "done": [
+      {
+       "tool_call": {
+        "args": {},
+        "name": "lookup_order"
+       }
+      },
+      {
+       "tool_return": {
+        "content": "Order 1042: charged twice on March 3.",
+        "name": "lookup_order"
+       }
+      }
+     ],
+     "text": "I was charged twice for order 1042. Please refund the second charge."
+    }
+   },
+   "response": {
+    "answers": {
+     "reason": {
+      "choice": "duplicate_charge",
+      "confidence": 1.0,
+      "probabilities": {
+       "cancelled_order": 0.0,
+       "duplicate_charge": 1.0,
+       "service_outage": 0.0
+      },
+      "type": "choice"
+     }
+    },
+    "model": "jev-1.13.0",
+    "usage": {
+     "input_tokens": 436,
+     "output_tokens": 46
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "source": "models/cassettes/test_fireworks/test_fireworks_native_output[moonshotai-family]",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.fireworks.ai/inference/v1/chat/completions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "accounts/fireworks/models/kimi-k3",
+    "stream": false,
+    "messages": [
+     {
+      "role": "user",
+      "content": "Where is the Eiffel Tower?"
+     }
+    ],
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "City",
+      "schema": {
+       "properties": {
+        "city": {
+         "type": "string"
+        },
+        "country": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "city",
+        "country"
+       ],
+       "type": "object",
+       "additionalProperties": false
+      },
+      "strict": true
+     }
+    }
+   },
+   "response": {
+    "id": "chatcmpl-7c1b7231",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "content": "{\"city\":\"Paris\",\"country\":\"France\"}",
+       "role": "assistant",
+       "reasoning_content": "The user is asking where the Eiffel Tower is, and I need to respond with JSON matching the schema: city and country, both strings, required. No additional properties.\n\nThe Eiffel Tower is in Paris, France."
+      },
+      "finish_reason": "stop",
+      "logprobs": null,
+      "raw_output": null
+     }
+    ],
+    "created": 1792721351,
+    "model": "accounts/fireworks/models/kimi-k3",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "object": "chat.completion",
+    "usage": {
+     "prompt_tokens": 186,
+     "completion_tokens": 67,
+     "total_tokens": 253,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "reasoning_tokens": 45,
+      "rejected_prediction_tokens": null
+     }
+    }
+   }
+  }
+ ]
+}

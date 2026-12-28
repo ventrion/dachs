@@ -1,0 +1,46 @@
+{
+ "source": "models/cassettes/test_openai/test_openai_chat_tool_name_outside_charset_hint",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.openai.com/v1/chat/completions",
+   "status": 400,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "gpt-4.1-mini",
+    "stream": false,
+    "messages": [
+     {
+      "role": "user",
+      "content": "Call the tool."
+     }
+    ],
+    "tool_choice": "auto",
+    "tools": [
+     {
+      "type": "function",
+      "function": {
+       "name": "admin.tools.list",
+       "description": "",
+       "parameters": {
+        "additionalProperties": false,
+        "properties": {},
+        "type": "object"
+       }
+      }
+     }
+    ]
+   },
+   "response": {
+    "error": {
+     "message": "Invalid 'tools[0].function.name': string does not match pattern. Expected a string that matches the pattern '^[a-zA-Z0-9_-]+$'.",
+     "type": "invalid_request_error",
+     "param": "tools[0].function.name",
+     "code": "invalid_value"
+    }
+   }
+  }
+ ]
+}

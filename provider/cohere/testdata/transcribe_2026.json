@@ -1,0 +1,21 @@
+{
+ "source": "cassettes/test_transcription_providers/test_cohere_transcribe_03_2026_vcr",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.cohere.com/v2/audio/transcriptions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "cohere-transcribe-03-2026",
+    "language": "en",
+    "file": "audio.mp3 (audio/mpeg)"
+   },
+   "response": {
+    "text": " Hello, my name is Marcelo."
+   }
+  }
+ ]
+}

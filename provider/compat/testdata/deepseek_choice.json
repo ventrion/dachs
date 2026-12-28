@@ -1,0 +1,86 @@
+{
+ "source": "models/cassettes/test_deepseek/test_deepseek_tool_choice_follows_thinking[flash_thinking_off_forces]",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.deepseek.com/chat/completions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "deepseek-flash",
+    "stream": false,
+    "messages": [
+     {
+      "role": "user",
+      "content": "Say hi."
+     }
+    ],
+    "reasoning_effort": "none",
+    "tool_choice": "required",
+    "tools": [
+     {
+      "type": "function",
+      "function": {
+       "name": "final_result",
+       "description": "The final response which ends this conversation",
+       "parameters": {
+        "properties": {
+         "text": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "text"
+        ],
+        "type": "object",
+        "additionalProperties": false
+       },
+       "strict": true
+      }
+     }
+    ]
+   },
+   "response": {
+    "id": "b4ab1140-7adb-4d56-b271-ee7f5ac521d5",
+    "object": "chat.completion",
+    "created": 1792951689,
+    "model": "deepseek-flash",
+    "choices": [
+     {
+      "index": 0,
+      "message": {
+       "role": "assistant",
+       "content": "",
+       "tool_calls": [
+        {
+         "index": 0,
+         "id": "call_00_pPsR3ZRsbR621iyw1kXu3211",
+         "type": "function",
+         "function": {
+          "name": "final_result",
+          "arguments": "{\"text\": \"Hi! 👋 How can I help you today?\"}"
+         }
+        }
+       ]
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls"
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 278,
+     "completion_tokens": 41,
+     "total_tokens": 319,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 278
+    },
+    "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+   }
+  }
+ ]
+}

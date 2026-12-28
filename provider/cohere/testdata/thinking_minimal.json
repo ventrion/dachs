@@ -1,0 +1,56 @@
+{
+ "source": "models/cassettes/test_cohere/test_cohere_unified_thinking[minimal]",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.cohere.com/v2/chat",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "command-a-reasoning-08-2025",
+    "messages": [
+     {
+      "role": "user",
+      "content": "What is 2+2? Reply with just the number."
+     }
+    ],
+    "thinking": {
+     "type": "enabled",
+     "token_budget": 512
+    },
+    "stream": false
+   },
+   "response": {
+    "id": "dc52fe1c-05be-4fa6-80af-35460de48230",
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "type": "thinking",
+       "thinking": "Okay, the user is asking \"What is 2+2?\" and wants just the number in the reply. Let me start by understanding the question. It's a simple arithmetic problem.\n\nFirst, I need to confirm that 2 plus 2 is 4. There's no trick here, right? Sometimes people might try to trick you with wordplay, but in this case, it's straightforward. The numbers are both positive integers, so adding them together should be easy.\n\nWait, maybe the user is testing me? Like checking if I can handle basic math. But I'm confident that 2+2 equals 4. There's no need to overcomplicate this. I should just provide the correct answer as requested.\n\nAlso, the user specified to reply with just the number. So I shouldn't include any extra words or explanations. Just the numerical answer. Let me make sure I follow that instruction exactly. No \"The answer is 4\" or anything like that. Just 4.\n\nI don't see any other possible interpretations here. Unless there's some cultural reference I'm missing, but 2+2=4 is a universal mathematical truth. So the answer should be 4."
+      },
+      {
+       "type": "text",
+       "text": "4"
+      }
+     ]
+    },
+    "finish_reason": "COMPLETE",
+    "usage": {
+     "billed_units": {
+      "input_tokens": 13,
+      "output_tokens": 253
+     },
+     "tokens": {
+      "input_tokens": 1399,
+      "output_tokens": 258,
+      "reasoning_tokens": 252
+     },
+     "cached_tokens": 1344
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "source": "models/cassettes/test_openrouter/test_openrouter_kimi_native_output[moonshotai-kimi-k3]",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://openrouter.ai/api/v1/chat/completions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "moonshotai/kimi-k3",
+    "stream": false,
+    "messages": [
+     {
+      "role": "user",
+      "content": "Dana Reyes is a structural engineer."
+     }
+    ],
+    "response_format": {
+     "type": "json_schema",
+     "json_schema": {
+      "name": "Person",
+      "schema": {
+       "properties": {
+        "name": {
+         "type": "string"
+        },
+        "role": {
+         "enum": [
+          "architect",
+          "engineer",
+          "planner"
+         ],
+         "type": "string"
+        }
+       },
+       "required": [
+        "name",
+        "role"
+       ],
+       "type": "object",
+       "additionalProperties": false
+      },
+      "strict": true
+     }
+    }
+   },
+   "response": {
+    "id": "gen-1795443948-CMKRH2yRsl5xt8E7nbOc",
+    "object": "chat.completion",
+    "created": 1795443948,
+    "model": "moonshotai/kimi-k3",
+    "provider": "KT",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+     {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+       "role": "assistant",
+       "content": "{\"name\":\"Dana Reyes\",\"role\":\"engineer\"}",
+       "refusal": null,
+       "reasoning": null
+      }
+     }
+    ],
+    "usage": {
+     "prompt_tokens": 131,
+     "completion_tokens": 13,
+     "total_tokens": 144,
+     "cost": 0.00025395,
+     "is_byok": false,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+     },
+     "cost_details": {
+      "upstream_inference_cost": 0.00025395,
+      "upstream_inference_prompt_cost": 5.895e-05,
+      "upstream_inference_completions_cost": 0.000195
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+     }
+    }
+   }
+  }
+ ]
+}

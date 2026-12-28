@@ -1,0 +1,24 @@
+{
+ "source": "models/cassettes/test_openai/test_text_response",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://demo-endpoints.pydantic.workers.dev/bin/chat/completions",
+   "status": 200,
+   "header": {
+    "content-type": "text/plain"
+   },
+   "request": {
+    "messages": [
+     {
+      "content": "What is the capital of France?",
+      "role": "user"
+     }
+    ],
+    "model": "gpt-4o",
+    "stream": false
+   },
+   "response": "method=POST pathname=/bin/chat/completions Content-Type=text/plain"
+  }
+ ]
+}

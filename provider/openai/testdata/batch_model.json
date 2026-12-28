@@ -1,0 +1,141 @@
+{
+ "source": "models/cassettes/test_openai_batch_vcr/test_openai_batch_unknown_model",
+ "exchanges": [
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/batches/batch_6ad154c0fd50819086f8336d5b30addb",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "id": "batch_6ad154c0fd50819086f8336d5b30addb",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": null,
+    "errors": {
+     "object": "list",
+     "data": [
+      {
+       "code": "model_not_found",
+       "message": "The provided model 'not-a-real-openai-model' is not supported by the Batch API.",
+       "param": "body.model",
+       "line": 1
+      }
+     ]
+    },
+    "input_file_id": "file-BgtJwGfdyTNV64QEDWCykQ",
+    "completion_window": "24h",
+    "status": "failed",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1792103616,
+    "in_progress_at": null,
+    "expires_at": 1792190016,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": 1792103617,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+     "total": 0,
+     "completed": 0,
+     "failed": 0
+    },
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/files/file-BgtJwGfdyTNV64QEDWCykQ/content",
+   "status": 200,
+   "header": {
+    "content-type": "application/octet-stream"
+   },
+   "response": "{\"custom_id\":\"batch-error\",\"method\":\"POST\",\"url\":\"/v1/responses\",\"body\":{\"model\":\"not-a-real-openai-model\",\"input\":[{\"role\":\"user\",\"content\":\"Reply with OK.\"}],\"max_output_tokens\":16}}"
+  },
+  {
+   "method": "POST",
+   "url": "https://api.openai.com/v1/batches",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "completion_window": "24h",
+    "endpoint": "/v1/responses",
+    "input_file_id": "file-BgtJwGfdyTNV64QEDWCykQ"
+   },
+   "response": {
+    "id": "batch_6ad154c0fd50819086f8336d5b30addb",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": null,
+    "errors": null,
+    "input_file_id": "file-BgtJwGfdyTNV64QEDWCykQ",
+    "completion_window": "24h",
+    "status": "validating",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1792103616,
+    "in_progress_at": null,
+    "expires_at": 1792190016,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+     "total": 0,
+     "completed": 0,
+     "failed": 0
+    },
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://api.openai.com/v1/files",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": "--c221fea12aacc867ae1127cb5e8a8f96\r\nContent-Disposition: form-data; name=\"purpose\"\r\n\r\nbatch\r\n--c221fea12aacc867ae1127cb5e8a8f96\r\nContent-Disposition: form-data; name=\"file\"; filename=\"batch.jsonl\"\r\nContent-Type: application/octet-stream\r\n\r\n{\"custom_id\":\"batch-error\",\"method\":\"POST\",\"url\":\"/v1/responses\",\"body\":{\"model\":\"not-a-real-openai-model\",\"input\":[{\"role\":\"user\",\"content\":\"Reply with OK.\"}],\"max_output_tokens\":16}}\r\n--c221fea12aacc867ae1127cb5e8a8f96--\r\n",
+   "response": {
+    "object": "file",
+    "id": "file-BgtJwGfdyTNV64QEDWCykQ",
+    "purpose": "batch",
+    "filename": "batch.jsonl",
+    "bytes": 184,
+    "created_at": 1792103616,
+    "expires_at": 1794695616,
+    "status": "processed",
+    "status_details": null
+   }
+  }
+ ]
+}

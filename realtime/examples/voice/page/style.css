@@ -1,0 +1,23 @@
+:root {
+  color-scheme: light dark;
+  --ground: light-dark(#fbfaf7, #171614);
+  --text: light-dark(#23211d, #ece8df);
+  --quiet: light-dark(#6b665c, #a39d90);
+  --line: light-dark(#dcd7cb, #3a3731);
+  --go: light-dark(#1f6b45, #7fd0a5);
+  --stop: light-dark(#a3341f, #f19a86);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+body { margin: 0; background: var(--ground); color: var(--text); }
+main { box-sizing: border-box; max-width: 36rem; min-height: 100dvh; margin: auto; padding: 1.5rem 1rem; display: flex; flex-direction: column; gap: 1rem; }
+h1 { margin: 0; font-size: 1.5rem; }
+#state { margin: 0; color: var(--quiet); }
+#talk { flex: 1; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .5rem; }
+#talk li { max-width: 85%; overflow-wrap: anywhere; }
+#talk .you { align-self: end; padding: .4rem .8rem; border: 1px solid var(--line); border-radius: .8rem; }
+#talk .tool { color: var(--quiet); font-size: .85rem; }
+#talk .trouble { color: var(--stop); }
+#talk .draft { color: var(--quiet); }
+input, button { box-sizing: border-box; width: 100%; padding: .7rem 1rem; border: 1px solid var(--line); border-radius: .6rem; font: inherit; color: inherit; background: transparent; }
+button { border-color: var(--go); color: var(--go); font-weight: 600; cursor: pointer; }
+button.calling { border-color: var(--stop); color: var(--stop); }

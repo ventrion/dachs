@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Chat</title>
+<link rel="icon" href="data:,">
+<style>/* style.css */</style>
+</head>
+<body>
+<a class="skip" href="#" id="skip">Skip to the message box</a>
+<nav id="sidebar" aria-label="Chats">
+  <button id="new" type="button">New chat</button>
+  <ul id="chats"></ul>
+</nav>
+<main>
+  <header>
+    <button id="menu" type="button" class="quiet" aria-controls="sidebar" aria-expanded="false">Chats</button>
+    <h1 id="title">Chat</h1>
+    <button id="theme" type="button" class="quiet">Dark</button>
+  </header>
+  <div id="scroll">
+    <div id="messages" role="log" aria-live="off" aria-label="Conversation"></div>
+  </div>
+  <form id="composer">
+    <ul id="attachments" aria-label="Attached files"></ul>
+    <label class="hidden" for="input">Message</label>
+    <textarea id="input" rows="1" placeholder="Write a message" autocomplete="off"></textarea>
+    <div id="controls">
+      <input id="file" type="file" multiple class="hidden" tabindex="-1" aria-hidden="true">
+      <button id="attach" type="button" class="quiet">Attach</button>
+      <span id="tools" role="group" aria-label="Tools the model may use"></span>
+      <span class="space"></span>
+      <label id="effort-label">Thinking <select id="effort"></select></label>
+      <label id="model-label"><span class="hidden">Model</span> <select id="model"></select></label>
+      <button id="send" type="submit" disabled>Send</button>
+      <button id="stop" type="button" hidden>Stop</button>
+    </div>
+  </form>
+  <div id="status" class="hidden" role="status"></div>
+</main>
+<script>/* script.js */</script>
+</body>
+</html>

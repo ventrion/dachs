@@ -1,0 +1,133 @@
+{
+ "source": "models/cassettes/test_anthropic/test_anthropic_tool_with_thinking",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.anthropic.com/v1/messages?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "text/event-stream; charset=utf-8"
+   },
+   "request": {
+    "max_tokens": 128000,
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "What is the largest city in the user country?",
+        "type": "text"
+       }
+      ]
+     }
+    ],
+    "model": "claude-sonnet-5-5",
+    "output_config": {
+     "effort": "max"
+    },
+    "stream": true,
+    "thinking": {
+     "type": "adaptive",
+     "display": "summarized"
+    },
+    "tool_choice": {
+     "type": "auto"
+    },
+    "tools": [
+     {
+      "name": "get_user_country",
+      "description": "",
+      "input_schema": {
+       "additionalProperties": false,
+       "properties": {},
+       "type": "object"
+      }
+     }
+    ]
+   },
+   "response": "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-sonnet-5-5\",\"id\":\"msg_011CgPEct2zfZebj9CcAdSTD\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":354,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":0},\"output_tokens\":2,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null}            }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"\"}             }\n\nevent: ping\ndata: {\"type\": \"ping\"}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"I\"}}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\" need to find\"}               }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\" the user's country first before\"} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\" I can determ\"}}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"ine its\"}               }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\" largest city,\"}         }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\" so I'll use\"}              }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\" the function to get that information.\"}              }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\\n\\n\"}       }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"signature_delta\",\"signature\":\"CAQSxgUKEAgTGAI4AUIIdGhpbmtpbmcSDEOXdivn5hhZerWqEhoMG3hq2hJ19UDzFibgIjDp4KHgxfZhR1fE7myn4D0nm+tAdf/3Jd9h2UMfvHVeAtGli/YSPQQuM/GnGO7r8vMq4wR8Gk9dTumwsdK6dPn0P1JmbpcHn+zGTcL3TlCPRcdk79xo7xwzcxDSyodCYkh9/rSBD47SHV8Gzke2U7Id35qrgf0h4xMtUH+0UXwKaXlpVC6qzYC462bjuYOmRd4b1A+8Oi4tBfRiNFNVGajx20q7vSWuXiIA9EIveVLh50NLZYMkdjRQc0dF3gnoXTaEzS0JB3iibtOCdHWy3hpgWbS6tMTWnaD7GDvnRitYYlWqxPCFzLqrbaSynbvuMmbLcxpCvzkZWLNHmqVvqTNyLctSAiROqjuBMTUEDiaeGVlbW7CCdKhuM6AqWfWla9QRBjAlNZHBEQYpeWESsQH5FNqN/recCFTK3t7D0JfPt+wiS+4IPycXviVoM2zZAFyIeX8eNEVaS4aj4L+TD4GW7KdHxExFM65f5/GZE/zeTaZ3iMygrVTLEQUL5Oj36O6cAPXLa4wUpuT+rFZUidbxCdJ7gfV5nTmG6j74uaOwpwuHpTTpUzJU3VEt1p3d66BiK+ksIdzcLYG2+mWSiw6gt07c35RQz986SvDlBJYistRokcUCz6BETbewV7V9klI2CDAJQK8ENEC+eW1tsj5dBo6+tiwhWAF5lVpeBGIbmcG0a9G6P9V1kXj5ckDbQazXoB/fn8XDSQ0Rjospazn6haAaZHpHPkcUojy35ESU0kEOTuH4CwWsDYjYO5xgtFTTKYF10+Y0TMTFziAzjzmiIM0K5j14y7Ve7nGfyiB343UHsm4y1ptUdBWbzDK4wvcew1rAD+3UFDdmUuoAPy8H5VDwWdI29K82JsySK3n1B5tc1pRkKRgB\"}             }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0              }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":1,\"content_block\":{\"type\":\"text\",\"text\":\"\"}               }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"I'll start by loo\"}              }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"king up your\"}     }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" country.\"}}\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":1           }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":2,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01ScR64hSDRHQDUX7JwLinxz\",\"name\":\"get_user_country\",\"input\":{},\"caller\":{\"type\":\"direct\"}}             }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":2,\"delta\":{\"type\":\"input_json_delta\",\"partial_json\":\"\"} }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":2             }\n\nevent: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"tool_use\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":354,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":71,\"output_tokens_details\":{\"thinking_tokens\":31}}            }\n\nevent: message_stop\ndata: {\"type\":\"message_stop\"               }\n\n"
+  },
+  {
+   "method": "POST",
+   "url": "https://api.anthropic.com/v1/messages?beta=true",
+   "status": 200,
+   "header": {
+    "content-type": "text/event-stream; charset=utf-8"
+   },
+   "request": {
+    "max_tokens": 128000,
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "What is the largest city in the user country?",
+        "type": "text"
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "thinking": "I need to find the user's country first before I can determine its largest city, so I'll use the function to get that information.\n\n",
+        "signature": "CAQSxgUKEAgTGAI4AUIIdGhpbmtpbmcSDEOXdivn5hhZerWqEhoMG3hq2hJ19UDzFibgIjDp4KHgxfZhR1fE7myn4D0nm+tAdf/3Jd9h2UMfvHVeAtGli/YSPQQuM/GnGO7r8vMq4wR8Gk9dTumwsdK6dPn0P1JmbpcHn+zGTcL3TlCPRcdk79xo7xwzcxDSyodCYkh9/rSBD47SHV8Gzke2U7Id35qrgf0h4xMtUH+0UXwKaXlpVC6qzYC462bjuYOmRd4b1A+8Oi4tBfRiNFNVGajx20q7vSWuXiIA9EIveVLh50NLZYMkdjRQc0dF3gnoXTaEzS0JB3iibtOCdHWy3hpgWbS6tMTWnaD7GDvnRitYYlWqxPCFzLqrbaSynbvuMmbLcxpCvzkZWLNHmqVvqTNyLctSAiROqjuBMTUEDiaeGVlbW7CCdKhuM6AqWfWla9QRBjAlNZHBEQYpeWESsQH5FNqN/recCFTK3t7D0JfPt+wiS+4IPycXviVoM2zZAFyIeX8eNEVaS4aj4L+TD4GW7KdHxExFM65f5/GZE/zeTaZ3iMygrVTLEQUL5Oj36O6cAPXLa4wUpuT+rFZUidbxCdJ7gfV5nTmG6j74uaOwpwuHpTTpUzJU3VEt1p3d66BiK+ksIdzcLYG2+mWSiw6gt07c35RQz986SvDlBJYistRokcUCz6BETbewV7V9klI2CDAJQK8ENEC+eW1tsj5dBo6+tiwhWAF5lVpeBGIbmcG0a9G6P9V1kXj5ckDbQazXoB/fn8XDSQ0Rjospazn6haAaZHpHPkcUojy35ESU0kEOTuH4CwWsDYjYO5xgtFTTKYF10+Y0TMTFziAzjzmiIM0K5j14y7Ve7nGfyiB343UHsm4y1ptUdBWbzDK4wvcew1rAD+3UFDdmUuoAPy8H5VDwWdI29K82JsySK3n1B5tc1pRkKRgB",
+        "type": "thinking"
+       },
+       {
+        "text": "I'll start by looking up your country.",
+        "type": "text"
+       },
+       {
+        "id": "toolu_01ScR64hSDRHQDUX7JwLinxz",
+        "type": "tool_use",
+        "name": "get_user_country",
+        "input": {}
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "tool_use_id": "toolu_01ScR64hSDRHQDUX7JwLinxz",
+        "type": "tool_result",
+        "content": [
+         {
+          "text": "Mexico",
+          "type": "text"
+         }
+        ],
+        "is_error": false
+       }
+      ]
+     }
+    ],
+    "model": "claude-sonnet-5-5",
+    "output_config": {
+     "effort": "max"
+    },
+    "stream": true,
+    "thinking": {
+     "type": "adaptive",
+     "display": "summarized"
+    },
+    "tool_choice": {
+     "type": "auto"
+    },
+    "tools": [
+     {
+      "name": "get_user_country",
+      "description": "",
+      "input_schema": {
+       "additionalProperties": false,
+       "properties": {},
+       "type": "object"
+      }
+     }
+    ]
+   },
+   "response": "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-sonnet-5-5\",\"id\":\"msg_011CgPEd2kcpRBqjmq1z9DTU\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":434,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":0},\"output_tokens\":8,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null} }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"\"}        }\n\nevent: ping\ndata: {\"type\": \"ping\"}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"Mexico City\"}          }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\" is the largest city,\"}  }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\" with about 9.2 million\"}             }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\" people in the city proper and ro\"}  }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"ughly 21-22 million\"}      }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\" in the gre\"}              }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"ater metropolitan area.\"}    }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\\n\\n\"} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"signature_delta\",\"signature\":\"CAQSvwcKEAgTGAI4AUIIdGhpbmtpbmcSDBVvNGNLucRDci0UaxoMB828BXpZ38w1HFv4IjCSFGOX5/PwBrlYXKwqLjipoXG5M/sH+hZwHUczfdviNnDYw4N4VRoDd8Uuf9OMsgYq3AaaQq1M6xxocLZ4sDaj+Magq5skZ3GI7GWzM0zcwWHltUxyuUpUr5EjnmK3qJ+OBxi/whlnuoTtUrbRgi7yho4GaiBGHcUgMMKVarqojiuzt9tvFN+nuJh9wqvEU3Pp/AtgtkEk1cor3zcxBYMV3utCvLnwRx54YnHbDUD8UMsSbXhV3HcHjLUCRX6ALpJiVFoeshZk/TBfJZ7s/5A6Mq6EAUqpjR+c4EDo0QJwENPOQgAKFzcs8lUVgY971fr69OtH7i8PbuPSxr6+MBLd69IcBG5K1Mnh1ULm9sm02UMuPptTd4SnV+ZeXEuMtpQqnm9Q+Poi3rPAjQFzkooETOtxmg1joBKWQyH8HgBBP/aAjHrMcrWuJ131xUHStmVtTKpJimuyoeUHz2gtbQdOF/khRjhwA0h8wIZrT4yho71gsvyii6v4KUMAGOOHhOfu/Agq1SQ4G5s5Y+TLiOTPQ24Ayy8ARxxswSXwY8hgm0D4cmxPxVCibncZoPs2aVT1g/rxVlWtlgegjSFFBZyvOz1wBEQn7nPGvGlKraWtEbfEmCj3/uwJbmkc5aO2FLj+xwvM9D7BHNh9qPBwzsIJZKu+mCHuYNy7suyxle/C1RWyYfBxJMT0HnmUEJgiMaFw/jwyr51LvEQnWR4JP7WflTSdKYA9b3+Epj3WG4AdpKE9JGF6yIZc7qYJXVsu7vbpwA2SlBca/cfMKWzXk/GZb+QV5MMfPjhWNXH3nBrPlo56HY1p0bY8XNL4aSEPco1OtGf/gzsLPTdMel7z6WCmdo2ZSfxGlUsmFdMczg4o3oeWAb6fOphCqP/hgRldOO9tuFrsh2CqpdqLA7i40c8v2t/uBpigC55AueCNI0PnRIFLPq96RGM3HE8Zs0/Mql3A6/N28JlOKl7Ifb18ky+EB3XkRFXh0Xa2ACMNTC+TX4EJzApSLl/6Vwhf/e9IkkGR2WO15KlqiaOJUyoepIocUcfIPEfoN/j3XD3o/KKFy1ibVDCQAxh2+ze9jGKqdmJZzgs3ZO4ZcgCHzX5NC9BZ5rzjhEpYPrxD9YMvY8uIDnK/OrnUo4piBGWGrbxm/wgDqp5yZOIyU52AjIX6yFEXINtCw5VHG2cMLgySmIqnKH2SKpfgXAVCKl+7i4sIVhgB\"}}\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0          }\n\nevent: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":1,\"content_block\":{\"type\":\"text\",\"text\":\"\"}           }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"The larg\"}            }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"est city in Mexico is\"}       }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" **Mexico City**\"}       }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" (Ciudad de México\"}           }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"),\"}    }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" which\"}               }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" is also the cap\"} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"ital.\\n\\n- **City proper\"}        }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\":** about\"}              }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" 9.2 million people (\"}   }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"2020 census).\\n- **\"} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"Metropolitan area:\"}     }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"** about 21–22 million\"}           }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" people.\"}       }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" This\"}  }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" makes it one of the largest\"}       }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" ur\"}}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"ban areas in the\"}          }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" Western\"}     }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" Hemisphere.\"}     }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"\\n\\nIt s\"}     }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"its in\"}            }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" the\"}            }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" Valley\"} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" of Mexico at an\"}    }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" el\"}  }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"evation of about 2,240\"}               }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" me\"} }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"ters (7,350\"}  }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" fe\"}}\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"et). It was built on the site\"}           }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" of the Aztec cap\"}               }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"ital,\"}         }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\" Tenochtitlan\"}             }\n\nevent: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\".\"}           }\n\nevent: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":1         }\n\nevent: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"end_turn\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":434,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":270,\"output_tokens_details\":{\"thinking_tokens\":108}}               }\n\nevent: message_stop\ndata: {\"type\":\"message_stop\"}\n\n"
+  }
+ ]
+}

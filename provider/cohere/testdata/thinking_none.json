@@ -1,0 +1,50 @@
+{
+ "source": "models/cassettes/test_cohere/test_cohere_unified_thinking[false]",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.cohere.com/v2/chat",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "command-a-reasoning-08-2025",
+    "messages": [
+     {
+      "role": "user",
+      "content": "What is 2+2? Reply with just the number."
+     }
+    ],
+    "thinking": {
+     "type": "disabled"
+    },
+    "stream": false
+   },
+   "response": {
+    "id": "a64b98a0-8771-4e91-bc94-7474daaa6931",
+    "message": {
+     "role": "assistant",
+     "content": [
+      {
+       "type": "text",
+       "text": "4"
+      }
+     ]
+    },
+    "finish_reason": "COMPLETE",
+    "usage": {
+     "billed_units": {
+      "input_tokens": 13,
+      "output_tokens": 1
+     },
+     "tokens": {
+      "input_tokens": 508,
+      "output_tokens": 4
+     },
+     "cached_tokens": 448
+    }
+   }
+  }
+ ]
+}

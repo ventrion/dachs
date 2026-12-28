@@ -1,0 +1,201 @@
+{
+ "source": "models/cassettes/test_bedrock/test_bedrock_moonshotai_tool_call",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://bedrock-runtime.us-east-1.amazonaws.com/model/moonshot.kimi-k2-thinking/converse",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "What is the temperature in London? Use the tool."
+       }
+      ]
+     }
+    ],
+    "system": [
+     {
+      "text": "You are a helpful chatbot. Use tools when helpful."
+     }
+    ],
+    "inferenceConfig": {},
+    "toolConfig": {
+     "tools": [
+      {
+       "toolSpec": {
+        "name": "get_temperature",
+        "inputSchema": {
+         "json": {
+          "additionalProperties": false,
+          "properties": {
+           "city": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "city"
+          ],
+          "type": "object"
+         }
+        },
+        "description": "Get the current temperature in a city."
+       }
+      }
+     ],
+     "toolChoice": {
+      "auto": {}
+     }
+    }
+   },
+   "response": {
+    "metrics": {
+     "latencyMs": 1169
+    },
+    "output": {
+     "message": {
+      "content": [
+       {
+        "reasoningContent": {
+         "reasoningText": {
+          "text": " The user is asking for the current temperature in London. They've explicitly requested the use of a tool for this purpose. I have a tool called `get_temperature` that can provide this information. It requires a single parameter \"city\" which should be \"London\" in this case."
+         }
+        }
+       },
+       {
+        "toolUse": {
+         "input": {
+          "city": "London"
+         },
+         "name": "get_temperature",
+         "toolUseId": "functions.get_temperature:0"
+        }
+       }
+      ],
+      "role": "assistant"
+     }
+    },
+    "stopReason": "tool_use",
+    "usage": {
+     "inputTokens": 92,
+     "outputTokens": 75,
+     "serverToolUsage": {},
+     "totalTokens": 167
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://bedrock-runtime.us-east-1.amazonaws.com/model/moonshot.kimi-k2-thinking/converse",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "What is the temperature in London? Use the tool."
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "text": "<think>\n The user is asking for the current temperature in London. They've explicitly requested the use of a tool for this purpose. I have a tool called `get_temperature` that can provide this information. It requires a single parameter \"city\" which should be \"London\" in this case.\n</think>"
+       },
+       {
+        "toolUse": {
+         "toolUseId": "functions.get_temperature:0",
+         "name": "get_temperature",
+         "input": {
+          "city": "London"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "toolResult": {
+         "toolUseId": "functions.get_temperature:0",
+         "content": [
+          {
+           "text": "30°C"
+          }
+         ],
+         "status": "success"
+        }
+       }
+      ]
+     }
+    ],
+    "system": [
+     {
+      "text": "You are a helpful chatbot. Use tools when helpful."
+     }
+    ],
+    "inferenceConfig": {},
+    "toolConfig": {
+     "tools": [
+      {
+       "toolSpec": {
+        "name": "get_temperature",
+        "inputSchema": {
+         "json": {
+          "additionalProperties": false,
+          "properties": {
+           "city": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "city"
+          ],
+          "type": "object"
+         }
+        },
+        "description": "Get the current temperature in a city."
+       }
+      }
+     ],
+     "toolChoice": {
+      "auto": {}
+     }
+    }
+   },
+   "response": {
+    "metrics": {
+     "latencyMs": 534
+    },
+    "output": {
+     "message": {
+      "content": [
+       {
+        "text": " <think> The temperature in London is 30°C."
+       }
+      ],
+      "role": "assistant"
+     }
+    },
+    "stopReason": "end_turn",
+    "usage": {
+     "inputTokens": 188,
+     "outputTokens": 11,
+     "serverToolUsage": {},
+     "totalTokens": 199
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "source": "models/google/cassettes/test_cache/test_google_model_cached_content",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+   "status": 200,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "request": {
+    "cachedContent": "cachedContents/7lf5him5ev4iemi1yjv2gwli5bhpz3yidzejwllo",
+    "contents": [
+     {
+      "parts": [
+       {
+        "text": "What is the capital of France?"
+       }
+      ],
+      "role": "user"
+     }
+    ],
+    "generationConfig": {
+     "responseModalities": [
+      "TEXT"
+     ]
+    }
+   },
+   "response": {
+    "candidates": [
+     {
+      "content": {
+       "parts": [
+        {
+         "text": "Paris."
+        }
+       ],
+       "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+     }
+    ],
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "_VQYaqvRGbW6qtsPg4TDoAg",
+    "usageMetadata": {
+     "cacheTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3512
+      }
+     ],
+     "cachedContentTokenCount": 3512,
+     "candidatesTokenCount": 2,
+     "promptTokenCount": 3520,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3520
+      }
+     ],
+     "serviceTier": "standard",
+     "thoughtsTokenCount": 42,
+     "totalTokenCount": 3564
+    }
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+   "status": 200,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "request": {
+    "cachedContent": "cachedContents/7lf5him5ev4iemi1yjv2gwli5bhpz3yidzejwllo",
+    "contents": [
+     {
+      "parts": [
+       {
+        "text": "Say the capital one more time."
+       }
+      ],
+      "role": "user"
+     }
+    ],
+    "generationConfig": {
+     "responseModalities": [
+      "TEXT"
+     ]
+    }
+   },
+   "response": {
+    "candidates": [
+     {
+      "content": {
+       "parts": [
+        {
+         "text": "Paris."
+        }
+       ],
+       "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+     }
+    ],
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "_1QYavqiB-6wqtsPxaKcuQw",
+    "usageMetadata": {
+     "cacheTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3512
+      }
+     ],
+     "cachedContentTokenCount": 3512,
+     "candidatesTokenCount": 2,
+     "promptTokenCount": 3520,
+     "promptTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 3520
+      }
+     ],
+     "serviceTier": "standard",
+     "thoughtsTokenCount": 51,
+     "totalTokenCount": 3573
+    }
+   }
+  }
+ ]
+}

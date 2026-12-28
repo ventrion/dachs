@@ -1,0 +1,19 @@
+{"sent":{"setup":{"model":"models/gemini-2.5-flash-native-audio-preview-09-2025","generationConfig":{"responseModalities":["AUDIO"]},"systemInstruction":{"parts":[{"text":"Answer in one short sentence."}],"role":"user"},"inputAudioTranscription":{},"outputAudioTranscription":{}}}}
+{"received":{"setupComplete":{}}}
+{"sent":{"client_content":{"turns":[{"parts":[{"text":"The visitor is called Ada."}],"role":"user"}],"turnComplete":false}}}
+{"sent":{"client_content":{"turns":[{"parts":[{"text":"What is the visitor called?"}],"role":"user"}],"turnComplete":true}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"text":"**Identifying the Visitor's Name**\n\nI've successfully identified the visitor's name as \"Ada\" based on the provided information. My task is now complete.\n\n\n","thought":true}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":"The visitor is"}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" Ada."}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"FgAVABUAEgATABEADwAQAAwADQAIAAoACgAJAAcABgAF"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"oB4/HW8cShmXFPsRVw6wCzoLNwm7CC4GMwPBACv+ZvxC"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"BQJpBPoFAAdzBz8HnQYBBtEFdwW1BFIDkwCg/R/67faK"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"NwEoAXkBKQHQACIArP6g/GL6Sfhs94j30Pem+Nv5K/t+"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Ef5d/hf/x/98AO8AFgGMAfoBWwLJAq0CwgH3AHAA4P+7"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"WQBQAEcAQgBAADYAIQANAPj/7f/f/+v/AQAIAPv/7v/q"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AwAFAAUACAAIAAcABgAIAAUAAgAIAAMABwAIAAcACQAK"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"BQD//wEAAwAFAAYABQAFAAYABwACAAUABQAFAAoABwAI"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AAD///7////9//3//v/+/wEA+f/9//z//P/8//z//P/9"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"+//8//v//f/+//3/+f/6//7//P8EAAAA+v//////AQAA"}}]}}}}
+{"received":{"serverContent":{"generationComplete":true}}}
+{"received":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1136,"responseTokenCount":37,"totalTokenCount":1173,"promptTokensDetails":[{"modality":"TEXT","tokenCount":1136}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":37}],"thoughtsTokenCount":49}}}

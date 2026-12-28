@@ -1,0 +1,109 @@
+{
+ "source": "models/cassettes/test_bedrock/test_bedrock_llama_tool_result_followed_by_text_accepted",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://bedrock-runtime.us-east-1.amazonaws.com/model/us.meta.llama4-maverick-17b-instruct-v1%3A0/converse",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "show me my expenses"
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "toolUse": {
+         "toolUseId": "t1",
+         "name": "get_expenses",
+         "input": {}
+        }
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "toolResult": {
+         "toolUseId": "t1",
+         "content": [
+          {
+           "text": "ok"
+          }
+         ],
+         "status": "success"
+        }
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "text": "."
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "Thanks. Now just say the word DONE."
+       }
+      ]
+     }
+    ],
+    "system": [],
+    "inferenceConfig": {},
+    "toolConfig": {
+     "tools": [
+      {
+       "toolSpec": {
+        "name": "get_expenses",
+        "inputSchema": {
+         "json": {
+          "additionalProperties": false,
+          "properties": {},
+          "type": "object"
+         }
+        }
+       }
+      }
+     ]
+    }
+   },
+   "response": {
+    "metrics": {
+     "latencyMs": 414
+    },
+    "output": {
+     "message": {
+      "content": [
+       {
+        "text": "DONE"
+       }
+      ],
+      "role": "assistant"
+     }
+    },
+    "stopReason": "end_turn",
+    "usage": {
+     "inputTokens": 186,
+     "outputTokens": 2,
+     "serverToolUsage": {},
+     "totalTokens": 188
+    }
+   }
+  }
+ ]
+}

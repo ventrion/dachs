@@ -1,0 +1,30 @@
+{
+ "source": "models/cassettes/test_typesafe/test_http_error",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.typesafe.ai/v1/systemone",
+   "status": 401,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "jev-latest",
+    "questions": {
+     "response": {
+      "type": "noul"
+     }
+    },
+    "state": {
+     "prompt": "anything"
+    }
+   },
+   "response": {
+    "detail": {
+     "error_type": "authentication_error",
+     "message": "Cannot authenticate with the server. Please check your API key and try again."
+    }
+   }
+  }
+ ]
+}

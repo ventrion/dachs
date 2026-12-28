@@ -1,0 +1,44 @@
+{"sent":{"setup":{"model":"models/gemini-4-live","generationConfig":{"responseModalities":["AUDIO"],"thinkingConfig":{"thinking_level":"MINIMAL"}},"systemInstruction":{"parts":[{"text":"Answer in one short sentence."}],"role":"user"},"inputAudioTranscription":{},"outputAudioTranscription":{}}}}
+{"received":{"setupComplete":{}}}
+{"received":{"sessionResumptionUpdate":{"newHandle":"e79e30dd-c3c8-4e60-a504-7304a94876a3","resumable":true}}}
+{"sent":{"realtime_input":{"video":{"data":"_9j_4AAQSkZJRgABAQAAAQABAAD_2wBDAAMCAgICAgMC","mime_type":"image/jpeg"}}}}
+{"sent":{"realtime_input":{"audio":{"data":"GgAZABgAGQAbABoAGwAaABwAGgAcABsAGwAdABsAHgAb","mime_type":"audio/pcm;rate=16000"}}}}
+{"received":{"voiceActivity":{"type":"ACTIVITY_START","audioOffset":"0.640s"}}}
+{"received":{"serverContent":{"inputTranscription":{"text":"What fruit is in the image?"}}}}
+{"received":{"voiceActivity":{"type":"ACTIVITY_END","audioOffset":"3.080s"}}}
+{"received":{}}
+{"received":{}}
+{"received":{}}
+{"received":{}}
+{"received":{}}
+{"received":{}}
+{"received":{}}
+{"received":{"serverContent":{}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AAA="}}],"role":"model"},"outputTranscription":{"text":"The image shows "}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"o/+j/6D/mf+p/5z/sP+v/63/s/+y/6P/sf+i/7v/r/+5"}}],"role":"model"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"JQEmDCwRyBCbEjgV1g7YD0UVGBrWHFYfYiOJHYwZIxtj"}}],"role":"model"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"LwIxBMkEkAWpBPIDAwJBAbYAMQEkAtgCBwTFA/8CvAEY"}}],"role":"model"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"TAkvCUsJ4wnVCdIJUArlCjMLHQySDJQMiAx0DMILTwuc"}}],"role":"model"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"uQhhCUsFtgF/+ufs6vYKC9oP0wNqBfIALvFm6hz8uAjk"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"BAmJC8QPRBJkFqsY6xoZG+AZehd/FSETbhPvESIS7Q/p"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"y/Ph+OgGzQjWEhwUvBfvF9gWuhgeFM8ULREpEfwNKg7U"}}],"role":"model"},"outputTranscription":{"text":"a sliced"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Gg6dDHHxr/WHFvT9OPFqCc0F7/Tr/60OzPHG/7EJ/f9+"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"iAaBBagDHgM6Ac396fqp+ez44vev+OH5tfuD/dD+wQBt"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"3/3S+Vr+Kv6y/N0BWgeWAJkBEAepAlD97Psn+gT99v+b"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"ee226IrtuOrU9cD4b/1M9LrwIu9d7l/smu8Y+Nf5Pv3p"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"pPt0+4r5j/h9+db7aP3U+hX4BvZK95j74/9TAkv/1v3l"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"If5I/lH+S/5a/kr+ZP6Q/uj+bv8PAMEATgHVARUCLwIl"}}],"role":"model"},"outputTranscription":{"text":" kiwi fruit."}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"rf+Z/47/jP+V/6P/uv/U/+3/+P/x/+b/2v/X/87/2f/h"}}],"role":"model"}}}}
+{"received":{}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"///+//3//P/8//v/+//7//z//P/9//7//v/+//7//v/+"}}],"role":"model"}}}}
+{"received":{"serverContent":{"generationComplete":true}}}
+{"received":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":439,"responseTokenCount":66,"totalTokenCount":505,"promptTokensDetails":[{"modality":"TEXT","tokenCount":68},{"modality":"AUDIO","tokenCount":52},{"modality":"IMAGE","tokenCount":272}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":66}],"thoughtsTokenCount":32}}}

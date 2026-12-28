@@ -1,0 +1,95 @@
+{
+ "source": "cassettes/test_transcription_providers/test_elevenlabs_features_vcr[scribe-v3-multilang-keyterms]",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.elevenlabs.io/v1/speech-to-text",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "file": "audio (audio/mpeg)",
+    "model_id": "scribe_v3",
+    "language_code": "en",
+    "secondary_language_codes": "es",
+    "keyterms": [
+     "Marcelo",
+     "Pydantic"
+    ]
+   },
+   "response": {
+    "language_code": "eng",
+    "language_probability": 1.0,
+    "text": "Hello, my name is Marcelo.",
+    "words": [
+     {
+      "text": "Hello,",
+      "start": 1.72,
+      "end": 2.08,
+      "type": "word",
+      "logprob": -0.01
+     },
+     {
+      "text": " ",
+      "start": 2.08,
+      "end": 2.4,
+      "type": "spacing",
+      "logprob": 0.0
+     },
+     {
+      "text": "my",
+      "start": 2.4,
+      "end": 2.58,
+      "type": "word",
+      "logprob": 0.0
+     },
+     {
+      "text": " ",
+      "start": 2.58,
+      "end": 2.62,
+      "type": "spacing",
+      "logprob": 0.0
+     },
+     {
+      "text": "name",
+      "start": 2.62,
+      "end": 2.94,
+      "type": "word",
+      "logprob": 0.0
+     },
+     {
+      "text": " ",
+      "start": 2.94,
+      "end": 3.22,
+      "type": "spacing",
+      "logprob": 0.0
+     },
+     {
+      "text": "is",
+      "start": 3.22,
+      "end": 3.44,
+      "type": "word",
+      "logprob": 0.0
+     },
+     {
+      "text": " ",
+      "start": 3.44,
+      "end": 3.48,
+      "type": "spacing",
+      "logprob": 0.0
+     },
+     {
+      "text": "Marcelo.",
+      "start": 3.48,
+      "end": 3.94,
+      "type": "word",
+      "logprob": 0.0
+     }
+    ],
+    "transcription_id": "fmK1kbLZka2N2sjXqwTW",
+    "audio_duration_secs": 4.488
+   }
+  }
+ ]
+}

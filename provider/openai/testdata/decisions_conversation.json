@@ -1,0 +1,119 @@
+{
+ "source": "models/cassettes/test_openai_decisions/test_conversation_and_route",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.openai.com/v1/decisions",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "gpt-6-luna",
+    "input": [
+     {
+      "role": "user",
+      "content": "I was charged twice."
+     },
+     {
+      "role": "assistant",
+      "content": "Sorry to hear that, we are looking into it."
+     },
+     {
+      "role": "user",
+      "content": "Still no refund!"
+     }
+    ],
+    "questions": [
+     {
+      "type": "predicate",
+      "name": "Ticket.urgent",
+      "instructions": "{\"field\": \"urgent\", \"premise\": \"If the user's request calls for Ticket: Triage a support ticket.\", \"question\": \"Does this need a reply within the hour?\"}"
+     },
+     {
+      "type": "choice",
+      "name": "Ticket.area",
+      "instructions": "{\"field\": \"area\", \"premise\": \"If the user's request calls for Ticket: Triage a support ticket.\", \"question\": \"Which team owns it?\"}",
+      "choices": [
+       {
+        "value": "billing"
+       },
+       {
+        "value": "bug"
+       }
+      ]
+     },
+     {
+      "type": "choice",
+      "name": "route",
+      "instructions": "Which of these does this call for?",
+      "choices": [
+       {
+        "value": "Ticket",
+        "description": "Triage a support ticket."
+       },
+       {
+        "value": "escalate",
+        "description": "Hand the ticket to a human."
+       }
+      ]
+     }
+    ]
+   },
+   "response": {
+    "model": "gpt-6-luna",
+    "answers": [
+     {
+      "type": "predicate",
+      "name": "Ticket.urgent",
+      "probability": 0.71
+     },
+     {
+      "type": "choice",
+      "name": "Ticket.area",
+      "choice": "billing",
+      "probabilities": [
+       {
+        "value": "billing",
+        "probability": 1.0
+       },
+       {
+        "value": "bug",
+        "probability": 0.0
+       }
+      ],
+      "confidence": 1.0
+     },
+     {
+      "type": "choice",
+      "name": "route",
+      "choice": "Ticket",
+      "probabilities": [
+       {
+        "value": "Ticket",
+        "probability": 0.8
+       },
+       {
+        "value": "escalate",
+        "probability": 0.2
+       }
+      ],
+      "confidence": 0.6
+     }
+    ],
+    "usage": {
+     "input_tokens": 467,
+     "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+     },
+     "output_tokens": 0,
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     },
+     "total_tokens": 467
+    }
+   }
+  }
+ ]
+}

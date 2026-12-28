@@ -1,0 +1,90 @@
+{
+ "source": "models/cassettes/test_google/test_google_model_youtube_video_url_input_with_vendor_metadata",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent",
+   "status": 200,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "request": {
+    "contents": [
+     {
+      "parts": [
+       {
+        "text": "Explain me this video in a few sentences"
+       },
+       {
+        "fileData": {
+         "fileUri": "https://youtu.be/lCdaVNyHtjU",
+         "mimeType": "video/mp4"
+        },
+        "videoMetadata": {
+         "fps": 0.2
+        }
+       }
+      ],
+      "role": "user"
+     }
+    ],
+    "generationConfig": {
+     "responseModalities": [
+      "TEXT"
+     ]
+    },
+    "systemInstruction": {
+     "parts": [
+      {
+       "text": "You are a helpful chatbot."
+      }
+     ],
+     "role": "user"
+    }
+   },
+   "response": {
+    "candidates": [
+     {
+      "avgLogprobs": -0.40959492296275524,
+      "content": {
+       "parts": [
+        {
+         "text": "Sure, here is a summary of the video in a few sentences.\n\nThe video is an AI analyzing recent 404 HTTP responses using Logfire. It identifies several patterns such as the most common endpoints with 404 errors, request patterns, timeline-related issues, organization/project access issues, and configuration/authentication issues. Based on the analysis, it provides several recommendations, including verifying the platform-config endpoint is properly configured, checking organization and project permissions, and investigating timeline requests."
+        }
+       ],
+       "role": "model"
+      },
+      "finishReason": "STOP"
+     }
+    ],
+    "modelVersion": "gemini-2.0-flash",
+    "responseId": "rQ-BaeiaO-PCqtsPobz7iAQ",
+    "usageMetadata": {
+     "candidatesTokenCount": 101,
+     "candidatesTokensDetails": [
+      {
+       "modality": "TEXT",
+       "tokenCount": 101
+      }
+     ],
+     "promptTokenCount": 4610,
+     "promptTokensDetails": [
+      {
+       "modality": "VIDEO",
+       "tokenCount": 3096
+      },
+      {
+       "modality": "TEXT",
+       "tokenCount": 14
+      },
+      {
+       "modality": "AUDIO",
+       "tokenCount": 1500
+      }
+     ],
+     "totalTokenCount": 4711
+    }
+   }
+  }
+ ]
+}

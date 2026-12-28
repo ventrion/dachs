@@ -1,0 +1,521 @@
+{
+ "source": "models/cassettes/test_openai_batch_vcr/test_openai_batch_item_error",
+ "exchanges": [
+  {
+   "method": "DELETE",
+   "url": "https://api.openai.com/v1/files/file-CRDuHXKe4CQoWbdyKtCLAC",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "object": "file",
+    "deleted": true,
+    "id": "file-CRDuHXKe4CQoWbdyKtCLAC"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/batches/batch_6ad958a86b80819093961d3334bea257",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "id": "batch_6ad958a86b80819093961d3334bea257",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": null,
+    "errors": null,
+    "input_file_id": "file-CRDuHXKe4CQoWbdyKtCLAC",
+    "completion_window": "24h",
+    "status": "validating",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1792628904,
+    "in_progress_at": null,
+    "expires_at": 1792715304,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+     "total": 0,
+     "completed": 0,
+     "failed": 0
+    },
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/batches/batch_6ad958a86b80819093961d3334bea257",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "id": "batch_6ad958a86b80819093961d3334bea257",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": null,
+    "errors": null,
+    "input_file_id": "file-CRDuHXKe4CQoWbdyKtCLAC",
+    "completion_window": "24h",
+    "status": "validating",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1792628904,
+    "in_progress_at": null,
+    "expires_at": 1792715304,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+     "total": 0,
+     "completed": 0,
+     "failed": 0
+    },
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/batches/batch_6ad958a86b80819093961d3334bea257",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "id": "batch_6ad958a86b80819093961d3334bea257",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": null,
+    "errors": null,
+    "input_file_id": "file-CRDuHXKe4CQoWbdyKtCLAC",
+    "completion_window": "24h",
+    "status": "validating",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1792628904,
+    "in_progress_at": null,
+    "expires_at": 1792715304,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+     "total": 0,
+     "completed": 0,
+     "failed": 0
+    },
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/batches/batch_6ad958a86b80819093961d3334bea257",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "id": "batch_6ad958a86b80819093961d3334bea257",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": "gpt-4.1-nano-2025-04-14",
+    "errors": null,
+    "input_file_id": "file-CRDuHXKe4CQoWbdyKtCLAC",
+    "completion_window": "24h",
+    "status": "in_progress",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1792628904,
+    "in_progress_at": 1792628965,
+    "expires_at": 1792715304,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+     "total": 2,
+     "completed": 0,
+     "failed": 0
+    },
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/batches/batch_6ad958a86b80819093961d3334bea257",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "id": "batch_6ad958a86b80819093961d3334bea257",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": "gpt-4.1-nano-2025-04-14",
+    "errors": null,
+    "input_file_id": "file-CRDuHXKe4CQoWbdyKtCLAC",
+    "completion_window": "24h",
+    "status": "in_progress",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1792628904,
+    "in_progress_at": 1792628965,
+    "expires_at": 1792715304,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+     "total": 2,
+     "completed": 0,
+     "failed": 1
+    },
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/batches/batch_6ad958a86b80819093961d3334bea257",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "id": "batch_6ad958a86b80819093961d3334bea257",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": "gpt-4.1-nano-2025-04-14",
+    "errors": null,
+    "input_file_id": "file-CRDuHXKe4CQoWbdyKtCLAC",
+    "completion_window": "24h",
+    "status": "in_progress",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1792628904,
+    "in_progress_at": 1792628965,
+    "expires_at": 1792715304,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+     "total": 2,
+     "completed": 0,
+     "failed": 1
+    },
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/batches/batch_6ad958a86b80819093961d3334bea257",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "id": "batch_6ad958a86b80819093961d3334bea257",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": "gpt-4.1-nano-2025-04-14",
+    "errors": null,
+    "input_file_id": "file-CRDuHXKe4CQoWbdyKtCLAC",
+    "completion_window": "24h",
+    "status": "in_progress",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1792628904,
+    "in_progress_at": 1792628965,
+    "expires_at": 1792715304,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+     "total": 2,
+     "completed": 0,
+     "failed": 1
+    },
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/batches/batch_6ad958a86b80819093961d3334bea257",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "id": "batch_6ad958a86b80819093961d3334bea257",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": "gpt-4.1-nano-2025-04-14",
+    "errors": null,
+    "input_file_id": "file-CRDuHXKe4CQoWbdyKtCLAC",
+    "completion_window": "24h",
+    "status": "in_progress",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1792628904,
+    "in_progress_at": 1792628965,
+    "expires_at": 1792715304,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+     "total": 2,
+     "completed": 0,
+     "failed": 1
+    },
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/batches/batch_6ad958a86b80819093961d3334bea257",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "response": {
+    "id": "batch_6ad958a86b80819093961d3334bea257",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": "gpt-4.1-nano-2025-04-14",
+    "errors": null,
+    "input_file_id": "file-CRDuHXKe4CQoWbdyKtCLAC",
+    "completion_window": "24h",
+    "status": "completed",
+    "output_file_id": "file-X6XtuMi53WyArqCmFCwunf",
+    "error_file_id": "file-2ehiiv5KZ4jKfyiknVw11u",
+    "created_at": 1792628904,
+    "in_progress_at": 1792628965,
+    "expires_at": 1792715304,
+    "finalizing_at": 1792629029,
+    "completed_at": 1792629030,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+     "total": 2,
+     "completed": 1,
+     "failed": 1
+    },
+    "usage": {
+     "input_tokens": 11,
+     "output_tokens": 2,
+     "total_tokens": 13,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/files/file-2ehiiv5KZ4jKfyiknVw11u/content",
+   "status": 200,
+   "header": {
+    "content-type": "application/octet-stream"
+   },
+   "response": "{\"id\": \"batch_req_6ad9592631fc8190abbaccbb686419d9\", \"custom_id\": \"batch-error\", \"response\": {\"status_code\": 400, \"request_id\": \"f61ec8f9-4734-459c-96a1-14f0a3624fcb\", \"body\": {\"error\": {\"message\": \"Invalid 'max_output_tokens': integer below minimum value. Expected a value >= 16, but got 1 instead.\", \"type\": \"invalid_request_error\", \"param\": \"max_output_tokens\", \"code\": \"integer_below_min_value\"}}}, \"error\": null}\n"
+  },
+  {
+   "method": "GET",
+   "url": "https://api.openai.com/v1/files/file-X6XtuMi53WyArqCmFCwunf/content",
+   "status": 200,
+   "header": {
+    "content-type": "application/octet-stream"
+   },
+   "response": "{\"id\": \"batch_req_6ad9592614648190b909abe0056abe1e\", \"custom_id\": \"batch-ok\", \"response\": {\"status_code\": 200, \"request_id\": \"a9061f5e-140f-43d2-9333-9c60270b1d1e\", \"body\": {\"id\": \"resp_0ca56b8b73f24d14006ad959235d4487d1868caa22092ae3ce\", \"object\": \"response\", \"created_at\": 1792629027, \"status\": \"completed\", \"access_programs\": null, \"background\": false, \"billing\": {\"payer\": \"developer\"}, \"completed_at\": 1792629027, \"error\": null, \"frequency_penalty\": 0.0, \"incomplete_details\": null, \"instructions\": null, \"max_output_tokens\": 16, \"max_tool_calls\": null, \"model\": \"gpt-4.1-nano-2025-04-14\", \"moderation\": null, \"output\": [{\"id\": \"msg_0ca56b8b73f24d14006ad95923c6f887d19c4f7a9cc03b40e7\", \"type\": \"message\", \"status\": \"completed\", \"content\": [{\"type\": \"output_text\", \"annotations\": [], \"logprobs\": [], \"text\": \"OK\"}], \"role\": \"assistant\"}], \"parallel_tool_calls\": true, \"presence_penalty\": 0.0, \"previous_response_id\": null, \"prompt_cache_key\": null, \"prompt_cache_retention\": \"in_memory\", \"reasoning\": {\"context\": null, \"effort\": null, \"summary\": null}, \"safety_identifier\": null, \"service_tier\": \"default\", \"store\": true, \"temperature\": 1.0, \"text\": {\"format\": {\"type\": \"text\"}, \"verbosity\": \"medium\"}, \"tool_choice\": \"auto\", \"tool_usage\": {\"image_gen\": {\"input_tokens\": 0, \"input_tokens_details\": {\"image_tokens\": 0, \"text_tokens\": 0}, \"output_tokens\": 0, \"output_tokens_details\": {\"image_tokens\": 0, \"text_tokens\": 0}, \"total_tokens\": 0}, \"web_search\": {\"num_requests\": 0}}, \"tools\": [], \"top_logprobs\": 0, \"top_p\": 1.0, \"truncation\": \"disabled\", \"usage\": {\"input_tokens\": 11, \"input_tokens_details\": {\"cache_write_tokens\": 0, \"cached_tokens\": 0}, \"output_tokens\": 2, \"output_tokens_details\": {\"reasoning_tokens\": 0}, \"total_tokens\": 13}, \"user\": null, \"metadata\": {}}}, \"error\": null}\n"
+  },
+  {
+   "method": "POST",
+   "url": "https://api.openai.com/v1/batches",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "completion_window": "24h",
+    "endpoint": "/v1/responses",
+    "input_file_id": "file-CRDuHXKe4CQoWbdyKtCLAC"
+   },
+   "response": {
+    "id": "batch_6ad958a86b80819093961d3334bea257",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": null,
+    "errors": null,
+    "input_file_id": "file-CRDuHXKe4CQoWbdyKtCLAC",
+    "completion_window": "24h",
+    "status": "validating",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1792628904,
+    "in_progress_at": null,
+    "expires_at": 1792715304,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+     "total": 0,
+     "completed": 0,
+     "failed": 0
+    },
+    "usage": {
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "total_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "method": "POST",
+   "url": "https://api.openai.com/v1/files",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": "--d4a16062da976e03e2d99e942adb51d9\r\nContent-Disposition: form-data; name=\"purpose\"\r\n\r\nbatch\r\n--d4a16062da976e03e2d99e942adb51d9\r\nContent-Disposition: form-data; name=\"file\"; filename=\"batch.jsonl\"\r\nContent-Type: application/octet-stream\r\n\r\n{\"custom_id\":\"batch-ok\",\"method\":\"POST\",\"url\":\"/v1/responses\",\"body\":{\"model\":\"gpt-4.1-nano\",\"input\":[{\"role\":\"user\",\"content\":\"Reply with OK.\"}],\"max_output_tokens\":16}}\n{\"custom_id\":\"batch-error\",\"method\":\"POST\",\"url\":\"/v1/responses\",\"body\":{\"model\":\"gpt-4.1-nano\",\"input\":[{\"role\":\"user\",\"content\":\"Reply with OK.\"}],\"max_output_tokens\":1}}\r\n--d4a16062da976e03e2d99e942adb51d9--\r\n",
+   "response": {
+    "object": "file",
+    "id": "file-CRDuHXKe4CQoWbdyKtCLAC",
+    "purpose": "batch",
+    "filename": "batch.jsonl",
+    "bytes": 343,
+    "created_at": 1792628903,
+    "expires_at": 1795220903,
+    "status": "processed",
+    "status_details": null
+   }
+  }
+ ]
+}

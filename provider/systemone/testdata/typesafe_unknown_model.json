@@ -1,0 +1,38 @@
+{
+ "source": "models/cassettes/test_decision_instrumentation/test_api_error",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.typesafe.ai/v1/systemone",
+   "status": 400,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "model": "jev-does-not-exist",
+    "questions": {
+     "priority": {
+      "criteria": {
+       "low": null,
+       "normal": null,
+       "urgent": null
+      },
+      "instructions": {
+       "field": "priority",
+       "goal": "Triage an incoming support ticket.",
+       "question": "How quickly does this ticket need a response?"
+      },
+      "type": "choice"
+     }
+    },
+    "state": "The export button does nothing when I click it."
+   },
+   "response": {
+    "detail": {
+     "error_type": "api_usage_error",
+     "message": "Unknown model: jev-does-not-exist"
+    }
+   }
+  }
+ ]
+}

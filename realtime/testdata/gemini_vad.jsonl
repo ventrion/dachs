@@ -1,0 +1,44 @@
+{"sent":{"setup":{"model":"models/gemini-2.5-flash-native-audio-preview-09-2025","generationConfig":{"responseModalities":["AUDIO"]},"systemInstruction":{"parts":[{"text":"Reply in a few words."}],"role":"user"},"inputAudioTranscription":{},"outputAudioTranscription":{}}}}
+{"received":{"setupComplete":{}}}
+{"sent":{"realtime_input":{"audio":{"data":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA","mime_type":"audio/pcm;rate=16000"}}}}
+{"received":{"serverContent":{"inputTranscription":{"text":" Hello"}}}}
+{"received":{"serverContent":{"inputTranscription":{"text":","}}}}
+{"received":{"serverContent":{"inputTranscription":{"text":" my"}}}}
+{"received":{"serverContent":{"inputTranscription":{"text":" name"}}}}
+{"received":{"serverContent":{"inputTranscription":{"text":" is Marcelo."}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"text":"**Offering a Friendly Greeting**\n\nI've decided to begin with a welcoming introduction, and will share my name. It feels like the right approach, given the straightforward nature of the user's initial communication. I want to establish a positive connection from the outset.\n\n\n","thought":true}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":"Hi Marcelo,"}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" I'm"}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"BgACAAAA//8BAP///f/5//f/9//8/wAAAwAEAAUABwAI"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AAAAAAEAAQABAAAAAAD////////8///////+/wAA/v//"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"//8AAAEAAQABAAAAAgABAAEA/P/9//3//v8AAAAAAAD+"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AQD///////8AAP3////+/////v////7//v////7////+"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AwAFAAQABAAEAAMABAADAAMAAgD9/wAAAQAAAP//////"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"/P/9//3//f/8//3//v/+////AAD///3//f/9//7//v//"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AAD///v//f/9//f/9v/0/+//7//w/+//7//x//T/9v/0"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"4//q/+//8f/1/wgACQAYABMAEwAKAAcA+v/r//P/7//y"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"bhWiHqUb9RO4ChIFTwNRBpALnxLxFvYaZyDzJLIm8iWw"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"ExYUHZ0eUyK2I9Mi8h/vGpgS2AtmBjQF2AU9BrIHuwcT"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Ovu5/WMAIwOQBe0HdArODC0PSREmE7YUIhafF+wYYBpp"}}]}}}}
+{"received":{"serverContent":{"outputTranscription":{"text":" Gemini."}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"Ew1nC2kJkAdXBTwD6wCB/m78Nfqc91X1/fLL8PDuPO1q"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"ERPUGr35PeeiATcD0wjJDpz1Mfj0CJ0GBfka/mX9iwia"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"g/VB8zH0RfBn7Ynov+Sg43nj5t7A10fNdcsgz1zWGtkO"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"jh2WGn0XPhnBFxYXug8qB039tvjh8szxhetV6kzpuO4k"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"LRG6ERMSJRI8EhESEhLZEb8RphElEY0Q/A8wDz0OLQ3k"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"aAQtBy4KVAz6DScPZBDhEd8TkRXaFqEXOBhXGZca/Bv5"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"DBPpFjcVwRQbEe4Ofw2bDmkMYA34Cp0Mfw7OEIgSZRM9"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"iv3G/X39kv00/uX+yf6A/Vf82vup+/L61fmJ+O73Fvgy"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"p/kC+GT2uvVS9hL3jfgG+qf7v/zj/QD/CwDEAJkBfgFl"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"zfr4+rX6ofqy+l/6Xfqh+rz7YvxA/cH9WP0c/cP8vvyB"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"9wG0AW0BMAGvAXEBCwGlAMH/bf+j/6b/3wB1AucD9QRf"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"mgDn/z7/mf/w/+b/3v+9//v+uv9VADYA2gAYAH3/yP60"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"tvv1+hr6wPmO+W/6yfqM+s/52/g7+Hj48/hS+WT5kflG"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"+v/i/8f/vf/Z/+3/6P/s/9r/6f/5//b/+f/5//v/BQAC"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"/f8BAP7////8//j//v8FAAkA/P8DAAQAAwAFAAcACgAL"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AwAEAAUABgAHAAkABgAMAAoADwAOAAYACQAMAA4ADQAQ"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AgACAP//BAADAAAAAAADAAgABwAEAAgACQAIAAgABwAJ"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"AwAEAAYABwAJAAkABwAHAAgA+//6/wEA/f///wEAAQAE"}}]}}}}
+{"received":{"serverContent":{"modelTurn":{"parts":[{"inlineData":{"mimeType":"audio/pcm;rate=24000","data":"6//s//H/9v/2//n/+f/4//3///8JABEAFgAYABYAGwAY"}}]}}}}
+{"received":{"serverContent":{"generationComplete":true}}}
+{"received":{"serverContent":{"turnComplete":true},"usageMetadata":{"promptTokenCount":1198,"responseTokenCount":54,"totalTokenCount":1252,"promptTokensDetails":[{"modality":"TEXT","tokenCount":1197},{"modality":"AUDIO","tokenCount":1}],"responseTokensDetails":[{"modality":"AUDIO","tokenCount":54}],"thoughtsTokenCount":24}}}

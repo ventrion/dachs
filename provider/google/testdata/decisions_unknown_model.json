@@ -1,0 +1,29 @@
+{
+ "source": "models/cassettes/test_google_decisions/test_unknown_model",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://generativelanguage.googleapis.com/v1beta/decisions",
+   "status": 404,
+   "header": {
+    "content-type": "application/json; charset=UTF-8"
+   },
+   "request": {
+    "model": "gemini-decision-0",
+    "input": "Server is down",
+    "questions": {
+     "q0": {
+      "type": "noul",
+      "instructions": "Urgent?"
+     }
+    }
+   },
+   "response": {
+    "error": {
+     "message": "Requested model not found. See https://ai.google.dev/gemini-api/docs/models for a list of available models.",
+     "code": "not_found"
+    }
+   }
+  }
+ ]
+}

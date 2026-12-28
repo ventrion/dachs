@@ -1,0 +1,64 @@
+{
+ "source": "cassettes/test_transcription_providers/test_fishaudio_transcribe_2_pro_vcr",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.fish.audio/v1/asr",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "audio": "audio.mp3 (audio/mpeg)",
+    "language": "en",
+    "ignore_timestamps": "false",
+    "diarize": "true",
+    "tag_audio_events": "true",
+    "text_format": "written",
+    "verbatim": "false",
+    "keyterms": "Marcelo"
+   },
+   "response": {
+    "duration": 4.488,
+    "language_code": "en",
+    "request_id": "9f294e12-eb5d-43ea-aece-20e1d9233c0b",
+    "segments": [
+     {
+      "end": 2.16,
+      "start": 1.68,
+      "text": "Hello"
+     },
+     {
+      "end": 2.56,
+      "start": 2.32,
+      "text": "my"
+     },
+     {
+      "end": 3.12,
+      "start": 2.56,
+      "text": "name"
+     },
+     {
+      "end": 3.44,
+      "start": 3.2,
+      "text": "is"
+     },
+     {
+      "end": 4.0,
+      "start": 3.44,
+      "text": "Marcelo"
+     }
+    ],
+    "speaker_turns": [
+     {
+      "end": 4.0,
+      "speaker": "speaker:0",
+      "start": 1.68,
+      "text": "Hello, my name is Marcelo."
+     }
+    ],
+    "text": "Hello, my name is Marcelo."
+   }
+  }
+ ]
+}

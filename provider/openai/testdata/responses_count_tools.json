@@ -1,0 +1,44 @@
+{
+ "source": "models/cassettes/test_openai_responses/test_responses_count_tokens_with_tools",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://api.openai.com/v1/responses/input_tokens",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "input": [
+     {
+      "content": "What is the weather in Paris?",
+      "role": "user"
+     }
+    ],
+    "model": "gpt-4.1-mini",
+    "tool_choice": "required",
+    "tools": [
+     {
+      "description": "Get the weather for a location",
+      "name": "get_weather",
+      "parameters": {
+       "additionalProperties": false,
+       "properties": {
+        "location": {
+         "type": "string"
+        }
+       },
+       "type": "object"
+      },
+      "strict": false,
+      "type": "function"
+     }
+    ]
+   },
+   "response": {
+    "input_tokens": 51,
+    "object": "response.input_tokens"
+   }
+  }
+ ]
+}

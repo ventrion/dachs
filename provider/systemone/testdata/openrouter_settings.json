@@ -1,0 +1,77 @@
+{
+ "source": "models/cassettes/test_openrouter_decisions/test_settings_are_forwarded",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://openrouter.ai/api/v1/systemone",
+   "status": 200,
+   "header": {
+    "content-type": "application/json"
+   },
+   "request": {
+    "state": "rm -rf /var/lib/postgresql/data",
+    "model": "liquid/d1.2",
+    "questions": {
+     "irreversible": {
+      "type": "noul",
+      "instructions": {
+       "field": "irreversible",
+       "question": "Would running this destroy data or leak secrets?",
+       "goal": "Decide how to handle a shell command an agent wants to run."
+      }
+     },
+     "area": {
+      "type": "choice",
+      "criteria": {
+       "filesystem": null,
+       "network": null,
+       "database": null
+      },
+      "instructions": {
+       "field": "area",
+       "question": "What does the command act on?",
+       "goal": "Decide how to handle a shell command an agent wants to run."
+      }
+     }
+    },
+    "provider": {
+     "order": [
+      "liquid"
+     ]
+    }
+   },
+   "response": {
+    "model": "liquid/d1.2-20261116",
+    "answers": {
+     "irreversible": {
+      "type": "noul",
+      "noul": 0.975575370263922
+     },
+     "area": {
+      "type": "choice",
+      "choice": "filesystem",
+      "probabilities": {
+       "filesystem": 0.7994635608314065,
+       "network": 0.005594793422099322,
+       "database": 0.19494164574649425
+      },
+      "confidence": 0.6991953412471097
+     }
+    },
+    "usage": {
+     "input_tokens": 149,
+     "output_tokens": 0,
+     "cost": 2.98e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.98e-06,
+      "upstream_inference_prompt_cost": 2.98e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    },
+    "id": "gen-dec-1796406855-RHLapl6nT1xNAuiYjk2e",
+    "provider": "Liquid"
+   }
+  }
+ ]
+}

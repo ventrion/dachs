@@ -1,0 +1,304 @@
+{
+ "source": "models/bedrock/cassettes/test_strict_tool_calls/test_bedrock_mixed_strict_tool_run",
+ "exchanges": [
+  {
+   "method": "POST",
+   "url": "https://bedrock-runtime.us-east-1.amazonaws.com/model/us.anthropic.claude-sonnet-4-5-20250929-v1%3A0/converse-stream",
+   "status": 200,
+   "header": {
+    "content-type": "application/vnd.amazon.eventstream"
+   },
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "Use the registered tools and respond exactly as `Capital: <city>`."
+       }
+      ]
+     }
+    ],
+    "system": [
+     {
+      "text": "Always call `country_source` first, then call `capital_lookup` with that result before replying."
+     }
+    ],
+    "inferenceConfig": {
+     "maxTokens": 64000
+    },
+    "toolConfig": {
+     "tools": [
+      {
+       "toolSpec": {
+        "name": "country_source",
+        "inputSchema": {
+         "json": {
+          "additionalProperties": false,
+          "properties": {},
+          "type": "object"
+         }
+        },
+        "strict": true
+       }
+      },
+      {
+       "toolSpec": {
+        "name": "capital_lookup",
+        "inputSchema": {
+         "json": {
+          "additionalProperties": false,
+          "properties": {
+           "country": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "country"
+          ],
+          "type": "object"
+         }
+        }
+       }
+      }
+     ],
+     "toolChoice": {
+      "auto": {}
+     }
+    }
+   },
+   "response": "AAAAjgAAAFLukeFCCzpldmVudC10eXBlBwAMbWVzc2FnZVN0YXJ0DTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsicCI6ImFiY2RlZmdoaWprbG1ub3BxIiwicm9sZSI6ImFzc2lzdGFudCJ99FCslQAAANcAAABXq/i4dws6ZXZlbnQtdHlwZQcAEWNvbnRlbnRCbG9ja0RlbHRhDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsiY29udGVudEJsb2NrSW5kZXgiOjAsImRlbHRhIjp7InRleHQiOiJJJ2xsIGhlbHAgeW91IGZpbmQgdGhlIGNhcGl0YWwgY2l0eSJ9LCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXpBIn34r/dRAAAApwAAAFdSKli4CzpldmVudC10eXBlBwARY29udGVudEJsb2NrRGVsdGENOmNvbnRlbnQtdHlwZQcAEGFwcGxpY2F0aW9uL2pzb24NOm1lc3NhZ2UtdHlwZQcABWV2ZW50eyJjb250ZW50QmxvY2tJbmRleCI6MCwiZGVsdGEiOnsidGV4dCI6IiB1c2luZyJ9LCJwIjoiYWJjZGVmZ2gifbVoO4IAAADfAAAAV5uI87YLOmV2ZW50LXR5cGUHABFjb250ZW50QmxvY2tEZWx0YQ06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjowLCJkZWx0YSI6eyJ0ZXh0IjoiIHRoZSBhdmFpbGFibGUgdG9vbHMuIn0sInAiOiJhYmNkZWZnaGlqa2xtbm9wcXJzdHV2d3h5ekFCQ0RFRkdISUpLTE1OT1BRUlNUVVZXIn1kkV7vAAAAkgAAAFZM7F/YCzpldmVudC10eXBlBwAQY29udGVudEJsb2NrU3RvcA06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjowLCJwIjoiYWJjZGVmZ2hpamtsbW4ifT6pYDsAAAEjAAAAV90QnU8LOmV2ZW50LXR5cGUHABFjb250ZW50QmxvY2tTdGFydA06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjoxLCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXpBQkNERUZHSElKS0xNTk9QUVJTVFVWVyIsInN0YXJ0Ijp7InRvb2xVc2UiOnsibmFtZSI6ImNvdW50cnlfc291cmNlIiwidG9vbFVzZUlkIjoidG9vbHVzZV83MkNVTHJURElsQm5PU1BrVmlHdE14IiwidHlwZSI6InRvb2xfdXNlIn19fYDopDsAAADMAAAAV7zIHuQLOmV2ZW50LXR5cGUHABFjb250ZW50QmxvY2tEZWx0YQ06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjoxLCJkZWx0YSI6eyJ0b29sVXNlIjp7ImlucHV0IjoiIn19LCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXpBQkNERUZHSElKS0wifQzXcWgAAACMAAAAVpM8djsLOmV2ZW50LXR5cGUHABBjb250ZW50QmxvY2tTdG9wDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsiY29udGVudEJsb2NrSW5kZXgiOjEsInAiOiJhYmNkZWZnaCJ99gmvWQAAAL4AAABR1rkIfgs6ZXZlbnQtdHlwZQcAC21lc3NhZ2VTdG9wDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsicCI6ImFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6QUJDREVGR0hJSktMTU5PUFFSU1RVVldYWVowMTIzNDU2NzgiLCJzdG9wUmVhc29uIjoidG9vbF91c2Uifd0t/xsAAAEIAAAATg9qK5oLOmV2ZW50LXR5cGUHAAhtZXRhZGF0YQ06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7Im1ldHJpY3MiOnsibGF0ZW5jeU1zIjoyMjk5OX0sInAiOiJhYmNkZWZnaGlqa2xtbm9wcXJzdHV2d3h5ekFCQ0RFRkdISUpLTE1OT1BRUlNUVSIsInVzYWdlIjp7ImlucHV0VG9rZW5zIjo2MjgsIm91dHB1dFRva2VucyI6NTAsInNlcnZlclRvb2xVc2FnZSI6e30sInRvdGFsVG9rZW5zIjo2Nzh9fURrSOo=",
+   "base64": true
+  },
+  {
+   "method": "POST",
+   "url": "https://bedrock-runtime.us-east-1.amazonaws.com/model/us.anthropic.claude-sonnet-4-5-20250929-v1%3A0/converse-stream",
+   "status": 200,
+   "header": {
+    "content-type": "application/vnd.amazon.eventstream"
+   },
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "Use the registered tools and respond exactly as `Capital: <city>`."
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "text": "I'll help you find the capital city using the available tools."
+       },
+       {
+        "toolUse": {
+         "toolUseId": "tooluse_72CULrTDIlBnOSPkViGtMx",
+         "name": "country_source",
+         "input": {}
+        }
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "toolResult": {
+         "toolUseId": "tooluse_72CULrTDIlBnOSPkViGtMx",
+         "content": [
+          {
+           "text": "Japan"
+          }
+         ],
+         "status": "success"
+        }
+       }
+      ]
+     }
+    ],
+    "system": [
+     {
+      "text": "Always call `country_source` first, then call `capital_lookup` with that result before replying."
+     }
+    ],
+    "inferenceConfig": {
+     "maxTokens": 64000
+    },
+    "toolConfig": {
+     "tools": [
+      {
+       "toolSpec": {
+        "name": "country_source",
+        "inputSchema": {
+         "json": {
+          "additionalProperties": false,
+          "properties": {},
+          "type": "object"
+         }
+        },
+        "strict": true
+       }
+      },
+      {
+       "toolSpec": {
+        "name": "capital_lookup",
+        "inputSchema": {
+         "json": {
+          "additionalProperties": false,
+          "properties": {
+           "country": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "country"
+          ],
+          "type": "object"
+         }
+        }
+       }
+      }
+     ],
+     "toolChoice": {
+      "auto": {}
+     }
+    }
+   },
+   "response": "AAAAkQAAAFIMIeERCzpldmVudC10eXBlBwAMbWVzc2FnZVN0YXJ0DTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsicCI6ImFiY2RlZmdoaWprbG1ub3BxcnN0Iiwicm9sZSI6ImFzc2lzdGFudCJ9vw+WSAAAAPYAAABXV1m+wws6ZXZlbnQtdHlwZQcAEWNvbnRlbnRCbG9ja1N0YXJ0DTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsiY29udGVudEJsb2NrSW5kZXgiOjAsInAiOiJhYmNkIiwic3RhcnQiOnsidG9vbFVzZSI6eyJuYW1lIjoiY2FwaXRhbF9sb29rdXAiLCJ0b29sVXNlSWQiOiJ0b29sdXNlX2s2RWpTUDg5akZOdUY2STgzSlB3dTUiLCJ0eXBlIjoidG9vbF91c2UifX195gMlfAAAAMkAAABXdCiRlAs6ZXZlbnQtdHlwZQcAEWNvbnRlbnRCbG9ja0RlbHRhDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsiY29udGVudEJsb2NrSW5kZXgiOjAsImRlbHRhIjp7InRvb2xVc2UiOnsiaW5wdXQiOiIifX0sInAiOiJhYmNkZWZnaGlqa2xtbm9wcXJzdHV2d3h5ekFCQ0RFRkdISSJ9l8OlbAAAAN8AAABXm4jztgs6ZXZlbnQtdHlwZQcAEWNvbnRlbnRCbG9ja0RlbHRhDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsiY29udGVudEJsb2NrSW5kZXgiOjAsImRlbHRhIjp7InRvb2xVc2UiOnsiaW5wdXQiOiJ7XCJjb3VudHJ5XCI6In19LCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXpBQkNERUZHSElKS0xNTk9QUVIifSjchmEAAADAAAAAV3k48+ULOmV2ZW50LXR5cGUHABFjb250ZW50QmxvY2tEZWx0YQ06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjowLCJkZWx0YSI6eyJ0b29sVXNlIjp7ImlucHV0IjoiIFwiIn19LCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dncifSZhXi4AAAC8AAAAV0Ua/isLOmV2ZW50LXR5cGUHABFjb250ZW50QmxvY2tEZWx0YQ06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjowLCJkZWx0YSI6eyJ0b29sVXNlIjp7ImlucHV0IjoiSmFwYW5cIn0ifX0sInAiOiJhYmNkZWZnaGlqa2xtbiJ9qAUYwAAAAJUAAABW/syDyAs6ZXZlbnQtdHlwZQcAEGNvbnRlbnRCbG9ja1N0b3ANOmNvbnRlbnQtdHlwZQcAEGFwcGxpY2F0aW9uL2pzb24NOm1lc3NhZ2UtdHlwZQcABWV2ZW50eyJjb250ZW50QmxvY2tJbmRleCI6MCwicCI6ImFiY2RlZmdoaWprbG1ub3BxIn2NwpVtAAAAugAAAFEjOa6+CzpldmVudC10eXBlBwALbWVzc2FnZVN0b3ANOmNvbnRlbnQtdHlwZQcAEGFwcGxpY2F0aW9uL2pzb24NOm1lc3NhZ2UtdHlwZQcABWV2ZW50eyJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXpBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWjAxMjM0Iiwic3RvcFJlYXNvbiI6InRvb2xfdXNlIn1EJTjaAAABDAAAAE766o1aCzpldmVudC10eXBlBwAIbWV0YWRhdGENOmNvbnRlbnQtdHlwZQcAEGFwcGxpY2F0aW9uL2pzb24NOm1lc3NhZ2UtdHlwZQcABWV2ZW50eyJtZXRyaWNzIjp7ImxhdGVuY3lNcyI6MTcwM30sInAiOiJhYmNkZWZnaGlqa2xtbm9wcXJzdHV2d3h5ekFCQ0RFRkdISUpLTE1OT1BRUlNUVVZXWFlaIiwidXNhZ2UiOnsiaW5wdXRUb2tlbnMiOjY5MSwib3V0cHV0VG9rZW5zIjo1Mywic2VydmVyVG9vbFVzYWdlIjp7fSwidG90YWxUb2tlbnMiOjc0NH19UbpKnw==",
+   "base64": true
+  },
+  {
+   "method": "POST",
+   "url": "https://bedrock-runtime.us-east-1.amazonaws.com/model/us.anthropic.claude-sonnet-4-5-20250929-v1%3A0/converse-stream",
+   "status": 200,
+   "header": {
+    "content-type": "application/vnd.amazon.eventstream"
+   },
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": [
+       {
+        "text": "Use the registered tools and respond exactly as `Capital: <city>`."
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "text": "I'll help you find the capital city using the available tools."
+       },
+       {
+        "toolUse": {
+         "toolUseId": "tooluse_72CULrTDIlBnOSPkViGtMx",
+         "name": "country_source",
+         "input": {}
+        }
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "toolResult": {
+         "toolUseId": "tooluse_72CULrTDIlBnOSPkViGtMx",
+         "content": [
+          {
+           "text": "Japan"
+          }
+         ],
+         "status": "success"
+        }
+       }
+      ]
+     },
+     {
+      "role": "assistant",
+      "content": [
+       {
+        "toolUse": {
+         "toolUseId": "tooluse_k6EjSP89jFNuF6I83JPwu5",
+         "name": "capital_lookup",
+         "input": {
+          "country": "Japan"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "role": "user",
+      "content": [
+       {
+        "toolResult": {
+         "toolUseId": "tooluse_k6EjSP89jFNuF6I83JPwu5",
+         "content": [
+          {
+           "text": "Tokyo"
+          }
+         ],
+         "status": "success"
+        }
+       }
+      ]
+     }
+    ],
+    "system": [
+     {
+      "text": "Always call `country_source` first, then call `capital_lookup` with that result before replying."
+     }
+    ],
+    "inferenceConfig": {
+     "maxTokens": 64000
+    },
+    "toolConfig": {
+     "tools": [
+      {
+       "toolSpec": {
+        "name": "country_source",
+        "inputSchema": {
+         "json": {
+          "additionalProperties": false,
+          "properties": {},
+          "type": "object"
+         }
+        },
+        "strict": true
+       }
+      },
+      {
+       "toolSpec": {
+        "name": "capital_lookup",
+        "inputSchema": {
+         "json": {
+          "additionalProperties": false,
+          "properties": {
+           "country": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "country"
+          ],
+          "type": "object"
+         }
+        }
+       }
+      }
+     ],
+     "toolChoice": {
+      "auto": {}
+     }
+    }
+   },
+   "response": "AAAAiAAAAFJh0RTiCzpldmVudC10eXBlBwAMbWVzc2FnZVN0YXJ0DTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsicCI6ImFiY2RlZmdoaWprIiwicm9sZSI6ImFzc2lzdGFudCJ9t/VqyQAAAMQAAABXjLhVJQs6ZXZlbnQtdHlwZQcAEWNvbnRlbnRCbG9ja0RlbHRhDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsiY29udGVudEJsb2NrSW5kZXgiOjAsImRlbHRhIjp7InRleHQiOiJDYXBpdGFsIn0sInAiOiJhYmNkZWZnaGlqa2xtbm9wcXJzdHV2d3h5ekFCQ0RFRkdISUoifd9ZqdYAAADIAAAAV0lIuCQLOmV2ZW50LXR5cGUHABFjb250ZW50QmxvY2tEZWx0YQ06Y29udGVudC10eXBlBwAQYXBwbGljYXRpb24vanNvbg06bWVzc2FnZS10eXBlBwAFZXZlbnR7ImNvbnRlbnRCbG9ja0luZGV4IjowLCJkZWx0YSI6eyJ0ZXh0IjoiOiBUb2t5byJ9LCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXpBQkNERUZHSElKS0xNTiJ9Q/ADpwAAAJYAAABWuWz5GAs6ZXZlbnQtdHlwZQcAEGNvbnRlbnRCbG9ja1N0b3ANOmNvbnRlbnQtdHlwZQcAEGFwcGxpY2F0aW9uL2pzb24NOm1lc3NhZ2UtdHlwZQcABWV2ZW50eyJjb250ZW50QmxvY2tJbmRleCI6MCwicCI6ImFiY2RlZmdoaWprbG1ub3BxciJ96yPX3AAAALEAAABRVOmfrws6ZXZlbnQtdHlwZQcAC21lc3NhZ2VTdG9wDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsicCI6ImFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6QUJDREVGR0hJSktMTU5PUFFSU1RVViIsInN0b3BSZWFzb24iOiJlbmRfdHVybiJ9xPRxZwAAAQcAAABOjTq8Sws6ZXZlbnQtdHlwZQcACG1ldGFkYXRhDTpjb250ZW50LXR5cGUHABBhcHBsaWNhdGlvbi9qc29uDTptZXNzYWdlLXR5cGUHAAVldmVudHsibWV0cmljcyI6eyJsYXRlbmN5TXMiOjE0OTJ9LCJwIjoiYWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXpBQkNERUZHSElKS0xNTk9QUVJTVFVWIiwidXNhZ2UiOnsiaW5wdXRUb2tlbnMiOjc1Nywib3V0cHV0VG9rZW5zIjo2LCJzZXJ2ZXJUb29sVXNhZ2UiOnt9LCJ0b3RhbFRva2VucyI6NzYzfX2BccPG",
+   "base64": true
+  }
+ ]
+}
