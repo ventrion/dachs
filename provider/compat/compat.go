@@ -16,7 +16,7 @@
 // The services are:
 //
 //	alibaba      Model Studio (Qwen)   ALIBABA_API_KEY or DASHSCOPE_API_KEY
-//	azure        see type Azure        AZURE_OPENAI_API_KEY
+//	azure        see type Azure        AZURE_OPENAI_API_KEY and AZURE_OPENAI_ENDPOINT
 //	cerebras                           CEREBRAS_API_KEY
 //	cloudflare   Workers AI            CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID
 //	crusoe                             CRUSOE_API_KEY
@@ -74,7 +74,7 @@ func init() {
 			}
 			return err
 		}
-		register(name, Service{Name: name}.Client, check)
+		register(name, Service{Name: name}.Client, check, openai.Client.Chat)
 		if name == "cloudflare" {
 			imagegen.Register(name, func(model string) (imagegen.Model, error) {
 				m, err := Service{Name: name}.Images(model)
@@ -82,16 +82,18 @@ func init() {
 			})
 		}
 	}
-	register("azure", Azure{}.Client, func() error {
+	check := func() error {
 		_, err := httpx.Key("", azureKey)
 		return err
-	})
+	}
+	register("azure", Azure{}.Client, check, azureModel)
+	llm.Register("azure-chat", open(Azure{}.Client, check, openai.Client.Chat))
 }
 
 // register makes the models of a service available. Each time one is opened,
 // client reads the address from the environment and check looks for the key.
-func register(name string, client func() (openai.Client, error), check func() error) {
-	llm.Register(name, open(client, check, openai.Client.Chat))
+func register(name string, client func() (openai.Client, error), check func() error, model func(openai.Client, string) llm.Model) {
+	llm.Register(name, open(client, check, model))
 	embedding.Register(name, open(client, check, openai.Client.Embeddings))
 	transcribe.Register(name, open(client, check, openai.Client.Transcription))
 }

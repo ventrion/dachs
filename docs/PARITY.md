@@ -3,8 +3,11 @@
 This compares Dachs with Pydantic AI 2 and its harness, as of December 2026, page
 by page of their documentation. "Pydantic AI" stands for both.
 
-**How far to trust it.** No provider was called with a real key. Connections to
-providers are tested against traffic that the Pydantic AI project has recorded
+**How far to trust it.** With real keys, `internal/live` was run in December 2026
+against Anthropic (Claude Haiku 5.5), Azure OpenAI (GPT-5.6 and GPT-6) and OpenRouter
+(chat, decisions, images, embeddings): tools, typed output, streaming, thinking,
+images, errors. No other provider was called with a real key. Connections to
+providers are otherwise tested against traffic that the Pydantic AI project has recorded
 with the real services, or, where there is none, against servers written after
 the documentation. The column *Checked* says which:
 

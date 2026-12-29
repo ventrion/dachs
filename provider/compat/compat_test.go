@@ -7,6 +7,7 @@ import (
 	"io"
 	"maps"
 	"net/http"
+	"net/http/httptest"
 	"slices"
 	"strings"
 	"testing"
@@ -435,6 +436,35 @@ func TestAzure(t *testing.T) {
 		}
 		if got := web.last.Header.Get(x.header); got != x.secret {
 			t.Errorf("%s: %s is %q", x.url, x.header, got)
+		}
+	}
+}
+
+// The API depends on the model and on the address.
+func TestAzureOpen(t *testing.T) {
+	t.Setenv("AZURE_OPENAI_API_KEY", "secret")
+	for _, x := range []struct{ id, path, version, want string }{
+		{"azure:gpt-6.1-sol", "", "", "/openai/v1/responses"},
+		{"azure:prod", "/openai/v1/", "", "/openai/v1/responses"},
+		{"azure:DeepSeek-V3.2", "", "", "/openai/v1/chat/completions"},
+		{"azure:gpt-6.1-sol", "", "2024-10-21", "/openai/deployments/gpt-6.1-sol/chat/completions"},
+		{"azure-chat:gpt-6.1-sol", "", "", "/openai/v1/chat/completions"},
+	} {
+		var got string
+		srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+			got = r.URL.Path
+			w.WriteHeader(http.StatusBadRequest)
+		}))
+		t.Setenv("AZURE_OPENAI_ENDPOINT", srv.URL+x.path)
+		t.Setenv("OPENAI_API_VERSION", x.version)
+		m, err := llm.Open(x.id)
+		if err != nil {
+			t.Fatal(err)
+		}
+		m.Generate(t.Context(), hello())
+		srv.Close()
+		if got != x.want {
+			t.Errorf("%s: %s, want %s", x.id, got, x.want)
 		}
 	}
 }

@@ -247,6 +247,13 @@ Keep the test data of a package below about 1 MB; skip recordings above 200 KB.
 Forms are recorded with their fields and the names and types of their files, and other
 uploads with their type only.
 
+With keys for the real services, `internal/live` tries them for a few cents. It only
+runs if `DACHS_LIVE` is set:
+
+```sh
+DACHS_LIVE=1 ANTHROPIC_API_KEY=… go test -v ./internal/live
+```
+
 ## Releases
 
 All modules are released together, with the same version:

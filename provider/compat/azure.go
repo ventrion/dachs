@@ -23,7 +23,11 @@ const azureKey = "AZURE_OPENAI_API_KEY"
 // that name, so a deployment should be called like its model.
 //
 //	c, err := compat.Azure{Endpoint: "https://my-resource.openai.azure.com"}.Client()
-//	model := c.Chat("gpt-5.6")
+//	model := c.Responses("gpt-6.1-sol")
+//
+// Use Chat for models that are not by OpenAI. Those by OpenAI refuse tools
+// there while they think, since GPT-5.6. For llm.Open, "azure" chooses between
+// the two by the name, and "azure-chat" is always Chat.
 type Azure struct {
 	// Endpoint is the address of the resource, by default that in the
 	// environment variable AZURE_OPENAI_ENDPOINT. The path /openai/v1 may be
@@ -91,15 +95,28 @@ func (a Azure) Client() (openai.Client, error) {
 	return c, nil
 }
 
+// azureModel uses the Responses API for the models of OpenAI, unless the
+// address is one that does not have it.
+func azureModel(c openai.Client, deployment string) llm.Model {
+	if strings.HasSuffix(c.BaseURL, "/openai/v1") && byOpenAI(normalize(deployment)) {
+		return c.Responses(deployment)
+	}
+	return c.Chat(deployment)
+}
+
 // azureFamilies are the prefixes of deployments that are not taken for a model
 // of OpenAI.
 var azureFamilies = []string{
 	"llama", "meta-", "deepseek", "mistral", "ministral", "magistral", "command", "grok", "kimi", "gpt-oss", "qwen", "glm",
 }
 
+func byOpenAI(name string) bool {
+	return !slices.ContainsFunc(azureFamilies, func(f string) bool { return strings.HasPrefix(name, f) })
+}
+
 func describeAzure(deployment string) (llm.Profile, openai.Quirks) {
 	name := normalize(deployment)
-	if !slices.ContainsFunc(azureFamilies, func(f string) bool { return strings.HasPrefix(name, f) }) {
+	if byOpenAI(name) {
 		if !isOpenAI(name) { // a name such as "prod-chat"
 			name = "gpt-4o"
 		}
