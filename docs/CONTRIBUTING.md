@@ -191,8 +191,8 @@ that adds its abilities, with a separate config type with `json` and
 `description` tags if the one for Go contains functions or models.
 
 A dependency makes a package a nested module with `replace
-github.com/ventrion/dachs => ../..` in its `go.mod`. Tests use `agenttest` models
-and never the network.
+github.com/ventrion/dachs => ../..` in its `go.mod`, and it gets an entry in
+`internal/release.sh`. Tests use `agenttest` models and never the network.
 
 ## Providers
 
@@ -246,3 +246,19 @@ output, thinking with signatures, native tools, images and documents, and errors
 Keep the test data of a package below about 1 MB; skip recordings above 200 KB.
 Forms are recorded with their fields and the names and types of their files, and other
 uploads with their type only.
+
+## Releases
+
+All modules are released together, with the same version:
+
+```sh
+internal/release.sh v0.2.0
+```
+
+sets the version, commits that, installs everything from a copy like a stranger
+would, and makes a tag for each module. It pushes nothing, but prints the command
+that does. Run the tests of all modules before it. A version that was pushed is
+kept by Go's proxy for good: if it has a mistake, release the next one.
+
+`cmd/dachs` has a `go.work` instead of `replace`, because `go install` with a version
+refuses modules that have it.

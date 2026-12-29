@@ -56,6 +56,10 @@ including what is missing and what could not be tried against the real service.
 
 Dachs needs Go 1.27. The core has no dependencies outside the standard library.
 
+```sh
+go get github.com/ventrion/dachs
+```
+
 ```go
 model, err := llm.Open("openai:gpt-5.2") // key from OPENAI_API_KEY
 ```
@@ -132,7 +136,7 @@ m := agenttest.Script(agenttest.Call("weather", `{"city":"Oslo"}`), agenttest.Te
 `cmd/dachs` is a program for the terminal, built from the packages:
 
 ```sh
-go install ./cmd/dachs                      # in a clone of this repository
+go install github.com/ventrion/dachs/cmd/dachs@latest
 dachs -m anthropic:claude-sonnet-5-6        # a chat
 dachs -code                                 # an agent that works in this directory
 dachs -web brave "What is new in Go?"       # with a search on the web
@@ -147,7 +151,10 @@ dachs acp -code                             # the agent of an editor, such as Ze
 
 What needs other modules is a module of its own, so that you only get what you
 use: `mcp`, `otel`, `yaml`, `realtime`, `kit/codemode`, `durable/temporal`,
-`durable/dbos` and `cmd/dachs`.
+`durable/dbos` and `cmd/dachs`. Get them by their path, for example
+`go get github.com/ventrion/dachs/mcp`. They are released together, with the same version.
+
+Before version 1, a new minor version (0.2, 0.3) may change what exists.
 
 ## More
 
@@ -157,3 +164,13 @@ use: `mcp`, `otel`, `yaml`, `realtime`, `kit/codemode`, `durable/temporal`,
   reach your agent
 - [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md): rules and a map for working on it
 - `go doc github.com/ventrion/dachs/agent`: every package has an overview with an example
+
+## Licence
+
+Dachs is under the [Apache License 2.0](LICENSE). Parts made by others are under the
+MIT License, which lies next to them:
+
+- the prices in [`pricing`](pricing/LICENSE.genai-prices), from Pydantic's genai-prices
+- recordings of providers, for tests only, from Pydantic AI
+  ([`internal/replay/LICENSE`](internal/replay/LICENSE), [`realtime/testdata/LICENSE`](realtime/testdata/LICENSE))
+- the tests of [`jsonschema`](jsonschema/testdata/suite/LICENSE), from the JSON Schema Test Suite

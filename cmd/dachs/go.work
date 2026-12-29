@@ -1,0 +1,12 @@
+// Use the other modules of this repository as they are here. In go.mod these lines
+// would keep people from installing the command with go install.
+go 1.27
+
+use .
+
+replace (
+	github.com/ventrion/dachs => ../..
+	github.com/ventrion/dachs/kit/codemode => ../../kit/codemode
+	github.com/ventrion/dachs/mcp => ../../mcp
+	github.com/ventrion/dachs/yaml => ../../yaml
+)

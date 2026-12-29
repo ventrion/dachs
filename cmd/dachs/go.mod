@@ -23,10 +23,3 @@ require (
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
 )
-
-replace (
-	github.com/ventrion/dachs => ../..
-	github.com/ventrion/dachs/kit/codemode => ../../kit/codemode
-	github.com/ventrion/dachs/mcp => ../../mcp
-	github.com/ventrion/dachs/yaml => ../../yaml
-)
