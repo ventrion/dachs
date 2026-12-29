@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/dbos-inc/dbos-transact-golang v1.11.0
-	github.com/ventrion/dachs v0.0.0
+	github.com/ventrion/dachs v0.1.0
 )
 
 require (
