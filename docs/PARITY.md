@@ -142,7 +142,7 @@ in the background.
 
 | Pydantic AI | Dachs | Checked | Limits |
 | --- | --- | --- | --- |
-| Step persistence | `durable.Engine` with any `store.Store` | real (SQLite, PostgreSQL) | MySQL was not tried |
+| Step persistence | `durable.Engine` with any `store.Store` | real (SQLite, PostgreSQL, MySQL) | |
 | Temporal | module `durable/temporal` | its test environment | no server was available. A tool must not start goroutines through the run |
 | DBOS | module `durable/dbos` | real (SQLite, PostgreSQL) | steps inside steps are not recorded |
 | Restate, Hatchet | | | possible through `durable.Backend`; their servers were not available. Restate allows one goroutine only |

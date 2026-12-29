@@ -1,0 +1,130 @@
+name: Test
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash # with pipefail
+
+env:
+  # Leaves failures, skipped tests and the result of each package.
+  QUIET: '^ *(=== |--- PASS)|^PASS$|no test files'
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+          check-latest: true
+          cache-dependency-path: "**/go.sum"
+      - name: Format
+        run: test -z "$(gofmt -l . | tee /dev/stderr)"
+      - name: Vet
+        run: |
+          git ls-files '*go.mod' | while read -r f; do
+            echo "$f"
+            go -C "$(dirname "$f")" vet ./...
+          done
+      - name: Requirements
+        # Not for cmd/dachs: without its go.work it needs what is released.
+        run: |
+          git ls-files '*go.mod' | grep -v '^cmd/' | while read -r f; do
+            echo "$f"
+            go -C "$(dirname "$f")" mod tidy -diff
+          done
+
+  root:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+          check-latest: true
+          cache: false # there are no dependencies
+      - name: Sandbox and container for package workspace
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -qy bubblewrap podman
+          # Ubuntu does not let programs make sandboxes otherwise.
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          podman pull -q docker.io/library/postgres:17-alpine
+      - name: Test
+        run: go test -race -shuffle on -timeout 10m -v ./... 2>&1 | grep -vE "$QUIET"
+
+  modules:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        module:
+          - cmd/dachs
+          - durable/dbos
+          - durable/temporal
+          - kit/codemode
+          - mcp
+          - otel
+          - realtime
+          - yaml
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+          check-latest: true
+          cache-dependency-path: ${{ matrix.module }}/go.sum
+      - name: Sandbox, also for the browser
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -qy bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - name: Test
+        working-directory: ${{ matrix.module }}
+        run: go test -race -shuffle on -timeout 10m -v ./... 2>&1 | grep -vE "$QUIET"
+
+  databases:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_PASSWORD: test
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -h 127.0.0.1" --health-interval 2s --health-retries 30
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: test
+          MYSQL_DATABASE: test
+        ports: ["3306:3306"]
+        options: --health-cmd "mysqladmin ping -h 127.0.0.1 -ptest" --health-interval 2s --health-retries 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+          check-latest: true
+          cache-dependency-path: internal/integration/go.sum
+      - name: Test
+        working-directory: internal/integration
+        env:
+          DACHS_TEST_POSTGRES: postgres://postgres:test@127.0.0.1:5432/postgres?sslmode=disable
+          DACHS_TEST_MYSQL: root:test@tcp(127.0.0.1:3306)/test
+        run: go test -race -timeout 10m -v ./... 2>&1 | grep -vE "$QUIET"

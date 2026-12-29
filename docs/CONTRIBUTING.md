@@ -257,7 +257,8 @@ internal/release.sh v0.2.0
 
 sets the version, commits that, installs everything from a copy like a stranger
 would, and makes a tag for each module. It pushes nothing, but prints the command
-that does. Run the tests of all modules before it. A version that was pushed is
+that does. Run it when the tests of all modules have passed on GitHub
+(`.github/workflows/test.yml`; a new module gets an entry there too). A version that was pushed is
 kept by Go's proxy for good: if it has a mistake, release the next one.
 
 `cmd/dachs` has a `go.work` instead of `replace`, because `go install` with a version
