@@ -134,5 +134,7 @@ Temporal or Starlark, comes from its authors and is in a module of its own.
   bubblewrap, containers, the MCP SDK.
 - **`testing/synctest`** for everything with time, so that a week takes no time.
 
-Not tested: anything against a live provider, since no keys were used. [PARITY.md](PARITY.md)
-says where that matters most.
+- **Real keys** (`internal/live`) for Anthropic, Azure OpenAI and OpenRouter, run by hand.
+
+No other provider was tried with a real key. [PARITY.md](PARITY.md) says how each one
+was checked.
