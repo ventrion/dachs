@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Dachs: AI agents in Go</title>
+<meta name="description" content="Dachs is a framework for AI agents in Go: typed output, tools, approvals and durable runs for many models, on nothing but the standard library.">
+<meta property="og:title" content="Dachs: AI agents that are just Go">
+<meta property="og:description" content="Typed output, tools, approvals and durable runs for many models, on nothing but the standard library.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#a9d8c6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M10 20C10 6 54 6 54 20c0 18-10 38-22 38S10 38 10 20z' fill='%23fffdf4'/%3E%3Cpath d='M15 13c7-3 12 0 12 8 0 12-3 20-5 26C14 39 9 24 15 13zM49 13c-7-3-12 0-12 8 0 12 3 20 5 26 8-8 13-23 7-34z' fill='%2317191a'/%3E%3Cellipse cx='32' cy='53' rx='7' ry='5' fill='%2317191a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band sky">
+  <nav aria-label="Main">
+    <a class="logo" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#face"/></svg>Dachs</a>
+    <span><a href="#sett">Inside</a><a href="#proof">Tested</a><a href="https://pkg.go.dev/github.com/ventrion/dachs">Reference</a><a href="https://github.com/ventrion/dachs">GitHub</a></span>
+  </nav>
+  <div class="hero" id="top">
+    <div class="pitch">
+      <h1>AI agents that are just Go</h1>
+      <p>Tools are functions. Answers are structs. Streams are iterators. Waiting for a person is an error value. And under all of it there is nothing but the standard library.</p>
+      <div class="cmd"><code id="get">go get github.com/ventrion/dachs</code><button type="button" data-copy="get">Copy</button></div>
+      <p class="links"><a class="go" href="https://github.com/ventrion/dachs#readme">Read the introduction</a><a href="https://github.com/ventrion/dachs/tree/master/examples">See the examples</a></p>
+    </div>
+  </div>
+  <svg class="scene" viewBox="0 0 1440 620" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="A badger looks out of its sett on a hill in the morning">
+    <defs>
+      <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6cf"/><stop offset="1" stop-color="#ffd98a"/></linearGradient>
+      <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d9b45"/><stop offset="1" stop-color="#2f6b35"/></linearGradient>
+      <linearGradient id="fur" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b8d88"/><stop offset="1" stop-color="#5c605e"/></linearGradient>
+      <clipPath id="hole"><path d="M790 0H1360V560C1340 600 830 600 806 560Z"/></clipPath>
+      <symbol id="face" viewBox="0 0 64 64"><path d="M10 20C10 6 54 6 54 20c0 18-10 38-22 38S10 38 10 20z" fill="#fffdf4"/><path d="M15 13c7-3 12 0 12 8 0 12-3 20-5 26C14 39 9 24 15 13zM49 13c-7-3-12 0-12 8 0 12 3 20 5 26 8-8 13-23 7-34z" fill="#17191a"/><ellipse cx="32" cy="53" rx="7" ry="5" fill="#17191a"/></symbol>
+    </defs>
+    <circle cx="1230" cy="190" r="120" fill="url(#sun)"/>
+    <path d="M0 400C240 320 420 380 640 350S1100 250 1440 330V620H0Z" fill="#8cc3a0"/>
+    <path d="M0 460C260 400 470 450 700 420S1180 340 1440 400V620H0Z" fill="#69a977"/>
+    <g fill="#4d8f63" transform="translate(-40 62)"><path d="M640 432l34-120 34 120zM700 428l26-92 26 92zM560 440l24-80 24 80z"/></g>
+    <path d="M0 540C300 500 560 520 760 470C900 432 1240 420 1440 480V620H0Z" fill="url(#hill)"/>
+    <!-- the mouth of the sett -->
+    <path d="M786 600C776 470 900 408 1078 408S1384 468 1372 600Z" fill="#6b3f24"/>
+    <path d="M826 600C822 494 930 444 1078 444S1336 494 1332 600Z" fill="#24140d"/>
+    <g clip-path="url(#hole)">
+      <path d="M900 640C880 470 940 380 1078 380S1276 470 1256 640Z" fill="url(#fur)"/>
+      <path d="M1140 392C1230 420 1270 520 1256 640H1180C1200 540 1190 460 1140 392Z" fill="#474b4a"/>
+      <!-- ears -->
+      <ellipse cx="972" cy="236" rx="38" ry="40" fill="#17191a"/><ellipse cx="1184" cy="236" rx="38" ry="40" fill="#17191a"/>
+      <path d="M940 224c4-26 50-30 60-6-18-6-40-6-60 6zM1216 224c-4-26-50-30-60-6 18-6 40-6 60 6z" fill="#fffdf4"/>
+      <!-- head -->
+      <path d="M938 300C938 176 1218 176 1218 300C1218 400 1150 540 1078 540S938 400 938 300Z" fill="#fffdf4"/>
+      <path d="M1150 214C1200 232 1218 262 1218 300C1218 400 1150 540 1078 540C1140 500 1196 330 1150 214Z" fill="#dfe3da"/>
+      <path d="M966 238C1008 206 1050 224 1050 282C1050 366 1034 430 1018 476C962 412 930 300 966 238Z" fill="#17191a"/>
+      <path d="M1190 238C1148 206 1106 224 1106 282C1106 366 1122 430 1138 476C1194 412 1226 300 1190 238Z" fill="#17191a"/>
+      <g class="eyes"><circle cx="1010" cy="336" r="13" fill="#5a3a22"/><circle cx="1146" cy="336" r="13" fill="#5a3a22"/><circle cx="1010" cy="336" r="8" fill="#000"/><circle cx="1146" cy="336" r="8" fill="#000"/><circle cx="1015" cy="331" r="4" fill="#fff"/><circle cx="1151" cy="331" r="4" fill="#fff"/></g>
+      <path d="M1036 494C1036 470 1120 470 1120 494C1120 516 1096 532 1078 532S1036 516 1036 494Z" fill="#17191a"/><path d="M1052 488c8-8 24-9 32-6-6 8-22 12-32 6z" fill="#6d7371"/>
+    </g>
+    <!-- paws on the edge -->
+    <g fill="#17191a"><path d="M886 592C880 540 910 524 944 528S996 554 990 592ZM1166 592C1160 554 1180 532 1212 528S1276 540 1270 592Z"/></g>
+    <g stroke="#e8dcc0" stroke-width="7" stroke-linecap="round"><path d="M908 566v24M935 562v28M962 566v24M1194 566v24M1221 562v28M1248 566v24"/></g>
+    <path d="M0 596C300 566 620 602 800 592S1260 600 1440 580V620H0Z" fill="#6b3f24"/>
+    <g fill="#77b552"><path d="M770 560l8-44 10 42 14-34 2 44zM1376 566l4-40 12 38 16-32-4 44zM420 566l6-34 10 32 12-26 2 32zM120 580l6-34 10 32 12-26 2 32z"/></g>
+  </svg>
+</header>
+
+<main>
+<section class="band soil">
+  <div class="two">
+    <div>
+      <h2>Ask for a struct, get a struct</h2>
+      <p>The model sees a schema made from your types. If it gets the arguments or the answer wrong, it is told why and tries again. What you receive has passed the check, or you have an error.</p>
+      <p>There is no plugin interface to learn. Memory, limits, guardrails, tracing and whole coding agents are all the same thing: an option.</p>
+      <figure class="out"><figcaption>What Claude Haiku 5.5 answered</figcaption>
+<pre>Rome. Rome is 13°C, so wear a light jacket or
+sweater over long sleeves and bring layers for
+cooler evenings, since Oslo is at -4°C.
+<i>(1527 input, 223 output tokens, 2 requests)</i></pre></figure>
+    </div>
+<pre class="code"><code>type Comparison struct {
+	Warmest string `json:"warmest"`
+	Advice  string `json:"advice" description:"What to wear"`
+}
+
+model, err := llm.Open("anthropic:claude-haiku-5-5")
+
+a, err := agent.New[Comparison](model,
+	agent.Instructions("Compare the weather in these cities."),
+	agent.Tools(tool.New("weather",
+		"Current weather in a city.", station.Weather)),
+)
+
+res, err := a.Run(ctx, "Oslo and Rome")
+fmt.Println(res.Output.Warmest) // Rome</code></pre>
+  </div>
+</section>
+
+<section class="band clay">
+  <div class="two flip">
+    <div class="demo" id="demo">
+      <p class="say">Delete the logs, please.</p>
+      <div class="ask"><p>May I call <b>delete_file</b> with <b>{"path": "/var/log/app.log"}</b>?</p>
+        <div class="btns"><button type="button" data-d="yes" aria-pressed="false">Approve</button><button type="button" data-d="no" aria-pressed="false">Deny</button></div></div>
+      <ol id="steps" aria-live="polite"></ol>
+      <p class="note">Replayed from the approval example, run with Claude Haiku 5.5. The example only pretends to delete.</p>
+    </div>
+    <div>
+      <h2>It can wait for you. For days, if it must</h2>
+      <p>When a tool needs a person, <code>Run</code> returns <code>*agent.Paused</code>. The half-finished conversation is plain JSON. Store it, shut down, and go on in another process when somebody has decided.</p>
+<pre class="code"><code>if paused, ok := errors.AsType[*agent.Paused](err); ok {
+	data, err := json.Marshal(paused.Conversation)
+	// keep it anywhere
+}
+
+// next Tuesday, on another machine
+res, err = a.Run(ctx, "", agent.Resume(saved, decisions))</code></pre>
+      <p>Durable workflows go further. They survive being killed and never repeat a finished step, with a directory, a database, Temporal or DBOS.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band marl" id="sett">
+  <div class="wide">
+    <h2>A sett with a lot of chambers</h2>
+    <p class="lead">Take only what you need. Every name below leads to the documentation of a package.</p>
+    <div class="sett">
+      <div class="ch"><h3>Agents</h3><p>Typed output, tools, approvals, limits, streaming, history, and agents as tools of other agents.</p><ul><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/agent">agent</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/tool">tool</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/spec">spec</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/agenttest">agenttest</a></li></ul></div>
+      <div class="ch"><h3>Models</h3><p>One interface for many providers, with retries, fallbacks, batches, caching and prices.</p><ul><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/llm">llm</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/provider/anthropic">provider/anthropic</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/provider/openai">provider/openai</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/provider/google">provider/google</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/provider/openrouter">provider/openrouter</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/provider/compat">provider/compat</a></li></ul></div>
+      <div class="ch"><h3>Coding and shell</h3><p>An agent that works on files, in a sandbox, a container or over SSH.</p><ul><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/coder">kit/coder</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/files">kit/files</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/shell">kit/shell</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/workspace">workspace</a></li></ul></div>
+      <div class="ch"><h3>Safety</h3><p>Permissions, budgets, and guards against injected instructions.</p><ul><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/permit">kit/permit</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/guard">kit/guard</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/limits">kit/limits</a></li></ul></div>
+      <div class="ch"><h3>Memory and planning</h3><p>Notes, skills, plans, teams, and long conversations made short.</p><ul><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/memory">kit/memory</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/skills">kit/skills</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/plan">kit/plan</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/team">kit/team</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/compact">kit/compact</a></li></ul></div>
+      <div class="ch"><h3>Runs that survive</h3><p>Workflows that go on after a crash, and typed graphs.</p><ul><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/durable">durable</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/durable/temporal">durable/temporal</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/durable/dbos">durable/dbos</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/graph">graph</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/store">store</a></li></ul></div>
+      <div class="ch"><h3>Voice and more</h3><p>Conversations by voice, images, transcripts, embeddings, decisions.</p><ul><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/realtime">realtime</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/imagegen">imagegen</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/transcribe">transcribe</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/embedding">embedding</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/decision">decision</a></li></ul></div>
+      <div class="ch"><h3>Open to others</h3><p>MCP both ways, agent to agent, editors, chat pages, and the web.</p><ul><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/mcp">mcp</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/a2a">a2a</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/acp">acp</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/ui/web">ui/web</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/ui/agui">ui/agui</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/web">kit/web</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/kit/browser">kit/browser</a></li></ul></div>
+      <div class="ch"><h3>Knowing it works</h3><p>Measure agents, compare them, and trace every step with OpenTelemetry.</p><ul><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/evals">evals</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/otel">otel</a></li><li><a href="https://pkg.go.dev/github.com/ventrion/dachs/runlog">runlog</a></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band slate">
+  <div class="wide">
+    <h2>It feels like Go because it is</h2>
+    <div class="three">
+      <div><h3>Range over an answer</h3><p>No callbacks and no channels to drain.</p>
+<pre class="code"><code>s := a.Stream(ctx, "Tell me a story")
+for text := range s.Text() {
+	fmt.Print(text)
+}
+res, err := s.Result()</code></pre></div>
+      <div><h3>Errors talk to the model</h3><p>Return one from a tool, and the model corrects itself.</p>
+<pre class="code"><code>return 0, llm.Retryf(
+	"no station in %q; try Oslo or Rome",
+	in.City,
+)</code></pre></div>
+      <div><h3>Test without a network</h3><p>A scripted model says what you tell it to.</p>
+<pre class="code"><code>m := agenttest.Script(
+	agenttest.Call("weather",
+		`{"city":"Oslo"}`),
+	agenttest.Text("Cold."),
+)</code></pre></div>
+    </div>
+  </div>
+</section>
+
+<section class="band deep" id="proof">
+  <div class="wide">
+    <h2>We tell you what we checked</h2>
+    <p class="lead">Anyone can list thirty providers. Dachs also says how each one was tested, and what is missing.</p>
+    <dl class="nums"><div><dt>test functions, run on every push with the race detector</dt><dd>1,300+</dd></div><div><dt>modules, so you only download what you use</dt><dd>10</dd></div><div><dt>dependencies of the core</dt><dd>0</dd></div></dl>
+    <div class="levels">
+      <div><h3>With real keys</h3><p>Anthropic, Azure OpenAI, OpenRouter</p></div>
+      <div><h3>Against recorded traffic</h3><p>OpenAI, Google Gemini, Amazon Bedrock, Mistral, Groq, Cohere, and realtime voice by OpenAI, Azure, Gemini, xAI and ElevenLabs</p></div>
+      <div><h3>Only against test servers</h3><p>xAI chat, Claude on Vertex and Foundry, and some of the compatible services</p></div>
+    </div>
+    <p><a href="https://github.com/ventrion/dachs/blob/master/docs/PARITY.md">The full table, gaps included</a>, compares Dachs with Pydantic AI feature by feature. This is version 0.1, so the interface may still change.</p>
+  </div>
+</section>
+</main>
+
+<footer class="band rock">
+  <div class="wide">
+    <h2>Bedrock: the standard library</h2>
+    <p class="lead">You have reached the bottom. Below the core there is nothing else to install, audit or update.</p>
+    <div class="start">
+      <div><h3>In your program</h3><div class="cmd"><code id="get2">go get github.com/ventrion/dachs</code><button type="button" data-copy="get2">Copy</button></div></div>
+      <div><h3>In your terminal</h3><div class="cmd"><code id="ins">go install github.com/ventrion/dachs/cmd/dachs@latest</code><button type="button" data-copy="ins">Copy</button></div></div>
+    </div>
+    <p>Needs Go 1.27. <i>Dachs</i> is German for badger.</p>
+    <p class="foot"><a href="https://github.com/ventrion/dachs">GitHub</a><a href="https://pkg.go.dev/github.com/ventrion/dachs">Reference</a><a href="https://github.com/ventrion/dachs/blob/master/docs/DESIGN.md">Design</a><a href="https://github.com/ventrion/dachs/blob/master/docs/SECURITY.md">Security</a><a href="https://github.com/ventrion/dachs/blob/master/LICENSE">Apache License 2.0</a></p>
+  </div>
+</footer>
+<script src="page.js"></script>
+</body>
+</html>
