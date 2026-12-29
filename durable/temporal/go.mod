@@ -3,7 +3,7 @@ module github.com/ventrion/dachs/durable/temporal
 go 1.27
 
 require (
-	github.com/ventrion/dachs v0.1.0
+	github.com/ventrion/dachs v0.1.1
 	go.temporal.io/api v1.64.6
 	go.temporal.io/sdk v1.53.0
 	google.golang.org/grpc v1.86.0
