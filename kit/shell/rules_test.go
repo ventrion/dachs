@@ -45,7 +45,7 @@ func TestCommandsLikeShell(t *testing.T) {
 	t.Parallel()
 	for _, line := range []string{
 		`a b  "c d" 'e f' g\ h "i\j" "k\"l" 'm\n' o"p"'q'`, `a "" ''`, "a \\\nb", "a b\\\nc", `a "b\
-c"`, "a#b # c d", `a "$" $ 'x$y'`, `a \$x "\$x" "\\"`, "a\tb\t", "a 'x;y' \"x|y\" x\\&y", `a 3 2>&1`, "a \"2\">&1", "a x2>/dev/null y", "a ä 'ö ü'", `a "x'y" 'x"y'`, "a ''#b", "a x\\#y", `a "\a\b\$"`,
+c"`, "a a#b # c d", `a "$" $ 'x$y'`, `a \$x "\$x" "\\"`, "a\tb\t", "a 'x;y' \"x|y\" x\\&y", `a 3 2>&1`, "a \"2\">&1", "a x2>/dev/null y", "a ä 'ö ü'", `a "x'y" 'x"y'`, "a ''#b", "a x\\#y", `a "\a\b\$"`,
 	} {
 		all, err := commands(line)
 		if err != nil || len(all) != 1 {
@@ -59,7 +59,10 @@ c"`, "a#b # c d", `a "$" $ 'x$y'`, `a \$x "\$x" "\\"`, "a\tb\t", "a 'x;y' \"x|y\
 		for _, sh := range []string{"sh", "bash"} {
 			// a prints its arguments to a stream that the line does not redirect.
 			out, err := exec.Command(sh, "-c", "exec 9>&1\na() { printf '%s\\0' \"$@\" >&9; }\n"+line+"\n").Output()
-			if err != nil {
+			if e, ok := errors.AsType[*exec.ExitError](err); ok {
+				t.Errorf("%s: %q: %v %s", sh, line, err, e.Stderr)
+				continue
+			} else if err != nil {
 				t.Skip(err)
 			}
 			if want := strings.TrimSuffix(string(out), "\x00"); want != strings.Join(got, "\x00") {
@@ -101,7 +104,7 @@ func TestCoveredRandom(t *testing.T) {
 				t.Skip(err)
 			}
 			entries, _ := os.ReadDir(dir)
-			wrong := len(out) > 0 && !strings.Contains(string(out), "syntax error") // then nothing runs
+			wrong := len(out) > 0 && !strings.Contains(strings.ToLower(string(out)), "syntax error") // then nothing runs
 			if wrong || strings.Contains(string(out), "not found") || len(entries) != 1 {
 				t.Fatalf("%s: %q: %s %v", sh, line, out, entries)
 			}
