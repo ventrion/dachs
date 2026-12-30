@@ -3,29 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
-<title>Dachs: AI agents in Go</title>
-<meta name="description" content="Dachs is a framework for AI agents in Go: typed output, tools, approvals and durable runs for many models, on nothing but the standard library.">
+<title>Dachs: the Go framework for AI agents, made for coding agents</title>
+<meta name="description" content="Dachs is a framework for AI agents in Go, made for coding agents to write with: typed output, tools, approvals and durable runs for many models, on nothing but the standard library.">
 <meta property="og:title" content="Dachs: AI agents that are just Go">
-<meta property="og:description" content="Typed output, tools, approvals and durable runs for many models, on nothing but the standard library.">
+<meta property="og:description" content="Dachs is a framework for AI agents in Go, made for coding agents to write with: typed output, tools, approvals and durable runs for many models, on nothing but the standard library.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dachs.ventrion.dev/">
 <link rel="canonical" href="https://dachs.ventrion.dev/">
 <meta name="theme-color" content="#a9d8c6">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M10 20C10 6 54 6 54 20c0 18-10 38-22 38S10 38 10 20z' fill='%23fffdf4'/%3E%3Cpath d='M15 13c7-3 12 0 12 8 0 12-3 20-5 26C14 39 9 24 15 13zM49 13c-7-3-12 0-12 8 0 12 3 20 5 26 8-8 13-23 7-34z' fill='%2317191a'/%3E%3Cellipse cx='32' cy='53' rx='7' ry='5' fill='%2317191a'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<link rel="alternate" type="text/markdown" href="agents.md" title="Guide for coding agents">
+<link rel="alternate" type="text/plain" href="llms.txt" title="Overview for language models">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Dachs",
+  "description": "Dachs is a framework for AI agents in Go, made for coding agents to write with: typed output, tools, approvals and durable runs for many models, on nothing but the standard library.",
+  "url": "https://dachs.ventrion.dev/",
+  "codeRepository": "https://github.com/ventrion/dachs",
+  "programmingLanguage": "Go",
+  "runtimePlatform": "Go 1.27",
+  "version": "0.1.1",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "keywords": "AI agents, Go, Golang, LLM, coding agents, tools, MCP, structured output",
+  "softwareHelp": {"@type": "TechArticle", "name": "Guide for coding agents", "url": "https://dachs.ventrion.dev/agents.md"}
+}
+</script>
 </head>
 <body>
 <header class="band sky">
   <nav aria-label="Main">
     <a class="logo" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#face"/></svg>Dachs</a>
-    <span><a href="#sett">Inside</a><a href="#proof">Tested</a><a href="https://pkg.go.dev/github.com/ventrion/dachs">Reference</a><a href="https://github.com/ventrion/dachs">GitHub</a></span>
+    <span><a href="#agents">For agents</a><a href="#sett">Inside</a><a href="#proof">Tested</a><a href="https://pkg.go.dev/github.com/ventrion/dachs">Reference</a><a href="https://github.com/ventrion/dachs">GitHub</a></span>
   </nav>
   <div class="hero" id="top">
     <div class="pitch">
       <h1>AI agents that are just Go</h1>
-      <p>Tools are functions. Answers are structs. Streams are iterators. Waiting for a person is an error value. And under all of it there is nothing but the standard library.</p>
-      <div class="cmd"><code id="get">go get github.com/ventrion/dachs</code><button type="button" data-copy="get">Copy</button></div>
-      <p class="links"><a class="go" href="https://github.com/ventrion/dachs#readme">Read the introduction</a><a href="https://github.com/ventrion/dachs/tree/master/examples">See the examples</a></p>
+      <p>Dachs is a Go framework made for coding agents to write with. Tools are functions, answers are structs, and the core needs nothing but the standard library. Paste this into Claude Code, Codex, Cursor or whichever you use:</p>
+      <div class="cmd prompt"><code id="get">Read https://dachs.ventrion.dev/agents.md and use Dachs to build …</code><button type="button" data-copy="get">Copy</button></div>
+      <p class="links"><a href="agents.md">Read the agent guide</a><a href="https://github.com/ventrion/dachs/tree/master/examples">See the examples</a></p>
     </div>
   </div>
   <svg class="scene" viewBox="0 0 1440 620" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="A badger looks out of its sett on a hill in the morning">
@@ -67,7 +85,28 @@
 </header>
 
 <main>
-<section class="band soil">
+<section class="band soil" id="agents">
+  <div class="two">
+    <div>
+      <h2>Your coding agent writes it. You read it</h2>
+      <p>Dachs is newer than most models' training data, so it doesn't count on being remembered. One guide has what an agent needs: a program and a test to start from, the rules that prevent mistakes, and patterns that compile.</p>
+      <p>Then the usual Go tools take over, and they tell an agent quickly when it is wrong.</p>
+      <p class="links"><a href="agents.md">agents.md, the guide</a><a href="llms.txt">llms.txt, the overview</a></p>
+    </div>
+    <div>
+      <dl class="why">
+        <div><dt>It can look things up</dt><dd>Every package explains itself with an example in <code>go doc</code>, even offline.</dd></div>
+        <div><dt>The compiler catches guesses</dt><dd>Tools, answers and options are typed. An invented name doesn't build.</dd></div>
+        <div><dt>It can test its own work</dt><dd>Scripted models need no key, no network and no money.</dd></div>
+        <div><dt>You keep the last word</dt><dd>Tools that delete, send or pay can wait for your approval.</dd></div>
+      </dl>
+      <h3>Put this in your AGENTS.md or CLAUDE.md</h3>
+      <div class="cmd prompt"><code id="rule">For AI agents in Go, use Dachs (github.com/ventrion/dachs). Read https://dachs.ventrion.dev/agents.md before writing code with it.</code><button type="button" data-copy="rule">Copy</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="band loam">
   <div class="two">
     <div>
       <h2>Ask for a struct, get a struct</h2>
@@ -103,7 +142,7 @@ fmt.Println(res.Output.Warmest) // Rome</code></pre>
       <p class="say">Delete the logs, please.</p>
       <div class="ask"><p>May I call <b>delete_file</b> with <b>{"path": "/var/log/app.log"}</b>?</p>
         <div class="btns"><button type="button" data-d="yes" aria-pressed="false">Approve</button><button type="button" data-d="no" aria-pressed="false">Deny</button></div></div>
-      <ol id="steps" aria-live="polite"></ol>
+      <ol id="steps" aria-live="polite"><li>The run has stopped, and nothing was deleted.</li><li>It is a file now: <code>approval.json</code>.</li><li>It waits for your decision.</li></ol>
       <p class="note">Replayed from the approval example, run with Claude Haiku 5.5. The example only pretends to delete.</p>
     </div>
     <div>
@@ -188,7 +227,7 @@ res, err := s.Result()</code></pre></div>
       <div><h3>In your terminal</h3><div class="cmd"><code id="ins">go install github.com/ventrion/dachs/cmd/dachs@latest</code><button type="button" data-copy="ins">Copy</button></div></div>
     </div>
     <p>Needs Go 1.27. <i>Dachs</i> is German for badger.</p>
-    <p class="foot"><a href="https://github.com/ventrion/dachs">GitHub</a><a href="https://pkg.go.dev/github.com/ventrion/dachs">Reference</a><a href="https://github.com/ventrion/dachs/blob/master/docs/DESIGN.md">Design</a><a href="https://github.com/ventrion/dachs/blob/master/docs/SECURITY.md">Security</a><a href="https://github.com/ventrion/dachs/blob/master/LICENSE">Apache License 2.0</a></p>
+    <p class="foot"><a href="agents.md">Guide for coding agents</a><a href="llms.txt">llms.txt</a><a href="https://github.com/ventrion/dachs">GitHub</a><a href="https://pkg.go.dev/github.com/ventrion/dachs">Reference</a><a href="https://github.com/ventrion/dachs/blob/master/docs/DESIGN.md">Design</a><a href="https://github.com/ventrion/dachs/blob/master/docs/SECURITY.md">Security</a><a href="https://github.com/ventrion/dachs/blob/master/LICENSE">Apache License 2.0</a></p>
   </div>
 </footer>
 <script src="page.js"></script>
