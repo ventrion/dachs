@@ -4,6 +4,12 @@ Dachs is a framework for AI agents in Go. It does what
 [Pydantic AI](https://ai.pydantic.dev) does for Python, but it is designed for
 Go: agents are values, tools are functions, everything else is an option.
 
+[Website](https://dachs.ventrion.dev) ·
+[Guide for coding agents](https://dachs.ventrion.dev/agents.md) ·
+[Reference](https://pkg.go.dev/github.com/ventrion/dachs) ·
+[Releases](https://github.com/ventrion/dachs/releases) ·
+[Security](docs/SECURITY.md)
+
 ```go
 type Forecast struct {
 	Summary string  `json:"summary"`
@@ -45,8 +51,9 @@ gets the arguments or the answer wrong, it is told why and tries again.
 - **MCP** in both directions, **ACP** for code editors, **A2A** for agents
   elsewhere, a **chat page**, the protocols of the Vercel AI SDK and AG-UI, and a
   command line.
-- **Voice** conversations in real time, embeddings, images, and transcription, also
-  with ElevenLabs, Deepgram and Fish Audio.
+- **Voice** conversations in real time with OpenAI, Azure, Gemini, xAI and ElevenLabs.
+- **Embeddings, images and transcription**, the last also with ElevenLabs, Deepgram and
+  Fish Audio.
 - **Evals**, tracing with OpenTelemetry, typed graphs, agents described in YAML.
 
 [docs/PARITY.md](docs/PARITY.md) compares it with Pydantic AI in detail,
@@ -91,6 +98,16 @@ The [examples](examples) are small programs, each with a test:
 | [evals](examples/evals) | measuring and comparing agents |
 | [coder](examples/coder) | a coding agent in a sandbox |
 | [voice](realtime/examples/voice) | a waiter to talk to in the browser |
+
+## With a coding agent
+
+Dachs is newer than what most models have learned. Tell yours where to look, for example in
+the `AGENTS.md` or `CLAUDE.md` of your project:
+
+```
+This project uses Dachs (github.com/ventrion/dachs) for AI agents. Before writing code
+with it, read https://dachs.ventrion.dev/agents.md and look up names with go doc.
+```
 
 ## Five things to know
 

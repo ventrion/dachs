@@ -268,5 +268,10 @@ that does. Run it when the tests of all modules have passed on GitHub
 (`.github/workflows/test.yml`; a new module gets an entry there too). A version that was pushed is
 kept by Go's proxy for good: if it has a mistake, release the next one.
 
+Then publish the release on GitHub. That starts `.github/workflows/public.yml`, which
+installs each module from Go's proxy (`internal/smoke.sh`), and tests the guide on
+[dachs.ventrion.dev](https://dachs.ventrion.dev/agents.md) with the new version. The guide
+fails until it names that version: change it on the branch `gh-pages`, whose README says how.
+
 `cmd/dachs` has a `go.work` instead of `replace`, because `go install` with a version
 refuses modules that have it.
