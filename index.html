@@ -27,7 +27,7 @@
   "codeRepository": "https://github.com/ventrion/dachs",
   "programmingLanguage": "Go",
   "runtimePlatform": "Go 1.27",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "https://www.apache.org/licenses/LICENSE-2.0",
   "keywords": "AI agents, Go, Golang, LLM, coding agents, tools, MCP, structured output",
   "subjectOf": {"@type": "TechArticle", "name": "Guide for coding agents", "url": "https://dachs.ventrion.dev/agents.md"}
@@ -102,7 +102,10 @@
         <div><dt>It can test its own work</dt><dd>Scripted models need no key, no network and no money.</dd></div>
         <div><dt>You keep the last word</dt><dd>Tools that delete, send or pay can wait for your approval.</dd></div>
       </dl>
-      <h3>For the AGENTS.md or CLAUDE.md of a project with Dachs</h3>
+      <h3>Install the skill</h3>
+      <div class="cmd prompt"><code id="skill">gh skill install ventrion/dachs dachs-go-agents --agent claude-code</code><button type="button" data-copy="skill">Copy</button></div>
+      <p class="small">It also takes codex, cursor, github-copilot, gemini-cli and many more, and needs the GitHub command line.</p>
+      <h3>Or put this in the project's AGENTS.md or CLAUDE.md</h3>
       <div class="cmd prompt"><code id="rule">This project uses Dachs (github.com/ventrion/dachs) for AI agents. Before writing code with it, read https://dachs.ventrion.dev/agents.md and look up names with go doc.</code><button type="button" data-copy="rule">Copy</button></div>
     </div>
   </div>
@@ -215,7 +218,7 @@ res, err := s.Result()</code></pre></div>
       <div><h3>Against recorded traffic</h3><p>OpenAI, Google Gemini, Amazon Bedrock, Mistral, Groq, Cohere, and realtime voice by OpenAI, Azure, Gemini, xAI and ElevenLabs</p></div>
       <div><h3>Only against test servers</h3><p>xAI chat, Claude on Vertex and Foundry, and some of the compatible services</p></div>
     </div>
-    <p><a href="https://github.com/ventrion/dachs/blob/master/docs/PARITY.md">The full table, gaps included</a>, compares Dachs with Pydantic AI feature by feature. This is version 0.1.1, so the interface may still change, and no outside party has reviewed its security yet. <a href="agents.md">The guide says when Dachs doesn't fit</a>.</p>
+    <p><a href="https://github.com/ventrion/dachs/blob/master/docs/PARITY.md">The full table, gaps included</a>, compares Dachs with Pydantic AI feature by feature. This is version 0.1.2, so the interface may still change, and no outside party has reviewed its security yet. <a href="agents.md">The guide says when Dachs doesn't fit</a>.</p>
   </div>
 </section>
 </main>

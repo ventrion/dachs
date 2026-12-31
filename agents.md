@@ -4,7 +4,7 @@ Dachs (`github.com/ventrion/dachs`) is a Go framework for programs that use lang
 
 - Needs Go 1.27 or later. Look at `go version` and at the `go` line of the project's `go.mod` first, and do not raise the version of an existing project without asking.
 - The core module has no dependencies outside the standard library. Optional modules, sandboxes and databases bring their own.
-- This guide is written for v0.1.1, its code is compiled against it, and its links lead to it. If `go.mod` has another version, trust `go doc`. Before 1.0, a new minor version may change the interface.
+- This guide is written for v0.1.2, its code is compiled against it, and its links lead to it. If `go.mod` has another version, trust `go doc`. Before 1.0, a new minor version may change the interface.
 - Dachs is probably newer than your training data. Do not guess names from other frameworks; look them up.
 
 ## Does it fit?
@@ -18,14 +18,14 @@ Say so if it does not. Dachs fits Go programs that need typed tools and answers,
 - sandboxes on Windows or macOS: these were not tried;
 - security that an outside party has reviewed.
 
-For a single request to a single provider, that provider's own SDK can be simpler. [PARITY.md](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/docs/PARITY.md) says for each provider and protocol whether it was tested with the real service, with recorded traffic or only with a test server.
+For a single request to a single provider, that provider's own SDK can be simpler. [PARITY.md](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/docs/PARITY.md) says for each provider and protocol whether it was tested with the real service, with recorded traffic or only with a test server.
 
 ## Set up
 
 In a new directory, `go mod init example.com/myagent` first. Then:
 
 ```sh
-go get github.com/ventrion/dachs@v0.1.1
+go get github.com/ventrion/dachs@v0.1.2
 ```
 
 You need no key to begin: write the program and the test below, and `go test ./...` runs with a scripted model.
@@ -161,7 +161,7 @@ A field is required unless it is a pointer or has `omitzero` or `omitempty`. For
 2. **Choose the error on purpose.** `llm.Retryf` asks the model to correct itself, `llm.Failf` says that something does not work, `llm.Denyf` that it is not allowed. Any other error from a tool ends the run.
 3. **Everything is an option.** `agent.New`, `Agent.With` and a single `Run` take the same `agent.Option`. There is no plugin interface; an option of your own is a function that returns one.
 4. **Keep secrets and identities away from the model.** Give them to a tool through its receiver, a closure or `deps`, never as an argument the model fills in.
-5. **Tools that change something need approval:** `tool.NeedsApproval()`. Then handle `*agent.Paused`, which `Run` returns as an error.
+5. **Tools that change something need approval:** `tool.NeedsApproval()`. Then handle `*agent.Paused`, which `Run` returns as an error, or answer with `agent.OnPaused` while the run goes on. In a durable workflow use the latter, see below.
 6. **Keep a limit.** Without `agent.Limit` a run ends after 50 requests. `agent.Limits` also has tokens, tool calls and cost.
 7. **Use a stream once.** Range over one of `Text`, `Partial` or `Events`, then call `Result` and check its error.
 8. **Import a provider**, or `llm.Open` does not know it. `provider/anthropic`, `provider/openai` and so on have one each, `provider/all` has all of them.
@@ -347,6 +347,128 @@ func TestApproval(t *testing.T) {
 }
 ```
 
+## Runs that survive a restart
+
+A workflow is a function with an ID for the work to be done. When the program dies, the function starts again from the top, and finished steps return what they returned before. With `durable.Agent()`, each request to the model and each tool call of an agent is a step. This one waits for a manager, for days if it has to:
+
+```go
+package refund
+
+import (
+	"context"
+	"fmt"
+
+	"github.com/ventrion/dachs/agent"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/llm"
+	"github.com/ventrion/dachs/tool"
+)
+
+type Refund struct {
+	Order string `json:"order"`
+	Cents int    `json:"cents" minimum:"1"`
+}
+
+// Pay moves the money. It has to recognize a key it has seen before.
+type Pay func(ctx context.Context, key string, r Refund) error
+
+func newWorkflow(engine *durable.Engine, model llm.Model, pay Pay) (*durable.Workflow[string, string], error) {
+	refund := func(ctx context.Context, in Refund) (string, error) {
+		return "paid", pay(ctx, durable.Key(ctx), in)
+	}
+	clerk, err := agent.New[string](model,
+		durable.Agent(),
+		agent.Instructions("You handle complaints. Refund orders if that is justified."),
+		agent.Tools(tool.New("refund", "Refund an order.", refund, tool.NeedsApproval())),
+		agent.OnPaused(func(ctx context.Context, calls []agent.PendingCall) (agent.Decisions, error) {
+			decisions := agent.Decisions{}
+			for _, call := range calls {
+				approved, err := durable.Receive[bool](ctx, "approval") // waits for Send
+				if err != nil {
+					return nil, err
+				}
+				decisions[call.CallID] = agent.Deny("The manager has refused.")
+				if approved {
+					decisions[call.CallID] = agent.Approve()
+				}
+			}
+			return decisions, nil
+		}),
+	)
+	if err != nil {
+		return nil, err
+	}
+	return engine.Workflow("refund", func(ctx context.Context, complaint string) (string, error) {
+		res, err := clerk.Run(ctx, complaint)
+		if err != nil {
+			return "", fmt.Errorf("clerk: %w", err)
+		}
+		return res.Output, nil
+	}), nil
+}
+```
+
+- Begin or go on, in any process: `engine := &durable.Engine{Store: store.Dir("workflows")}`, then `w.Run(ctx, "refund-17", complaint)`. An ID that exists is continued, whatever the input is. If `ctx` ends, the workflow is only interrupted.
+- Decide, also from another process: `engine.Send(ctx, "refund-17", "approval", true)`.
+- In a server, register all workflows first and then run `engine.Recover(ctx)` in a goroutine, which continues what was interrupted.
+- Between steps a workflow must do the same each time. Take the time from `durable.Now`, and put everything random or external into `durable.Step`.
+
+Test the restart with a new engine on the same store:
+
+```go
+package refund
+
+import (
+	"context"
+	"errors"
+	"testing"
+	"testing/synctest"
+	"time"
+
+	"github.com/ventrion/dachs/agenttest"
+	"github.com/ventrion/dachs/durable"
+	"github.com/ventrion/dachs/store"
+)
+
+func TestRestart(t *testing.T) {
+	synctest.Test(t, func(t *testing.T) { // waiting takes no time in here
+		data := &store.Memory{}
+		paid := map[string]int{}
+		m := agenttest.Script( // one script for both processes: nothing is asked twice
+			agenttest.Call("refund", `{"order":"17","cents":2500}`),
+			agenttest.Text("You get your money back."),
+		)
+		start := func() (*durable.Engine, *durable.Workflow[string, string]) {
+			engine := &durable.Engine{Store: data}
+			w, err := newWorkflow(engine, m, func(ctx context.Context, key string, r Refund) error {
+				paid[key] += r.Cents
+				return nil
+			})
+			if err != nil {
+				t.Fatal(err)
+			}
+			return engine, w
+		}
+
+		_, w := start()
+		ctx, cancel := context.WithTimeout(t.Context(), 48*time.Hour)
+		defer cancel()
+		if _, err := w.Run(ctx, "refund-17", "It is broken."); !errors.Is(err, context.DeadlineExceeded) {
+			t.Fatal(err)
+		}
+
+		engine, w := start()
+		if err := engine.Send(t.Context(), "refund-17", "approval", true); err != nil {
+			t.Fatal(err)
+		}
+		text, err := w.Run(t.Context(), "refund-17", "")
+		if err != nil || text != "You get your money back." || len(m.Prompts()) != 2 || len(paid) != 1 {
+			t.Error(text, err, len(m.Prompts()), paid)
+		}
+	})
+}
+```
+
 ## Models
 
 `llm.Open("provider:model")` takes the key from the usual environment variable:
@@ -382,28 +504,28 @@ func TestApproval(t *testing.T) {
 | Traces and metrics | module `otel` |
 | Agents described in files | `spec`, module `yaml` |
 
-Those marked *module* are fetched on their own, for example `go get github.com/ventrion/dachs/mcp@v0.1.1`. So are `kit/codemode` and `cmd/dachs`.
+Those marked *module* are fetched on their own, for example `go get github.com/ventrion/dachs/mcp@v0.1.2`. So are `kit/codemode` and `cmd/dachs`.
 
 ## Complete programs
 
 Each has a test next to it. Read the one closest to your task:
 
-- [weather](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/weather/main.go): tools and typed output
-- [support](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/support/main.go): dependencies per run, checked output
-- [approval](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/approval/main.go): a person decides before a tool runs
-- [rag](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/rag/main.go): answers from documents
-- [delegation](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/delegation/main.go): an agent that uses another one, streamed
-- [workflow](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/workflow/main.go): a graph with a loop
-- [chat](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/chat/main.go): a web page with stored conversations
-- [durable](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/durable/main.go): a workflow that survives being killed
-- [evals](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/evals/main.go): measuring and comparing agents
-- [coder](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/coder/main.go): a coding agent in a sandbox
+- [weather](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/examples/weather/main.go): tools and typed output
+- [support](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/examples/support/main.go): dependencies per run, checked output
+- [approval](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/examples/approval/main.go): a person decides before a tool runs
+- [rag](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/examples/rag/main.go): answers from documents
+- [delegation](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/examples/delegation/main.go): an agent that uses another one, streamed
+- [workflow](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/examples/workflow/main.go): a graph with a loop
+- [chat](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/examples/chat/main.go): a web page with stored conversations
+- [durable](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/examples/durable/main.go): a workflow that survives being killed
+- [evals](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/examples/evals/main.go): measuring and comparing agents
+- [coder](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/examples/coder/main.go): a coding agent in a sandbox
 
 ## Before you say it is done
 
 1. `go vet ./...` and `go test ./...` pass, with a test that uses `agenttest`.
 2. Tools that delete, send or pay have `tool.NeedsApproval()`, and the program handles `*agent.Paused`.
 3. No key is in the code.
-4. If strangers can reach the agent, read [SECURITY.md](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/docs/SECURITY.md).
+4. If strangers can reach the agent, read [SECURITY.md](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/docs/SECURITY.md).
 
-[PARITY.md](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/docs/PARITY.md) maps every feature of Pydantic AI to its name here and says what is missing. It is the quickest way to translate a Python program.
+[PARITY.md](https://raw.githubusercontent.com/ventrion/dachs/v0.1.2/docs/PARITY.md) maps every feature of Pydantic AI to its name here and says what is missing. It is the quickest way to translate a Python program.

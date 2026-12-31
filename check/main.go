@@ -53,6 +53,7 @@ func main() {
 	fmt.Println("the guide is for", version)
 
 	latest(version)
+	same(texts["agents.md"], version)
 	versions(texts, version)
 	code(texts["agents.md"], version)
 	links(texts)
@@ -72,6 +73,20 @@ func latest(version string) {
 	var info struct{ Version string }
 	if err := json.NewDecoder(res.Body).Decode(&info); err != nil || info.Version != version {
 		problem("the latest release is %q, but the guide is for %s (%v)", info.Version, version, err)
+	}
+}
+
+// same makes sure that the guide is the one that was released with the skill.
+func same(guide, version string) {
+	res, err := client.Get("https://raw.githubusercontent.com/ventrion/dachs/" + version + "/skills/dachs-go-agents/references/guide.md")
+	if err != nil {
+		problem("%v", err)
+		return
+	}
+	defer res.Body.Close()
+	data, err := io.ReadAll(res.Body)
+	if err != nil || res.StatusCode != 200 || string(data) != guide {
+		problem("agents.md is not the guide of the skill in %s (%s, %v)", version, res.Status, err)
 	}
 }
 

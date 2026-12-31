@@ -98,3 +98,4 @@ button:hover{background:#ffd45c}
 .why dt{font-weight:700;font-size:19px;line-height:1.25}.why dd{margin:6px 0 0}
 #agents .cmd{margin-top:12px;background:#1c120c}
 @media(max-width:640px){.why{grid-template-columns:minmax(0,1fr)}.cmd.prompt{flex-direction:column}.cmd.prompt code{align-self:stretch}}
+#agents .small{font-size:15px;margin:8px 0 28px}
