@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/coder/websocket v1.8.17
-	github.com/ventrion/dachs v0.1.1
+	github.com/ventrion/dachs v0.1.2
 )
 
 replace github.com/ventrion/dachs => ..

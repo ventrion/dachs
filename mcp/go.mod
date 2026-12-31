@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/modelcontextprotocol/go-sdk v1.9.1
-	github.com/ventrion/dachs v0.1.1
+	github.com/ventrion/dachs v0.1.2
 	golang.org/x/oauth2 v0.35.0
 )
 

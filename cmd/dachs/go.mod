@@ -3,10 +3,10 @@ module github.com/ventrion/dachs/cmd/dachs
 go 1.27
 
 require (
-	github.com/ventrion/dachs v0.1.1
-	github.com/ventrion/dachs/kit/codemode v0.1.1
-	github.com/ventrion/dachs/mcp v0.1.1
-	github.com/ventrion/dachs/yaml v0.1.1
+	github.com/ventrion/dachs v0.1.2
+	github.com/ventrion/dachs/kit/codemode v0.1.2
+	github.com/ventrion/dachs/mcp v0.1.2
+	github.com/ventrion/dachs/yaml v0.1.2
 	golang.org/x/term v0.49.0
 )
 

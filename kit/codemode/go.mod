@@ -3,7 +3,7 @@ module github.com/ventrion/dachs/kit/codemode
 go 1.27
 
 require (
-	github.com/ventrion/dachs v0.1.1
+	github.com/ventrion/dachs v0.1.2
 	go.starlark.net v0.0.0-20261221180255-43101ead1d42
 )
 
