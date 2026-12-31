@@ -101,8 +101,15 @@ The [examples](examples) are small programs, each with a test:
 
 ## With a coding agent
 
-Dachs is newer than what most models have learned. Tell yours where to look, for example in
-the `AGENTS.md` or `CLAUDE.md` of your project:
+Dachs is newer than what most models have learned. This installs a skill that teaches it to
+Claude Code; `--agent` also takes `codex`, `cursor`, `github-copilot`, `gemini-cli` and many
+others:
+
+```sh
+gh skill install ventrion/dachs dachs-go-agents --agent claude-code
+```
+
+Or tell your agent where to look, for example in the `AGENTS.md` or `CLAUDE.md` of your project:
 
 ```
 This project uses Dachs (github.com/ventrion/dachs) for AI agents. Before writing code

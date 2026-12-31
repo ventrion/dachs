@@ -270,8 +270,12 @@ kept by Go's proxy for good: if it has a mistake, release the next one.
 
 Then publish the release on GitHub. That starts `.github/workflows/public.yml`, which
 installs each module from Go's proxy (`internal/smoke.sh`), and tests the guide on
-[dachs.ventrion.dev](https://dachs.ventrion.dev/agents.md) with the new version. The guide
-fails until it names that version: change it on the branch `gh-pages`, whose README says how.
+[dachs.ventrion.dev](https://dachs.ventrion.dev/agents.md) with the new version. The website
+fails until it has the guide of that version: the README of the branch `gh-pages` says how.
+
+`skills/dachs-go-agents` is a skill that teaches coding agents to use Dachs, and has the guide.
+Change the guide there and not on the website. Its code is compiled by the tests in
+`internal/skill`; `gh skill install` gives people the skill of the latest release.
 
 `cmd/dachs` has a `go.work` instead of `replace`, because `go install` with a version
 refuses modules that have it.

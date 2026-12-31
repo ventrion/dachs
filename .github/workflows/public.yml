@@ -30,6 +30,17 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: internal/smoke.sh "$(gh release view --json tagName --jq .tagName)" "${{ matrix.module }}"
+  skill:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Install the skill
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh skill install ventrion/dachs dachs-go-agents --dir skills
+          test -s skills/dachs-go-agents/SKILL.md
+          test -s skills/dachs-go-agents/references/guide.md
   guide:
     runs-on: ubuntu-24.04
     timeout-minutes: 10

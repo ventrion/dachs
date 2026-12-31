@@ -1,7 +1,7 @@
 #!/bin/sh
 # Makes a release: internal/release.sh v0.2.0
 #
-# It sets the version in the modules, commits that, tries the result like
+# It sets the version in the modules and the guide for coding agents, commits that, tries the result like
 # somebody who has never seen this repository, and makes the tags. All of that
 # happens on this machine; what to push is printed at the end. Further arguments
 # go to git commit, for example -S.
@@ -44,6 +44,8 @@ for m in $libs; do
 	go -C "$m" mod edit -require="$root@$v"
 done
 go -C cmd/dachs mod edit -require="$root@$v" -require="$root/kit/codemode@$v" -require="$root/mcp@$v" -require="$root/yaml@$v"
+guide=skills/dachs-go-agents/references/guide.md # names one version, a test sees to that
+sed -i "s/v[0-9][0-9]*\\.[0-9][0-9]*\\.[0-9][0-9]*/$v/g" $guide
 git commit -q -a -m "Release $v" "$@"
 
 publish # for the checksums in cmd/dachs/go.sum, which do not depend on that file
