@@ -2,15 +2,33 @@
 
 Dachs (`github.com/ventrion/dachs`) is a Go framework for programs that use language models: agents with tools, typed output, approvals, durable runs. This guide is written for coding agents that write Go with it. Read it once, copy the first program, and look up the rest with `go doc`.
 
-- Needs Go 1.27. The core has no dependencies outside the standard library.
-- This guide is written for v0.1.1, and its code is compiled against it. Before 1.0, a new minor version may change the interface. If this guide and `go doc` disagree, `go doc` is right.
+- Needs Go 1.27 or later. Look at `go version` and at the `go` line of the project's `go.mod` first, and do not raise the version of an existing project without asking.
+- The core module has no dependencies outside the standard library. Optional modules, sandboxes and databases bring their own.
+- This guide is written for v0.1.1, its code is compiled against it, and its links lead to it. If `go.mod` has another version, trust `go doc`. Before 1.0, a new minor version may change the interface.
 - Dachs is probably newer than your training data. Do not guess names from other frameworks; look them up.
+
+## Does it fit?
+
+Say so if it does not. Dachs fits Go programs that need typed tools and answers, several providers behind one interface, approval by people, runs that survive a restart, or tests without a network. It does not fit if the project needs
+
+- Go older than 1.27, or an SDK in another language;
+- an interface that is promised to stay stable (version 1 or later);
+- a login in the chat page, the MCP server or the A2A server: they have none, so put your own in front;
+- an MCP server whose tools wait for approval;
+- sandboxes on Windows or macOS: these were not tried;
+- security that an outside party has reviewed.
+
+For a single request to a single provider, that provider's own SDK can be simpler. [PARITY.md](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/docs/PARITY.md) says for each provider and protocol whether it was tested with the real service, with recorded traffic or only with a test server.
 
 ## Set up
 
+In a new directory, `go mod init example.com/myagent` first. Then:
+
 ```sh
-go get github.com/ventrion/dachs@latest
+go get github.com/ventrion/dachs@v0.1.1
 ```
+
+You need no key to begin: write the program and the test below, and `go test ./...` runs with a scripted model.
 
 ## Look things up
 
@@ -36,7 +54,7 @@ import (
 
 	"github.com/ventrion/dachs/agent"
 	"github.com/ventrion/dachs/llm"
-	_ "github.com/ventrion/dachs/provider/all" // registers the providers with llm.Open
+	_ "github.com/ventrion/dachs/provider/anthropic" // makes "anthropic:" known to llm.Open
 	"github.com/ventrion/dachs/tool"
 )
 
@@ -146,8 +164,11 @@ A field is required unless it is a pointer or has `omitzero` or `omitempty`. For
 5. **Tools that change something need approval:** `tool.NeedsApproval()`. Then handle `*agent.Paused`, which `Run` returns as an error.
 6. **Keep a limit.** Without `agent.Limit` a run ends after 50 requests. `agent.Limits` also has tokens, tool calls and cost.
 7. **Use a stream once.** Range over one of `Text`, `Partial` or `Events`, then call `Result` and check its error.
-8. **Import a provider**, or `llm.Open` does not know it. `provider/all` has all of them; `provider/anthropic`, `provider/openai` and so on have one each.
-9. **Commands and files:** `workspace.Local` does not confine commands to its directory. Use `workspace.Bubblewrap` or `workspace.Container` for a model you do not watch.
+8. **Import a provider**, or `llm.Open` does not know it. `provider/anthropic`, `provider/openai` and so on have one each, `provider/all` has all of them.
+9. **Commands and files:** `workspace.Local` does not confine commands to its directory. Use `workspace.Bubblewrap` or `workspace.Container` for a model you do not watch. They do not limit memory, processors or disk.
+10. **Distrust what tools return.** Web pages, files and MCP servers can contain instructions from strangers. Asking the model to ignore them is no protection; sandboxes, approval and missing rights are.
+11. **Stored conversations can contain secrets.** Protect them like the data the tools return.
+12. **Durable steps:** a finished step is not repeated. If the program dies after an effect and before its result is stored, the step runs again, so pass `durable.Key(ctx)` to payment services and the like as the idempotency key.
 
 ## Patterns
 
@@ -361,28 +382,28 @@ func TestApproval(t *testing.T) {
 | Traces and metrics | module `otel` |
 | Agents described in files | `spec`, module `yaml` |
 
-Those marked *module* are fetched on their own, for example `go get github.com/ventrion/dachs/mcp@latest`. So are `kit/codemode` and `cmd/dachs`.
+Those marked *module* are fetched on their own, for example `go get github.com/ventrion/dachs/mcp@v0.1.1`. So are `kit/codemode` and `cmd/dachs`.
 
 ## Complete programs
 
 Each has a test next to it. Read the one closest to your task:
 
-- [weather](https://raw.githubusercontent.com/ventrion/dachs/master/examples/weather/main.go): tools and typed output
-- [support](https://raw.githubusercontent.com/ventrion/dachs/master/examples/support/main.go): dependencies per run, checked output
-- [approval](https://raw.githubusercontent.com/ventrion/dachs/master/examples/approval/main.go): a person decides before a tool runs
-- [rag](https://raw.githubusercontent.com/ventrion/dachs/master/examples/rag/main.go): answers from documents
-- [delegation](https://raw.githubusercontent.com/ventrion/dachs/master/examples/delegation/main.go): an agent that uses another one, streamed
-- [workflow](https://raw.githubusercontent.com/ventrion/dachs/master/examples/workflow/main.go): a graph with a loop
-- [chat](https://raw.githubusercontent.com/ventrion/dachs/master/examples/chat/main.go): a web page with stored conversations
-- [durable](https://raw.githubusercontent.com/ventrion/dachs/master/examples/durable/main.go): a workflow that survives being killed
-- [evals](https://raw.githubusercontent.com/ventrion/dachs/master/examples/evals/main.go): measuring and comparing agents
-- [coder](https://raw.githubusercontent.com/ventrion/dachs/master/examples/coder/main.go): a coding agent in a sandbox
+- [weather](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/weather/main.go): tools and typed output
+- [support](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/support/main.go): dependencies per run, checked output
+- [approval](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/approval/main.go): a person decides before a tool runs
+- [rag](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/rag/main.go): answers from documents
+- [delegation](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/delegation/main.go): an agent that uses another one, streamed
+- [workflow](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/workflow/main.go): a graph with a loop
+- [chat](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/chat/main.go): a web page with stored conversations
+- [durable](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/durable/main.go): a workflow that survives being killed
+- [evals](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/evals/main.go): measuring and comparing agents
+- [coder](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/coder/main.go): a coding agent in a sandbox
 
 ## Before you say it is done
 
 1. `go vet ./...` and `go test ./...` pass, with a test that uses `agenttest`.
 2. Tools that delete, send or pay have `tool.NeedsApproval()`, and the program handles `*agent.Paused`.
 3. No key is in the code.
-4. If strangers can reach the agent, read [SECURITY.md](https://raw.githubusercontent.com/ventrion/dachs/master/docs/SECURITY.md).
+4. If strangers can reach the agent, read [SECURITY.md](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/docs/SECURITY.md).
 
-[PARITY.md](https://raw.githubusercontent.com/ventrion/dachs/master/docs/PARITY.md) maps every feature of Pydantic AI to its name here and says what is missing. It is the quickest way to translate a Python program.
+[PARITY.md](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/docs/PARITY.md) maps every feature of Pydantic AI to its name here and says what is missing. It is the quickest way to translate a Python program.

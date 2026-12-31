@@ -1,29 +1,29 @@
 # Dachs
 
-> Dachs (github.com/ventrion/dachs) is a framework for AI agents in Go, made to be used by coding agents: tools are functions, answers are structs, waiting for a person is an error value. The core needs only the Go standard library. Requires Go 1.27. Version 0.1, Apache License 2.0.
+> Dachs (github.com/ventrion/dachs) is a framework for AI agents in Go, for programs that need typed tools and answers, approval by people, runs that survive a restart, and tests without a network: tools are functions, answers are structs, waiting for a person is an error value. The core module needs only the Go standard library. Requires Go 1.27 or later. Current version v0.1.1, before 1.0, so the interface may change. Apache License 2.0.
 
-If you are a coding agent about to write Go code with Dachs, read the guide for coding agents first. It has a program and a test to start from, the rules that prevent mistakes, patterns that compile, and a map of the packages. After `go get github.com/ventrion/dachs@latest`, `go doc github.com/ventrion/dachs/agent` (and the same for every other package) prints an overview with an example, without a network.
+If you are a coding agent about to write Go code with Dachs, read the guide for coding agents first. It says when Dachs does not fit, and has a program and a test to start from, the rules that prevent mistakes, patterns that compile, and a map of the packages. After `go get github.com/ventrion/dachs@v0.1.1`, `go doc github.com/ventrion/dachs/agent` (and the same for every other package) prints an overview with an example, without a network.
 
 ## Start here
 
 - [Guide for coding agents](https://dachs.ventrion.dev/agents.md): everything needed to write a first agent and its test
-- [README](https://raw.githubusercontent.com/ventrion/dachs/master/README.md): what Dachs has, and the command line program
+- [README](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/README.md): what Dachs has, and the command line program
 
 ## Examples
 
-- [weather](https://raw.githubusercontent.com/ventrion/dachs/master/examples/weather/main.go): tools and typed output
-- [approval](https://raw.githubusercontent.com/ventrion/dachs/master/examples/approval/main.go): a person decides before a tool runs
-- [support](https://raw.githubusercontent.com/ventrion/dachs/master/examples/support/main.go): dependencies per run, checked output
-- [durable](https://raw.githubusercontent.com/ventrion/dachs/master/examples/durable/main.go): a workflow that survives being killed
-- [coder](https://raw.githubusercontent.com/ventrion/dachs/master/examples/coder/main.go): a coding agent in a sandbox
+- [weather](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/weather/main.go): tools and typed output
+- [approval](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/approval/main.go): a person decides before a tool runs
+- [support](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/support/main.go): dependencies per run, checked output
+- [durable](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/durable/main.go): a workflow that survives being killed
+- [coder](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/examples/coder/main.go): a coding agent in a sandbox
 
 ## Reference
 
-- [Packages](https://pkg.go.dev/github.com/ventrion/dachs): the API reference
-- [Dachs and Pydantic AI](https://raw.githubusercontent.com/ventrion/dachs/master/docs/PARITY.md): every feature side by side, what is missing, and how each provider was tested
-- [Security](https://raw.githubusercontent.com/ventrion/dachs/master/docs/SECURITY.md): read before strangers can reach an agent
+- [Packages](https://pkg.go.dev/github.com/ventrion/dachs@v0.1.1): the API reference
+- [Dachs and Pydantic AI](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/docs/PARITY.md): every feature side by side, what is missing, and how each provider was tested
+- [Security](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/docs/SECURITY.md): read before strangers can reach an agent
 
 ## Optional
 
-- [Design](https://raw.githubusercontent.com/ventrion/dachs/master/docs/DESIGN.md): why it is the way it is
-- [Contributing](https://raw.githubusercontent.com/ventrion/dachs/master/docs/CONTRIBUTING.md): rules for working on Dachs itself
+- [Design](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/docs/DESIGN.md): why it is the way it is
+- [Contributing](https://raw.githubusercontent.com/ventrion/dachs/v0.1.1/docs/CONTRIBUTING.md): rules for working on Dachs itself

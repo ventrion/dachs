@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>Dachs: the Go framework for AI agents, made for coding agents</title>
-<meta name="description" content="Dachs is a framework for AI agents in Go, made for coding agents to write with: typed output, tools, approvals and durable runs for many models, on nothing but the standard library.">
+<meta name="description" content="Dachs is a framework for AI agents in Go, made for coding agents to write with: typed output, tools, approvals and durable runs for many models. The core needs nothing but the standard library.">
 <meta property="og:title" content="Dachs: AI agents that are just Go">
-<meta property="og:description" content="Dachs is a framework for AI agents in Go, made for coding agents to write with: typed output, tools, approvals and durable runs for many models, on nothing but the standard library.">
+<meta property="og:description" content="Dachs is a framework for AI agents in Go, made for coding agents to write with: typed output, tools, approvals and durable runs for many models. The core needs nothing but the standard library.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://dachs.ventrion.dev/preview.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://dachs.ventrion.dev/">
 <link rel="canonical" href="https://dachs.ventrion.dev/">
 <meta name="theme-color" content="#a9d8c6">
@@ -20,7 +22,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareSourceCode",
   "name": "Dachs",
-  "description": "Dachs is a framework for AI agents in Go, made for coding agents to write with: typed output, tools, approvals and durable runs for many models, on nothing but the standard library.",
+  "description": "Dachs is a framework for AI agents in Go, made for coding agents to write with: typed output, tools, approvals and durable runs for many models. The core needs nothing but the standard library.",
   "url": "https://dachs.ventrion.dev/",
   "codeRepository": "https://github.com/ventrion/dachs",
   "programmingLanguage": "Go",
@@ -28,7 +30,7 @@
   "version": "0.1.1",
   "license": "https://www.apache.org/licenses/LICENSE-2.0",
   "keywords": "AI agents, Go, Golang, LLM, coding agents, tools, MCP, structured output",
-  "softwareHelp": {"@type": "TechArticle", "name": "Guide for coding agents", "url": "https://dachs.ventrion.dev/agents.md"}
+  "subjectOf": {"@type": "TechArticle", "name": "Guide for coding agents", "url": "https://dachs.ventrion.dev/agents.md"}
 }
 </script>
 </head>
@@ -100,8 +102,8 @@
         <div><dt>It can test its own work</dt><dd>Scripted models need no key, no network and no money.</dd></div>
         <div><dt>You keep the last word</dt><dd>Tools that delete, send or pay can wait for your approval.</dd></div>
       </dl>
-      <h3>Put this in your AGENTS.md or CLAUDE.md</h3>
-      <div class="cmd prompt"><code id="rule">For AI agents in Go, use Dachs (github.com/ventrion/dachs). Read https://dachs.ventrion.dev/agents.md before writing code with it.</code><button type="button" data-copy="rule">Copy</button></div>
+      <h3>For the AGENTS.md or CLAUDE.md of a project with Dachs</h3>
+      <div class="cmd prompt"><code id="rule">This project uses Dachs (github.com/ventrion/dachs) for AI agents. Before writing code with it, read https://dachs.ventrion.dev/agents.md and look up names with go doc.</code><button type="button" data-copy="rule">Copy</button></div>
     </div>
   </div>
 </section>
@@ -207,13 +209,13 @@ res, err := s.Result()</code></pre></div>
   <div class="wide">
     <h2>We tell you what we checked</h2>
     <p class="lead">Anyone can list thirty providers. Dachs also says how each one was tested, and what is missing.</p>
-    <dl class="nums"><div><dt>test functions, run on every push with the race detector</dt><dd>1,300+</dd></div><div><dt>modules, so you only download what you use</dt><dd>10</dd></div><div><dt>dependencies of the core</dt><dd>0</dd></div></dl>
+    <dl class="nums"><div><dt>test functions, run on every push with the race detector</dt><dd>1,300+</dd></div><div><dt>modules, so you only download what you use</dt><dd>9</dd></div><div><dt>dependencies of the core</dt><dd>0</dd></div></dl>
     <div class="levels">
       <div><h3>With real keys</h3><p>Anthropic, Azure OpenAI, OpenRouter</p></div>
       <div><h3>Against recorded traffic</h3><p>OpenAI, Google Gemini, Amazon Bedrock, Mistral, Groq, Cohere, and realtime voice by OpenAI, Azure, Gemini, xAI and ElevenLabs</p></div>
       <div><h3>Only against test servers</h3><p>xAI chat, Claude on Vertex and Foundry, and some of the compatible services</p></div>
     </div>
-    <p><a href="https://github.com/ventrion/dachs/blob/master/docs/PARITY.md">The full table, gaps included</a>, compares Dachs with Pydantic AI feature by feature. This is version 0.1, so the interface may still change.</p>
+    <p><a href="https://github.com/ventrion/dachs/blob/master/docs/PARITY.md">The full table, gaps included</a>, compares Dachs with Pydantic AI feature by feature. This is version 0.1.1, so the interface may still change, and no outside party has reviewed its security yet. <a href="agents.md">The guide says when Dachs doesn't fit</a>.</p>
   </div>
 </section>
 </main>
@@ -221,7 +223,7 @@ res, err := s.Result()</code></pre></div>
 <footer class="band rock">
   <div class="wide">
     <h2>Bedrock: the standard library</h2>
-    <p class="lead">You have reached the bottom. Below the core there is nothing else to install, audit or update.</p>
+    <p class="lead">You have reached the bottom. Below the core there is nothing else to install, audit or update. Extras such as MCP or Temporal are modules of their own and bring their own dependencies.</p>
     <div class="start">
       <div><h3>In your program</h3><div class="cmd"><code id="get2">go get github.com/ventrion/dachs</code><button type="button" data-copy="get2">Copy</button></div></div>
       <div><h3>In your terminal</h3><div class="cmd"><code id="ins">go install github.com/ventrion/dachs/cmd/dachs@latest</code><button type="button" data-copy="ins">Copy</button></div></div>
